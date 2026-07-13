@@ -1,0 +1,1112 @@
+{
+  "train": {
+    "𐀇": {
+      "positional_variance": 0.015216556377708912,
+      "boundary_shift": 0,
+      "context_diversity": 3,
+      "frequency": 32,
+      "cluster": 1
+    },
+    "𐀏": {
+      "positional_variance": 0.007634166162461042,
+      "boundary_shift": 0,
+      "context_diversity": 5,
+      "frequency": 42,
+      "cluster": 0
+    },
+    "𐀳": {
+      "positional_variance": 0.006667923182249069,
+      "boundary_shift": 0,
+      "context_diversity": 2,
+      "frequency": 28,
+      "cluster": 2
+    },
+    "𐀷": {
+      "positional_variance": 0.0047520906664431095,
+      "boundary_shift": 0,
+      "context_diversity": 3,
+      "frequency": 9,
+      "cluster": 2
+    },
+    "𐀫": {
+      "positional_variance": 0.0051929824985563755,
+      "boundary_shift": 0,
+      "context_diversity": 3,
+      "frequency": 66,
+      "cluster": 2
+    },
+    "𐀝": {
+      "positional_variance": 0.005683676805347204,
+      "boundary_shift": 0,
+      "context_diversity": 2,
+      "frequency": 12,
+      "cluster": 2
+    },
+    "𐀽": {
+      "positional_variance": 3.9733124415617153e-19,
+      "boundary_shift": 0,
+      "context_diversity": 1,
+      "frequency": 5,
+      "cluster": 0
+    },
+    "𐀚": {
+      "positional_variance": 0.006875829305499792,
+      "boundary_shift": 0,
+      "context_diversity": 3,
+      "frequency": 14,
+      "cluster": 2
+    },
+    "𐀆": {
+      "positional_variance": 0.005453495308756828,
+      "boundary_shift": 0,
+      "context_diversity": 2,
+      "frequency": 14,
+      "cluster": 1
+    },
+    "𐀲": {
+      "positional_variance": 0.005406700074672699,
+      "boundary_shift": 0,
+      "context_diversity": 4,
+      "frequency": 48,
+      "cluster": 0
+    },
+    "𐀘": {
+      "positional_variance": 0.0068876598961651325,
+      "boundary_shift": 0,
+      "context_diversity": 5,
+      "frequency": 7,
+      "cluster": 2
+    },
+    "𐀐": {
+      "positional_variance": 0.0028999364003539085,
+      "boundary_shift": 0,
+      "context_diversity": 1,
+      "frequency": 4,
+      "cluster": 2
+    },
+    "</s>": {
+      "positional_variance": 0.01856548897922039,
+      "boundary_shift": 0,
+      "context_diversity": 64,
+      "frequency": 100,
+      "cluster": 4
+    },
+    "𐀎": {
+      "positional_variance": 0.0062882076017558575,
+      "boundary_shift": 0,
+      "context_diversity": 4,
+      "frequency": 18,
+      "cluster": 2
+    },
+    "𐀁": {
+      "positional_variance": 0,
+      "boundary_shift": 0,
+      "context_diversity": 1,
+      "frequency": 1,
+      "cluster": 1
+    },
+    "𐀉": {
+      "positional_variance": 0.02852541022002697,
+      "boundary_shift": 0,
+      "context_diversity": 3,
+      "frequency": 20,
+      "cluster": 0
+    },
+    "𐀊": {
+      "positional_variance": 0.021459676325321198,
+      "boundary_shift": 0,
+      "context_diversity": 3,
+      "frequency": 19,
+      "cluster": 1
+    },
+    "𐀣": {
+      "positional_variance": 0.005264888051897287,
+      "boundary_shift": 0,
+      "context_diversity": 3,
+      "frequency": 6,
+      "cluster": 2
+    },
+    "𐀞": {
+      "positional_variance": 0.005406632553786039,
+      "boundary_shift": 0,
+      "context_diversity": 3,
+      "frequency": 28,
+      "cluster": 2
+    },
+    "𐀹": {
+      "positional_variance": 0.005130749195814133,
+      "boundary_shift": 0,
+      "context_diversity": 1,
+      "frequency": 7,
+      "cluster": 2
+    },
+    "𐀼": {
+      "positional_variance": 0.00013389094965532422,
+      "boundary_shift": 0,
+      "context_diversity": 1,
+      "frequency": 2,
+      "cluster": 2
+    },
+    "𐀶": {
+      "positional_variance": 0.0037046840880066156,
+      "boundary_shift": 0,
+      "context_diversity": 3,
+      "frequency": 24,
+      "cluster": 2
+    },
+    "𐀢": {
+      "positional_variance": 0.005457323510199785,
+      "boundary_shift": 0,
+      "context_diversity": 2,
+      "frequency": 13,
+      "cluster": 2
+    },
+    "𐀓": {
+      "positional_variance": 0.007404149044305086,
+      "boundary_shift": 0,
+      "context_diversity": 5,
+      "frequency": 91,
+      "cluster": 0
+    },
+    "𐀙": {
+      "positional_variance": 0.006272683385759592,
+      "boundary_shift": 0,
+      "context_diversity": 2,
+      "frequency": 32,
+      "cluster": 2
+    },
+    "<SIGN_UNK>": {
+      "positional_variance": 0.009755386970937252,
+      "boundary_shift": 0,
+      "context_diversity": 73,
+      "frequency": 354,
+      "cluster": 0
+    },
+    "𐀵": {
+      "positional_variance": 0.003302666125819087,
+      "boundary_shift": 0,
+      "context_diversity": 2,
+      "frequency": 4,
+      "cluster": 2
+    },
+    "𐀑": {
+      "positional_variance": 0.004830638412386179,
+      "boundary_shift": 0,
+      "context_diversity": 3,
+      "frequency": 41,
+      "cluster": 2
+    },
+    "𐀛": {
+      "positional_variance": 0.007212480064481497,
+      "boundary_shift": 0,
+      "context_diversity": 4,
+      "frequency": 36,
+      "cluster": 2
+    },
+    "𐀒": {
+      "positional_variance": 5.309113475959748e-05,
+      "boundary_shift": 0,
+      "context_diversity": 1,
+      "frequency": 2,
+      "cluster": 2
+    },
+    "𐀀": {
+      "positional_variance": 0.01902753673493862,
+      "boundary_shift": 0,
+      "context_diversity": 3,
+      "frequency": 34,
+      "cluster": 1
+    },
+    "𐀂": {
+      "positional_variance": 0.010476287454366684,
+      "boundary_shift": 0,
+      "context_diversity": 5,
+      "frequency": 38,
+      "cluster": 0
+    },
+    "𐀪": {
+      "positional_variance": 0.004895977210253477,
+      "boundary_shift": 0,
+      "context_diversity": 3,
+      "frequency": 28,
+      "cluster": 2
+    },
+    "𐀴": {
+      "positional_variance": 0.006511015351861715,
+      "boundary_shift": 0,
+      "context_diversity": 3,
+      "frequency": 20,
+      "cluster": 2
+    },
+    "𐀩": {
+      "positional_variance": 0.005544094834476709,
+      "boundary_shift": 0,
+      "context_diversity": 3,
+      "frequency": 36,
+      "cluster": 2
+    },
+    "▁": {
+      "positional_variance": 0.000158384777023457,
+      "boundary_shift": 0,
+      "context_diversity": 425,
+      "frequency": 1144,
+      "cluster": 0
+    },
+    "𐀭": {
+      "positional_variance": 0.00655665248632431,
+      "boundary_shift": 0,
+      "context_diversity": 4,
+      "frequency": 55,
+      "cluster": 2
+    },
+    "𐀮": {
+      "positional_variance": 0.0046690963208675385,
+      "boundary_shift": 0,
+      "context_diversity": 3,
+      "frequency": 8,
+      "cluster": 2
+    },
+    "𐀖": {
+      "positional_variance": 0.005448153242468834,
+      "boundary_shift": 0,
+      "context_diversity": 4,
+      "frequency": 34,
+      "cluster": 2
+    },
+    "𐀬": {
+      "positional_variance": 0.004656198434531689,
+      "boundary_shift": 0,
+      "context_diversity": 2,
+      "frequency": 38,
+      "cluster": 2
+    },
+    "𐀃": {
+      "positional_variance": 0.009520810097455978,
+      "boundary_shift": 0,
+      "context_diversity": 3,
+      "frequency": 3,
+      "cluster": 1
+    },
+    "𐀯": {
+      "positional_variance": 0.009335893206298351,
+      "boundary_shift": 0,
+      "context_diversity": 6,
+      "frequency": 51,
+      "cluster": 0
+    },
+    "𐀕": {
+      "positional_variance": 0.00428459607064724,
+      "boundary_shift": 0,
+      "context_diversity": 2,
+      "frequency": 8,
+      "cluster": 2
+    },
+    "𐀱": {
+      "positional_variance": 0.005426369607448578,
+      "boundary_shift": 0,
+      "context_diversity": 2,
+      "frequency": 16,
+      "cluster": 2
+    },
+    "𐀋": {
+      "positional_variance": 0.00045363183016888797,
+      "boundary_shift": 0,
+      "context_diversity": 1,
+      "frequency": 2,
+      "cluster": 2
+    },
+    "𐀨": {
+      "positional_variance": 0.007105478551238775,
+      "boundary_shift": 0,
+      "context_diversity": 4,
+      "frequency": 74,
+      "cluster": 2
+    },
+    "𐀅": {
+      "positional_variance": 0.00849615503102541,
+      "boundary_shift": 0,
+      "context_diversity": 4,
+      "frequency": 55,
+      "cluster": 0
+    },
+    "𐀠": {
+      "positional_variance": 0.008468828164041042,
+      "boundary_shift": 0,
+      "context_diversity": 3,
+      "frequency": 12,
+      "cluster": 2
+    },
+    "𐀤": {
+      "positional_variance": 0.005336770322173834,
+      "boundary_shift": 0,
+      "context_diversity": 1,
+      "frequency": 14,
+      "cluster": 2
+    },
+    "𐀥": {
+      "positional_variance": 0.004412338137626648,
+      "boundary_shift": 0,
+      "context_diversity": 2,
+      "frequency": 9,
+      "cluster": 2
+    },
+    "𐀔": {
+      "positional_variance": 0.005036310758441687,
+      "boundary_shift": 0,
+      "context_diversity": 3,
+      "frequency": 39,
+      "cluster": 2
+    },
+    "𐀄": {
+      "positional_variance": 0.010562785901129246,
+      "boundary_shift": 0,
+      "context_diversity": 5,
+      "frequency": 26,
+      "cluster": 1
+    }
+  },
+  "heldout": {
+    "𐀡": {
+      "positional_variance": 0.0038832712452858686,
+      "boundary_shift": 0,
+      "context_diversity": 2,
+      "frequency": 4,
+      "cluster": 1
+    },
+    "𐀇": {
+      "positional_variance": 0.014869681559503078,
+      "boundary_shift": 0,
+      "context_diversity": 3,
+      "frequency": 24,
+      "cluster": 2
+    },
+    "𐀏": {
+      "positional_variance": 0.00993561651557684,
+      "boundary_shift": 0,
+      "context_diversity": 6,
+      "frequency": 29,
+      "cluster": 1
+    },
+    "𐀳": {
+      "positional_variance": 0.008377020247280598,
+      "boundary_shift": 0,
+      "context_diversity": 3,
+      "frequency": 13,
+      "cluster": 1
+    },
+    "𐀷": {
+      "positional_variance": 0.006420009303838015,
+      "boundary_shift": 0,
+      "context_diversity": 2,
+      "frequency": 4,
+      "cluster": 1
+    },
+    "𐀫": {
+      "positional_variance": 0.007620844524353743,
+      "boundary_shift": 0,
+      "context_diversity": 4,
+      "frequency": 30,
+      "cluster": 1
+    },
+    "𐀝": {
+      "positional_variance": 0.005720790941268206,
+      "boundary_shift": 0,
+      "context_diversity": 4,
+      "frequency": 20,
+      "cluster": 1
+    },
+    "𐀽": {
+      "positional_variance": 0.0,
+      "boundary_shift": 0,
+      "context_diversity": 1,
+      "frequency": 2,
+      "cluster": 0
+    },
+    "𐀚": {
+      "positional_variance": 0.0057403999380767345,
+      "boundary_shift": 0,
+      "context_diversity": 3,
+      "frequency": 22,
+      "cluster": 1
+    },
+    "𐀆": {
+      "positional_variance": 0.008198212832212448,
+      "boundary_shift": 0,
+      "context_diversity": 2,
+      "frequency": 12,
+      "cluster": 2
+    },
+    "𐀲": {
+      "positional_variance": 0.006906966213136911,
+      "boundary_shift": 0,
+      "context_diversity": 4,
+      "frequency": 28,
+      "cluster": 1
+    },
+    "𐀘": {
+      "positional_variance": 0.004814615938812494,
+      "boundary_shift": 0,
+      "context_diversity": 2,
+      "frequency": 4,
+      "cluster": 1
+    },
+    "𐀐": {
+      "positional_variance": 6.680801016045734e-05,
+      "boundary_shift": 0,
+      "context_diversity": 1,
+      "frequency": 2,
+      "cluster": 1
+    },
+    "</s>": {
+      "positional_variance": 0.02002057246863842,
+      "boundary_shift": 0,
+      "context_diversity": 69,
+      "frequency": 100,
+      "cluster": 3
+    },
+    "𐀎": {
+      "positional_variance": 0.0037782099097967148,
+      "boundary_shift": 0,
+      "context_diversity": 2,
+      "frequency": 14,
+      "cluster": 1
+    },
+    "𐀁": {
+      "positional_variance": 0.007426433730870485,
+      "boundary_shift": 0,
+      "context_diversity": 2,
+      "frequency": 3,
+      "cluster": 0
+    },
+    "𐀉": {
+      "positional_variance": 0.02354208193719387,
+      "boundary_shift": 0,
+      "context_diversity": 4,
+      "frequency": 26,
+      "cluster": 2
+    },
+    "𐀣": {
+      "positional_variance": 0.005294812843203545,
+      "boundary_shift": 0,
+      "context_diversity": 2,
+      "frequency": 15,
+      "cluster": 1
+    },
+    "𐀊": {
+      "positional_variance": 0.019779549911618233,
+      "boundary_shift": 0,
+      "context_diversity": 3,
+      "frequency": 20,
+      "cluster": 2
+    },
+    "𐀞": {
+      "positional_variance": 0.0063223219476640224,
+      "boundary_shift": 0,
+      "context_diversity": 4,
+      "frequency": 35,
+      "cluster": 1
+    },
+    "𐀹": {
+      "positional_variance": 0.009204540401697159,
+      "boundary_shift": 0,
+      "context_diversity": 2,
+      "frequency": 4,
+      "cluster": 1
+    },
+    "𐀼": {
+      "positional_variance": 0.004992843139916658,
+      "boundary_shift": 0,
+      "context_diversity": 2,
+      "frequency": 8,
+      "cluster": 1
+    },
+    "𐀶": {
+      "positional_variance": 0.006694598589092493,
+      "boundary_shift": 0,
+      "context_diversity": 4,
+      "frequency": 27,
+      "cluster": 1
+    },
+    "𐀢": {
+      "positional_variance": 0.00624914700165391,
+      "boundary_shift": 0,
+      "context_diversity": 2,
+      "frequency": 18,
+      "cluster": 1
+    },
+    "𐀓": {
+      "positional_variance": 0.007554972544312477,
+      "boundary_shift": 0,
+      "context_diversity": 5,
+      "frequency": 55,
+      "cluster": 1
+    },
+    "𐀙": {
+      "positional_variance": 0.006284680217504501,
+      "boundary_shift": 0,
+      "context_diversity": 4,
+      "frequency": 22,
+      "cluster": 1
+    },
+    "<SIGN_UNK>": {
+      "positional_variance": 0.011452351696789265,
+      "boundary_shift": 0,
+      "context_diversity": 70,
+      "frequency": 281,
+      "cluster": 4
+    },
+    "𐀵": {
+      "positional_variance": 0.0045132325030863285,
+      "boundary_shift": 0,
+      "context_diversity": 1,
+      "frequency": 2,
+      "cluster": 1
+    },
+    "𐀑": {
+      "positional_variance": 0.005995173007249832,
+      "boundary_shift": 0,
+      "context_diversity": 4,
+      "frequency": 32,
+      "cluster": 1
+    },
+    "𐀛": {
+      "positional_variance": 0.009995403699576855,
+      "boundary_shift": 0,
+      "context_diversity": 4,
+      "frequency": 32,
+      "cluster": 1
+    },
+    "𐀒": {
+      "positional_variance": 0.0008639096631668508,
+      "boundary_shift": 0,
+      "context_diversity": 1,
+      "frequency": 2,
+      "cluster": 1
+    },
+    "𐀀": {
+      "positional_variance": 0.017473723739385605,
+      "boundary_shift": 0,
+      "context_diversity": 4,
+      "frequency": 35,
+      "cluster": 2
+    },
+    "𐀂": {
+      "positional_variance": 0.009158724918961525,
+      "boundary_shift": 0,
+      "context_diversity": 3,
+      "frequency": 15,
+      "cluster": 2
+    },
+    "𐀪": {
+      "positional_variance": 0.0041360571049153805,
+      "boundary_shift": 0,
+      "context_diversity": 2,
+      "frequency": 39,
+      "cluster": 1
+    },
+    "𐀴": {
+      "positional_variance": 0.005752034951001406,
+      "boundary_shift": 0,
+      "context_diversity": 3,
+      "frequency": 21,
+      "cluster": 1
+    },
+    "𐀩": {
+      "positional_variance": 0.008016440086066723,
+      "boundary_shift": 0,
+      "context_diversity": 4,
+      "frequency": 28,
+      "cluster": 1
+    },
+    "▁": {
+      "positional_variance": 0.00023682603205088526,
+      "boundary_shift": 0,
+      "context_diversity": 382,
+      "frequency": 883,
+      "cluster": 0
+    },
+    "𐀭": {
+      "positional_variance": 0.006736478302627802,
+      "boundary_shift": 0,
+      "context_diversity": 2,
+      "frequency": 18,
+      "cluster": 1
+    },
+    "𐀮": {
+      "positional_variance": 0.008006484247744083,
+      "boundary_shift": 0,
+      "context_diversity": 3,
+      "frequency": 20,
+      "cluster": 1
+    },
+    "𐀖": {
+      "positional_variance": 0.005562999751418829,
+      "boundary_shift": 0,
+      "context_diversity": 2,
+      "frequency": 22,
+      "cluster": 1
+    },
+    "𐀬": {
+      "positional_variance": 0.0055312286131083965,
+      "boundary_shift": 0,
+      "context_diversity": 3,
+      "frequency": 26,
+      "cluster": 1
+    },
+    "𐀃": {
+      "positional_variance": 0.010803746990859509,
+      "boundary_shift": 0,
+      "context_diversity": 3,
+      "frequency": 7,
+      "cluster": 2
+    },
+    "𐀯": {
+      "positional_variance": 0.008477543480694294,
+      "boundary_shift": 0,
+      "context_diversity": 5,
+      "frequency": 29,
+      "cluster": 1
+    },
+    "𐀕": {
+      "positional_variance": 0.0013701248681172729,
+      "boundary_shift": 0,
+      "context_diversity": 1,
+      "frequency": 2,
+      "cluster": 1
+    },
+    "𐀱": {
+      "positional_variance": 0.004680102225393057,
+      "boundary_shift": 0,
+      "context_diversity": 2,
+      "frequency": 18,
+      "cluster": 1
+    },
+    "𐀋": {
+      "positional_variance": 0.0032028546556830406,
+      "boundary_shift": 0,
+      "context_diversity": 2,
+      "frequency": 2,
+      "cluster": 1
+    },
+    "𐀨": {
+      "positional_variance": 0.007472951430827379,
+      "boundary_shift": 0,
+      "context_diversity": 4,
+      "frequency": 49,
+      "cluster": 1
+    },
+    "𐀠": {
+      "positional_variance": 0.0077895247377455235,
+      "boundary_shift": 0,
+      "context_diversity": 2,
+      "frequency": 10,
+      "cluster": 1
+    },
+    "𐀅": {
+      "positional_variance": 0.004641232546418905,
+      "boundary_shift": 0,
+      "context_diversity": 4,
+      "frequency": 36,
+      "cluster": 2
+    },
+    "𐀤": {
+      "positional_variance": 0.0053788102231919765,
+      "boundary_shift": 0,
+      "context_diversity": 2,
+      "frequency": 6,
+      "cluster": 1
+    },
+    "𐀥": {
+      "positional_variance": 0.00454263761639595,
+      "boundary_shift": 0,
+      "context_diversity": 4,
+      "frequency": 15,
+      "cluster": 1
+    },
+    "𐀔": {
+      "positional_variance": 0.00927828997373581,
+      "boundary_shift": 0,
+      "context_diversity": 4,
+      "frequency": 33,
+      "cluster": 1
+    },
+    "𐀄": {
+      "positional_variance": 0.008222519420087337,
+      "boundary_shift": 0,
+      "context_diversity": 3,
+      "frequency": 9,
+      "cluster": 3
+    }
+  },
+  "shuffled_control": {
+    "real_vs_shuffled_role_agreement": 0.75,
+    "profile": {
+      "𐀇": {
+        "positional_variance": 0.014464358799159527,
+        "boundary_shift": 0,
+        "context_diversity": 3,
+        "frequency": 32
+      },
+      "𐀏": {
+        "positional_variance": 0.007560499012470245,
+        "boundary_shift": 0,
+        "context_diversity": 5,
+        "frequency": 42
+      },
+      "𐀳": {
+        "positional_variance": 0.006575221661478281,
+        "boundary_shift": 0,
+        "context_diversity": 3,
+        "frequency": 28
+      },
+      "𐀷": {
+        "positional_variance": 0.004811206366866827,
+        "boundary_shift": 0,
+        "context_diversity": 2,
+        "frequency": 9
+      },
+      "𐀫": {
+        "positional_variance": 0.0052126371301710606,
+        "boundary_shift": 0,
+        "context_diversity": 4,
+        "frequency": 66
+      },
+      "𐀝": {
+        "positional_variance": 0.004925789311528206,
+        "boundary_shift": 0,
+        "context_diversity": 2,
+        "frequency": 12
+      },
+      "𐀽": {
+        "positional_variance": 3.9733124415617153e-19,
+        "boundary_shift": 0,
+        "context_diversity": 1,
+        "frequency": 5
+      },
+      "𐀚": {
+        "positional_variance": 0.005602347198873758,
+        "boundary_shift": 0,
+        "context_diversity": 3,
+        "frequency": 14
+      },
+      "𐀆": {
+        "positional_variance": 0.00633084075525403,
+        "boundary_shift": 0,
+        "context_diversity": 1,
+        "frequency": 14
+      },
+      "𐀲": {
+        "positional_variance": 0.006786705926060677,
+        "boundary_shift": 0,
+        "context_diversity": 5,
+        "frequency": 48
+      },
+      "𐀘": {
+        "positional_variance": 0.004567211028188467,
+        "boundary_shift": 0,
+        "context_diversity": 1,
+        "frequency": 7
+      },
+      "𐀐": {
+        "positional_variance": 0.004713555332273245,
+        "boundary_shift": 0,
+        "context_diversity": 2,
+        "frequency": 4
+      },
+      "</s>": {
+        "positional_variance": 0.018740877509117126,
+        "boundary_shift": 0,
+        "context_diversity": 63,
+        "frequency": 100
+      },
+      "𐀎": {
+        "positional_variance": 0.00678268214687705,
+        "boundary_shift": 0,
+        "context_diversity": 3,
+        "frequency": 18
+      },
+      "𐀁": {
+        "positional_variance": 0,
+        "boundary_shift": 0,
+        "context_diversity": 1,
+        "frequency": 1
+      },
+      "𐀉": {
+        "positional_variance": 0.022648364305496216,
+        "boundary_shift": 0,
+        "context_diversity": 4,
+        "frequency": 20
+      },
+      "𐀊": {
+        "positional_variance": 0.023486942052841187,
+        "boundary_shift": 0,
+        "context_diversity": 3,
+        "frequency": 19
+      },
+      "𐀣": {
+        "positional_variance": 0.0056931390427052975,
+        "boundary_shift": 0,
+        "context_diversity": 3,
+        "frequency": 6
+      },
+      "𐀞": {
+        "positional_variance": 0.006002531852573156,
+        "boundary_shift": 0,
+        "context_diversity": 2,
+        "frequency": 28
+      },
+      "𐀹": {
+        "positional_variance": 0.003943534102290869,
+        "boundary_shift": 0,
+        "context_diversity": 2,
+        "frequency": 7
+      },
+      "𐀼": {
+        "positional_variance": 0.0008251129765994847,
+        "boundary_shift": 0,
+        "context_diversity": 2,
+        "frequency": 2
+      },
+      "𐀶": {
+        "positional_variance": 0.004730525426566601,
+        "boundary_shift": 0,
+        "context_diversity": 2,
+        "frequency": 24
+      },
+      "𐀢": {
+        "positional_variance": 0.005141535773873329,
+        "boundary_shift": 0,
+        "context_diversity": 2,
+        "frequency": 13
+      },
+      "𐀓": {
+        "positional_variance": 0.008090274408459663,
+        "boundary_shift": 0,
+        "context_diversity": 5,
+        "frequency": 91
+      },
+      "𐀙": {
+        "positional_variance": 0.005307174753397703,
+        "boundary_shift": 0,
+        "context_diversity": 4,
+        "frequency": 32
+      },
+      "<SIGN_UNK>": {
+        "positional_variance": 0.010347587056457996,
+        "boundary_shift": 0,
+        "context_diversity": 80,
+        "frequency": 354
+      },
+      "𐀵": {
+        "positional_variance": 0.0033996303100138903,
+        "boundary_shift": 0,
+        "context_diversity": 2,
+        "frequency": 4
+      },
+      "𐀛": {
+        "positional_variance": 0.007891248911619186,
+        "boundary_shift": 0,
+        "context_diversity": 4,
+        "frequency": 36
+      },
+      "𐀑": {
+        "positional_variance": 0.005432385951280594,
+        "boundary_shift": 0,
+        "context_diversity": 3,
+        "frequency": 41
+      },
+      "𐀒": {
+        "positional_variance": 0.0027568333316594362,
+        "boundary_shift": 0,
+        "context_diversity": 1,
+        "frequency": 2
+      },
+      "𐀀": {
+        "positional_variance": 0.016685115173459053,
+        "boundary_shift": 0,
+        "context_diversity": 5,
+        "frequency": 34
+      },
+      "𐀂": {
+        "positional_variance": 0.009647446684539318,
+        "boundary_shift": 0,
+        "context_diversity": 5,
+        "frequency": 38
+      },
+      "𐀪": {
+        "positional_variance": 0.005424352828413248,
+        "boundary_shift": 0,
+        "context_diversity": 3,
+        "frequency": 28
+      },
+      "𐀴": {
+        "positional_variance": 0.0058023096062242985,
+        "boundary_shift": 0,
+        "context_diversity": 2,
+        "frequency": 20
+      },
+      "𐀩": {
+        "positional_variance": 0.005636993329972029,
+        "boundary_shift": 0,
+        "context_diversity": 5,
+        "frequency": 36
+      },
+      "▁": {
+        "positional_variance": 0.00016037319437600672,
+        "boundary_shift": 0,
+        "context_diversity": 654,
+        "frequency": 1157
+      },
+      "𐀭": {
+        "positional_variance": 0.006679518613964319,
+        "boundary_shift": 0,
+        "context_diversity": 4,
+        "frequency": 55
+      },
+      "𐀮": {
+        "positional_variance": 0.005174982827156782,
+        "boundary_shift": 0,
+        "context_diversity": 2,
+        "frequency": 8
+      },
+      "𐀖": {
+        "positional_variance": 0.005479997489601374,
+        "boundary_shift": 0,
+        "context_diversity": 3,
+        "frequency": 34
+      },
+      "𐀬": {
+        "positional_variance": 0.004123450722545385,
+        "boundary_shift": 0,
+        "context_diversity": 4,
+        "frequency": 38
+      },
+      "𐀃": {
+        "positional_variance": 0.0022875345312058926,
+        "boundary_shift": 0,
+        "context_diversity": 2,
+        "frequency": 3
+      },
+      "𐀯": {
+        "positional_variance": 0.009289431385695934,
+        "boundary_shift": 0,
+        "context_diversity": 5,
+        "frequency": 51
+      },
+      "𐀕": {
+        "positional_variance": 0.004227931145578623,
+        "boundary_shift": 0,
+        "context_diversity": 3,
+        "frequency": 8
+      },
+      "𐀱": {
+        "positional_variance": 0.005705877672880888,
+        "boundary_shift": 0,
+        "context_diversity": 4,
+        "frequency": 16
+      },
+      "𐀋": {
+        "positional_variance": 0.0010364468907937407,
+        "boundary_shift": 0,
+        "context_diversity": 1,
+        "frequency": 2
+      },
+      "𐀨": {
+        "positional_variance": 0.007410973310470581,
+        "boundary_shift": 0,
+        "context_diversity": 4,
+        "frequency": 74
+      },
+      "𐀅": {
+        "positional_variance": 0.009022065438330173,
+        "boundary_shift": 0,
+        "context_diversity": 5,
+        "frequency": 55
+      },
+      "𐀠": {
+        "positional_variance": 0.0082321772351861,
+        "boundary_shift": 0,
+        "context_diversity": 2,
+        "frequency": 12
+      },
+      "𐀤": {
+        "positional_variance": 0.005357398185878992,
+        "boundary_shift": 0,
+        "context_diversity": 3,
+        "frequency": 14
+      },
+      "𐀥": {
+        "positional_variance": 0.0037928668316453695,
+        "boundary_shift": 0,
+        "context_diversity": 2,
+        "frequency": 9
+      },
+      "𐀔": {
+        "positional_variance": 0.005564562976360321,
+        "boundary_shift": 0,
+        "context_diversity": 3,
+        "frequency": 39
+      },
+      "𐀄": {
+        "positional_variance": 0.009805102832615376,
+        "boundary_shift": 0,
+        "context_diversity": 4,
+        "frequency": 26
+      }
+    },
+    "roles": {
+      "𐀇": "content_like",
+      "𐀏": "content_like",
+      "𐀳": "content_like",
+      "𐀷": "fixed_marker",
+      "𐀫": "content_like",
+      "𐀝": "fixed_marker",
+      "𐀽": "fixed_marker",
+      "𐀚": "content_like",
+      "𐀆": "fixed_marker",
+      "𐀲": "content_like",
+      "𐀘": "fixed_marker",
+      "𐀐": "rare",
+      "</s>": "connector",
+      "𐀎": "content_like",
+      "𐀁": "rare",
+      "𐀉": "content_like",
+      "𐀊": "content_like",
+      "𐀣": "content_like",
+      "𐀞": "fixed_marker",
+      "𐀹": "fixed_marker",
+      "𐀼": "rare",
+      "𐀶": "fixed_marker",
+      "𐀢": "fixed_marker",
+      "𐀓": "content_like",
+      "𐀙": "content_like",
+      "<SIGN_UNK>": "connector",
+      "𐀵": "rare",
+      "𐀛": "content_like",
+      "𐀑": "content_like",
+      "𐀒": "rare",
+      "𐀀": "content_like",
+      "𐀂": "content_like",
+      "𐀪": "content_like",
+      "𐀴": "fixed_marker",
+      "𐀩": "content_like",
+      "▁": "connector",
+      "𐀭": "content_like",
+      "𐀮": "fixed_marker",
+      "𐀖": "content_like",
+      "𐀬": "content_like",
+      "𐀃": "rare",
+      "𐀯": "content_like",
+      "𐀕": "content_like",
+      "𐀱": "content_like",
+      "𐀋": "rare",
+      "𐀨": "content_like",
+      "𐀅": "content_like",
+      "𐀠": "fixed_marker",
+      "𐀤": "content_like",
+      "𐀥": "fixed_marker",
+      "𐀔": "content_like",
+      "𐀄": "content_like"
+    }
+  }
+}

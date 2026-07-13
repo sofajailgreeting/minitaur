@@ -1,0 +1,30 @@
+docs/external_docs
+myenv/
+__pycache__/
+*.pyc
+.env
+notebooks/outputs/phase2/
+notebooks/outputs/phase3/
+CLAUDE.md
+.vscode/
+
+# scripts/download/: keep source (.py, .ml) + sigla_documents_full.json
+# (the one artifact notebook 01 actually reads). Everything below is a
+# regenerable intermediate or compiled build artifact of that pipeline --
+# stays cached on disk, just not git-tracked.
+scripts/download/database.js
+scripts/download/sigla_data.bin
+scripts/download/sigla_signs.bin
+scripts/download/sigla_data.marshal
+scripts/download/sigla_signs.marshal
+scripts/download/dump_sigla
+scripts/download/dump_sigla.exe
+scripts/download/dump_sigla.cmi
+scripts/download/dump_sigla.cmo
+scripts/download/dump_to_json
+scripts/download/dump_to_json.exe
+scripts/download/dump_to_json.cmi
+scripts/download/dump_to_json.cmo
+scripts/download/sigla_documents.json
+scripts/download/sigla_documents_fixed.json
+scripts/download/sigla_documents_perfect_ref.json

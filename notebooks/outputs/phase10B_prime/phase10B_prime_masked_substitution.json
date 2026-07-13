@@ -1,0 +1,5893 @@
+{
+  "summary": {
+    "mean_within_delta": NaN,
+    "mean_cross_delta": 0.2862137831172385,
+    "std_within_delta": NaN,
+    "std_cross_delta": 3.2327461215526805,
+    "n_within": 0,
+    "n_cross": 735,
+    "functional_class_hypothesis_supported": false
+  },
+  "experiments": [
+    {
+      "position": 7,
+      "original": "\ud800\udc16",
+      "within_token": null,
+      "cross_token": "\ud800\udc03",
+      "within_delta": null,
+      "cross_delta": -9.131650924682617
+    },
+    {
+      "position": 15,
+      "original": "\ud800\udc32",
+      "within_token": null,
+      "cross_token": "\ud800\udc25",
+      "within_delta": null,
+      "cross_delta": 8.106231689453125e-05
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc00",
+      "within_token": null,
+      "cross_token": "\ud800\udc2c",
+      "within_delta": null,
+      "cross_delta": 3.2125024795532227
+    },
+    {
+      "position": 10,
+      "original": "\ud800\udc1e",
+      "within_token": null,
+      "cross_token": "\ud800\udc09",
+      "within_delta": null,
+      "cross_delta": -3.4055356979370117
+    },
+    {
+      "position": 16,
+      "original": "\ud800\udc20",
+      "within_token": null,
+      "cross_token": "\ud800\udc05",
+      "within_delta": null,
+      "cross_delta": -3.4541807174682617
+    },
+    {
+      "position": 23,
+      "original": "\ud800\udc2f",
+      "within_token": null,
+      "cross_token": "\ud800\udc25",
+      "within_delta": null,
+      "cross_delta": 3.814697265625e-05
+    },
+    {
+      "position": 38,
+      "original": "\ud800\udc25",
+      "within_token": null,
+      "cross_token": "\ud800\udc2a",
+      "within_delta": null,
+      "cross_delta": -8.7738037109375e-05
+    },
+    {
+      "position": 26,
+      "original": "\ud800\udc13",
+      "within_token": null,
+      "cross_token": "\ud800\udc22",
+      "within_delta": null,
+      "cross_delta": 2.86102294921875e-05
+    },
+    {
+      "position": 44,
+      "original": "\ud800\udc2c",
+      "within_token": null,
+      "cross_token": "\ud800\udc3d",
+      "within_delta": null,
+      "cross_delta": -3.24249267578125e-05
+    },
+    {
+      "position": 18,
+      "original": "\ud800\udc31",
+      "within_token": null,
+      "cross_token": "\ud800\udc2b",
+      "within_delta": null,
+      "cross_delta": -2.765655517578125e-05
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc0a",
+      "within_token": null,
+      "cross_token": "\ud800\udc36",
+      "within_delta": null,
+      "cross_delta": 5.098155975341797
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc20",
+      "within_token": null,
+      "cross_token": "\ud800\udc02",
+      "within_delta": null,
+      "cross_delta": -5.161137580871582
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc0a",
+      "within_token": null,
+      "cross_token": "\ud800\udc10",
+      "within_delta": null,
+      "cross_delta": 5.246325492858887
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc0a",
+      "within_token": null,
+      "cross_token": "\ud800\udc15",
+      "within_delta": null,
+      "cross_delta": 5.098115921020508
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc20",
+      "within_token": null,
+      "cross_token": "\ud800\udc01",
+      "within_delta": null,
+      "cross_delta": -5.872251510620117
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc16",
+      "within_token": null,
+      "cross_token": "\ud800\udc2e",
+      "within_delta": null,
+      "cross_delta": -5.245208740234375e-05
+    },
+    {
+      "position": 20,
+      "original": "\ud800\udc2b",
+      "within_token": null,
+      "cross_token": "\ud800\udc23",
+      "within_delta": null,
+      "cross_delta": 8.58306884765625e-06
+    },
+    {
+      "position": 7,
+      "original": "\ud800\udc11",
+      "within_token": null,
+      "cross_token": "\ud800\udc39",
+      "within_delta": null,
+      "cross_delta": -5.7220458984375e-05
+    },
+    {
+      "position": 18,
+      "original": "\ud800\udc00",
+      "within_token": null,
+      "cross_token": "\ud800\udc0f",
+      "within_delta": null,
+      "cross_delta": 3.6234397888183594
+    },
+    {
+      "position": 18,
+      "original": "\ud800\udc00",
+      "within_token": null,
+      "cross_token": "\ud800\udc09",
+      "within_delta": null,
+      "cross_delta": -0.34769153594970703
+    },
+    {
+      "position": 7,
+      "original": "\ud800\udc36",
+      "within_token": null,
+      "cross_token": "\ud800\udc09",
+      "within_delta": null,
+      "cross_delta": -3.0905628204345703
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc36",
+      "within_token": null,
+      "cross_token": "\ud800\udc1b",
+      "within_delta": null,
+      "cross_delta": 2.47955322265625e-05
+    },
+    {
+      "position": 6,
+      "original": "\ud800\udc19",
+      "within_token": null,
+      "cross_token": "\ud800\udc25",
+      "within_delta": null,
+      "cross_delta": 5.054473876953125e-05
+    },
+    {
+      "position": 6,
+      "original": "\ud800\udc19",
+      "within_token": null,
+      "cross_token": "\ud800\udc14",
+      "within_delta": null,
+      "cross_delta": -2.09808349609375e-05
+    },
+    {
+      "position": 6,
+      "original": "\ud800\udc19",
+      "within_token": null,
+      "cross_token": "\ud800\udc2f",
+      "within_delta": null,
+      "cross_delta": 9.5367431640625e-06
+    },
+    {
+      "position": 6,
+      "original": "\ud800\udc00",
+      "within_token": null,
+      "cross_token": "\ud800\udc11",
+      "within_delta": null,
+      "cross_delta": 3.2544126510620117
+    },
+    {
+      "position": 9,
+      "original": "\ud800\udc14",
+      "within_token": null,
+      "cross_token": "\ud800\udc39",
+      "within_delta": null,
+      "cross_delta": 7.43865966796875e-05
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc31",
+      "within_token": null,
+      "cross_token": "\ud800\udc11",
+      "within_delta": null,
+      "cross_delta": 3.337860107421875e-05
+    },
+    {
+      "position": 11,
+      "original": "\ud800\udc2e",
+      "within_token": null,
+      "cross_token": "\ud800\udc32",
+      "within_delta": null,
+      "cross_delta": 9.34600830078125e-05
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc31",
+      "within_token": null,
+      "cross_token": "\ud800\udc01",
+      "within_delta": null,
+      "cross_delta": -3.4635658264160156
+    },
+    {
+      "position": 10,
+      "original": "\ud800\udc13",
+      "within_token": null,
+      "cross_token": "\ud800\udc36",
+      "within_delta": null,
+      "cross_delta": 2.765655517578125e-05
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc2d",
+      "within_token": null,
+      "cross_token": "\ud800\udc0f",
+      "within_delta": null,
+      "cross_delta": 3.814697265625e-06
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc2b",
+      "within_token": null,
+      "cross_token": "\ud800\udc2a",
+      "within_delta": null,
+      "cross_delta": 0.00012445449829101562
+    },
+    {
+      "position": 7,
+      "original": "\ud800\udc11",
+      "within_token": null,
+      "cross_token": "\ud800\udc05",
+      "within_delta": null,
+      "cross_delta": -5.856978416442871
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc2d",
+      "within_token": null,
+      "cross_token": "\ud800\udc14",
+      "within_delta": null,
+      "cross_delta": -1.3828277587890625e-05
+    },
+    {
+      "position": 21,
+      "original": "\ud800\udc1b",
+      "within_token": null,
+      "cross_token": "\ud800\udc3d",
+      "within_delta": null,
+      "cross_delta": 6.67572021484375e-06
+    },
+    {
+      "position": 31,
+      "original": "\ud800\udc39",
+      "within_token": null,
+      "cross_token": "\ud800\udc18",
+      "within_delta": null,
+      "cross_delta": -3.910064697265625e-05
+    },
+    {
+      "position": 9,
+      "original": "\ud800\udc14",
+      "within_token": null,
+      "cross_token": "\ud800\udc0f",
+      "within_delta": null,
+      "cross_delta": 4.57763671875e-05
+    },
+    {
+      "position": 11,
+      "original": "\ud800\udc02",
+      "within_token": null,
+      "cross_token": "\ud800\udc05",
+      "within_delta": null,
+      "cross_delta": -0.525599479675293
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc1b",
+      "within_token": null,
+      "cross_token": "\ud800\udc18",
+      "within_delta": null,
+      "cross_delta": -1.239776611328125e-05
+    },
+    {
+      "position": 10,
+      "original": "\ud800\udc1e",
+      "within_token": null,
+      "cross_token": "\ud800\udc16",
+      "within_delta": null,
+      "cross_delta": 1.9073486328125e-05
+    },
+    {
+      "position": 25,
+      "original": "\ud800\udc02",
+      "within_token": null,
+      "cross_token": "\ud800\udc23",
+      "within_delta": null,
+      "cross_delta": 3.2834835052490234
+    },
+    {
+      "position": 33,
+      "original": "\ud800\udc13",
+      "within_token": null,
+      "cross_token": "\ud800\udc12",
+      "within_delta": null,
+      "cross_delta": -3.814697265625e-06
+    },
+    {
+      "position": 17,
+      "original": "\ud800\udc1e",
+      "within_token": null,
+      "cross_token": "\ud800\udc29",
+      "within_delta": null,
+      "cross_delta": 1.430511474609375e-05
+    },
+    {
+      "position": 31,
+      "original": "\ud800\udc31",
+      "within_token": null,
+      "cross_token": "\ud800\udc12",
+      "within_delta": null,
+      "cross_delta": 4.00543212890625e-05
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc19",
+      "within_token": null,
+      "cross_token": "\ud800\udc24",
+      "within_delta": null,
+      "cross_delta": -3.814697265625e-06
+    },
+    {
+      "position": 23,
+      "original": "\ud800\udc31",
+      "within_token": null,
+      "cross_token": "\ud800\udc1a",
+      "within_delta": null,
+      "cross_delta": -2.765655517578125e-05
+    },
+    {
+      "position": 25,
+      "original": "\ud800\udc28",
+      "within_token": null,
+      "cross_token": "\u2581",
+      "within_delta": null,
+      "cross_delta": 2.787541389465332
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc11",
+      "within_token": null,
+      "cross_token": "\ud800\udc36",
+      "within_delta": null,
+      "cross_delta": -2.6702880859375e-05
+    },
+    {
+      "position": 25,
+      "original": "\ud800\udc28",
+      "within_token": null,
+      "cross_token": "\ud800\udc2b",
+      "within_delta": null,
+      "cross_delta": -2.765655517578125e-05
+    },
+    {
+      "position": 18,
+      "original": "\ud800\udc2b",
+      "within_token": null,
+      "cross_token": "\ud800\udc18",
+      "within_delta": null,
+      "cross_delta": 2.09808349609375e-05
+    },
+    {
+      "position": 8,
+      "original": "\ud800\udc2b",
+      "within_token": null,
+      "cross_token": "\ud800\udc12",
+      "within_delta": null,
+      "cross_delta": 3.814697265625e-06
+    },
+    {
+      "position": 10,
+      "original": "\ud800\udc09",
+      "within_token": null,
+      "cross_token": "\ud800\udc07",
+      "within_delta": null,
+      "cross_delta": 0.24884986877441406
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc16",
+      "within_token": null,
+      "cross_token": "\ud800\udc25",
+      "within_delta": null,
+      "cross_delta": 6.103515625e-05
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc09",
+      "within_token": null,
+      "cross_token": "\ud800\udc1d",
+      "within_delta": null,
+      "cross_delta": 9.528711318969727
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc1e",
+      "within_token": null,
+      "cross_token": "\ud800\udc36",
+      "within_delta": null,
+      "cross_delta": 0.0
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc25",
+      "within_token": null,
+      "cross_token": "\ud800\udc16",
+      "within_delta": null,
+      "cross_delta": -8.20159912109375e-05
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc1e",
+      "within_token": null,
+      "cross_token": "\ud800\udc2a",
+      "within_delta": null,
+      "cross_delta": -4.76837158203125e-06
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc1e",
+      "within_token": null,
+      "cross_token": "\ud800\udc2e",
+      "within_delta": null,
+      "cross_delta": -6.008148193359375e-05
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc1e",
+      "within_token": null,
+      "cross_token": "\ud800\udc15",
+      "within_delta": null,
+      "cross_delta": -4.863739013671875e-05
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc28",
+      "within_token": null,
+      "cross_token": "\ud800\udc06",
+      "within_delta": null,
+      "cross_delta": -4.255396842956543
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc28",
+      "within_token": null,
+      "cross_token": "\ud800\udc39",
+      "within_delta": null,
+      "cross_delta": 8.392333984375e-05
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc06",
+      "within_token": null,
+      "cross_token": "\ud800\udc2f",
+      "within_delta": null,
+      "cross_delta": 6.148393630981445
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc06",
+      "within_token": null,
+      "cross_token": "\u2581",
+      "within_delta": null,
+      "cross_delta": 12.641699433326721
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc28",
+      "within_token": null,
+      "cross_token": "\ud800\udc34",
+      "within_delta": null,
+      "cross_delta": 1.52587890625e-05
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc11",
+      "within_token": null,
+      "cross_token": "\ud800\udc0b",
+      "within_delta": null,
+      "cross_delta": -1.71661376953125e-05
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc11",
+      "within_token": null,
+      "cross_token": "\ud800\udc39",
+      "within_delta": null,
+      "cross_delta": 5.7220458984375e-06
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc11",
+      "within_token": null,
+      "cross_token": "\ud800\udc06",
+      "within_delta": null,
+      "cross_delta": -9.818022727966309
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc2a",
+      "within_token": null,
+      "cross_token": "\ud800\udc22",
+      "within_delta": null,
+      "cross_delta": 2.09808349609375e-05
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc28",
+      "within_token": null,
+      "cross_token": "\ud800\udc01",
+      "within_delta": null,
+      "cross_delta": -6.326907157897949
+    },
+    {
+      "position": 46,
+      "original": "\ud800\udc2e",
+      "within_token": null,
+      "cross_token": "\ud800\udc39",
+      "within_delta": null,
+      "cross_delta": 7.343292236328125e-05
+    },
+    {
+      "position": 36,
+      "original": "\ud800\udc1d",
+      "within_token": null,
+      "cross_token": "\ud800\udc1b",
+      "within_delta": null,
+      "cross_delta": -2.384185791015625e-05
+    },
+    {
+      "position": 10,
+      "original": "\ud800\udc25",
+      "within_token": null,
+      "cross_token": "\ud800\udc20",
+      "within_delta": null,
+      "cross_delta": -2.765655517578125e-05
+    },
+    {
+      "position": 39,
+      "original": "\ud800\udc04",
+      "within_token": null,
+      "cross_token": "\ud800\udc1b",
+      "within_delta": null,
+      "cross_delta": 2.6393442153930664
+    },
+    {
+      "position": 36,
+      "original": "\ud800\udc1d",
+      "within_token": null,
+      "cross_token": "\ud800\udc28",
+      "within_delta": null,
+      "cross_delta": 3.337860107421875e-05
+    },
+    {
+      "position": 41,
+      "original": "\ud800\udc2f",
+      "within_token": null,
+      "cross_token": "\ud800\udc28",
+      "within_delta": null,
+      "cross_delta": 7.2479248046875e-05
+    },
+    {
+      "position": 46,
+      "original": "\ud800\udc23",
+      "within_token": null,
+      "cross_token": "\ud800\udc2a",
+      "within_delta": null,
+      "cross_delta": 3.814697265625e-06
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc04",
+      "within_token": null,
+      "cross_token": "\ud800\udc28",
+      "within_delta": null,
+      "cross_delta": 3.3679580688476562
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc1e",
+      "within_token": null,
+      "cross_token": "\ud800\udc07",
+      "within_delta": null,
+      "cross_delta": -3.7061853408813477
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc1e",
+      "within_token": null,
+      "cross_token": "\ud800\udc00",
+      "within_delta": null,
+      "cross_delta": -3.384733200073242
+    },
+    {
+      "position": 94,
+      "original": "\ud800\udc33",
+      "within_token": null,
+      "cross_token": "\ud800\udc12",
+      "within_delta": null,
+      "cross_delta": 7.05718994140625e-05
+    },
+    {
+      "position": 58,
+      "original": "\ud800\udc11",
+      "within_token": null,
+      "cross_token": "\ud800\udc28",
+      "within_delta": null,
+      "cross_delta": -1.621246337890625e-05
+    },
+    {
+      "position": 115,
+      "original": "\ud800\udc05",
+      "within_token": null,
+      "cross_token": "\ud800\udc39",
+      "within_delta": null,
+      "cross_delta": 3.1078014373779297
+    },
+    {
+      "position": 59,
+      "original": "\ud800\udc05",
+      "within_token": null,
+      "cross_token": "\ud800\udc0e",
+      "within_delta": null,
+      "cross_delta": 2.8743958473205566
+    },
+    {
+      "position": 74,
+      "original": "\ud800\udc36",
+      "within_token": null,
+      "cross_token": "\ud800\udc25",
+      "within_delta": null,
+      "cross_delta": 5.14984130859375e-05
+    },
+    {
+      "position": 55,
+      "original": "\ud800\udc0a",
+      "within_token": null,
+      "cross_token": "\ud800\udc03",
+      "within_delta": null,
+      "cross_delta": 0.2673759460449219
+    },
+    {
+      "position": 56,
+      "original": "\ud800\udc13",
+      "within_token": null,
+      "cross_token": "\ud800\udc03",
+      "within_delta": null,
+      "cross_delta": -3.953838348388672
+    },
+    {
+      "position": 58,
+      "original": "\ud800\udc19",
+      "within_token": null,
+      "cross_token": "\ud800\udc00",
+      "within_delta": null,
+      "cross_delta": -3.893397331237793
+    },
+    {
+      "position": 10,
+      "original": "\ud800\udc14",
+      "within_token": null,
+      "cross_token": "\ud800\udc0f",
+      "within_delta": null,
+      "cross_delta": 5.7220458984375e-05
+    },
+    {
+      "position": 61,
+      "original": "\ud800\udc0a",
+      "within_token": null,
+      "cross_token": "\ud800\udc10",
+      "within_delta": null,
+      "cross_delta": 3.713043212890625
+    },
+    {
+      "position": 28,
+      "original": "\ud800\udc0f",
+      "within_token": null,
+      "cross_token": "\ud800\udc00",
+      "within_delta": null,
+      "cross_delta": -3.1520614624023438
+    },
+    {
+      "position": 23,
+      "original": "\ud800\udc19",
+      "within_token": null,
+      "cross_token": "\ud800\udc0a",
+      "within_delta": null,
+      "cross_delta": -3.165951728820801
+    },
+    {
+      "position": 12,
+      "original": "\ud800\udc2b",
+      "within_token": null,
+      "cross_token": "\ud800\udc05",
+      "within_delta": null,
+      "cross_delta": -3.2789525985717773
+    },
+    {
+      "position": 15,
+      "original": "\ud800\udc2c",
+      "within_token": null,
+      "cross_token": "\ud800\udc01",
+      "within_delta": null,
+      "cross_delta": -3.231077194213867
+    },
+    {
+      "position": 14,
+      "original": "\ud800\udc1d",
+      "within_token": null,
+      "cross_token": "\ud800\udc04",
+      "within_delta": null,
+      "cross_delta": -3.211310386657715
+    },
+    {
+      "position": 28,
+      "original": "\ud800\udc11",
+      "within_token": null,
+      "cross_token": "\ud800\udc22",
+      "within_delta": null,
+      "cross_delta": 1.049041748046875e-05
+    },
+    {
+      "position": 9,
+      "original": "\ud800\udc29",
+      "within_token": null,
+      "cross_token": "\ud800\udc2c",
+      "within_delta": null,
+      "cross_delta": 9.059906005859375e-05
+    },
+    {
+      "position": 31,
+      "original": "\ud800\udc19",
+      "within_token": null,
+      "cross_token": "\ud800\udc06",
+      "within_delta": null,
+      "cross_delta": -4.241205215454102
+    },
+    {
+      "position": 12,
+      "original": "\ud800\udc1e",
+      "within_token": null,
+      "cross_token": "\ud800\udc13",
+      "within_delta": null,
+      "cross_delta": -3.0517578125e-05
+    },
+    {
+      "position": 9,
+      "original": "\ud800\udc29",
+      "within_token": null,
+      "cross_token": "</s>",
+      "within_delta": null,
+      "cross_delta": 3.6589999198913574
+    },
+    {
+      "position": 46,
+      "original": "\ud800\udc28",
+      "within_token": null,
+      "cross_token": "\ud800\udc2e",
+      "within_delta": null,
+      "cross_delta": -0.00011539459228515625
+    },
+    {
+      "position": 66,
+      "original": "\ud800\udc05",
+      "within_token": null,
+      "cross_token": "\ud800\udc0e",
+      "within_delta": null,
+      "cross_delta": 3.262265205383301
+    },
+    {
+      "position": 15,
+      "original": "\ud800\udc0a",
+      "within_token": null,
+      "cross_token": "\ud800\udc34",
+      "within_delta": null,
+      "cross_delta": 3.47023868560791
+    },
+    {
+      "position": 70,
+      "original": "\ud800\udc28",
+      "within_token": null,
+      "cross_token": "\ud800\udc29",
+      "within_delta": null,
+      "cross_delta": 1.621246337890625e-05
+    },
+    {
+      "position": 64,
+      "original": "\ud800\udc29",
+      "within_token": null,
+      "cross_token": "\ud800\udc1e",
+      "within_delta": null,
+      "cross_delta": 2.288818359375e-05
+    },
+    {
+      "position": 44,
+      "original": "\ud800\udc2d",
+      "within_token": null,
+      "cross_token": "\ud800\udc06",
+      "within_delta": null,
+      "cross_delta": -3.9501113891601562
+    },
+    {
+      "position": 6,
+      "original": "\ud800\udc22",
+      "within_token": null,
+      "cross_token": "\ud800\udc15",
+      "within_delta": null,
+      "cross_delta": -4.76837158203125e-05
+    },
+    {
+      "position": 58,
+      "original": "\ud800\udc11",
+      "within_token": null,
+      "cross_token": "\ud800\udc02",
+      "within_delta": null,
+      "cross_delta": -3.7800426483154297
+    },
+    {
+      "position": 70,
+      "original": "\ud800\udc11",
+      "within_token": null,
+      "cross_token": "\ud800\udc3d",
+      "within_delta": null,
+      "cross_delta": 0.0
+    },
+    {
+      "position": 53,
+      "original": "\ud800\udc05",
+      "within_token": null,
+      "cross_token": "\ud800\udc0e",
+      "within_delta": null,
+      "cross_delta": 4.345248222351074
+    },
+    {
+      "position": 8,
+      "original": "\ud800\udc0a",
+      "within_token": null,
+      "cross_token": "\ud800\udc29",
+      "within_delta": null,
+      "cross_delta": 3.957164764404297
+    },
+    {
+      "position": 8,
+      "original": "\ud800\udc0a",
+      "within_token": null,
+      "cross_token": "\ud800\udc0e",
+      "within_delta": null,
+      "cross_delta": 3.9571924209594727
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc2f",
+      "within_token": null,
+      "cross_token": "\ud800\udc0e",
+      "within_delta": null,
+      "cross_delta": 4.00543212890625e-05
+    },
+    {
+      "position": 23,
+      "original": "\ud800\udc04",
+      "within_token": null,
+      "cross_token": "\ud800\udc25",
+      "within_delta": null,
+      "cross_delta": 3.3996171951293945
+    },
+    {
+      "position": 20,
+      "original": "\ud800\udc2f",
+      "within_token": null,
+      "cross_token": "\ud800\udc1d",
+      "within_delta": null,
+      "cross_delta": -1.9073486328125e-05
+    },
+    {
+      "position": 8,
+      "original": "\ud800\udc1a",
+      "within_token": null,
+      "cross_token": "\ud800\udc2b",
+      "within_delta": null,
+      "cross_delta": -1.811981201171875e-05
+    },
+    {
+      "position": 9,
+      "original": "\ud800\udc16",
+      "within_token": null,
+      "cross_token": "\ud800\udc2c",
+      "within_delta": null,
+      "cross_delta": 4.291534423828125e-05
+    },
+    {
+      "position": 8,
+      "original": "\ud800\udc1a",
+      "within_token": null,
+      "cross_token": "\ud800\udc15",
+      "within_delta": null,
+      "cross_delta": -6.389617919921875e-05
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc1a",
+      "within_token": null,
+      "cross_token": "\ud800\udc06",
+      "within_delta": null,
+      "cross_delta": -3.547553062438965
+    },
+    {
+      "position": 9,
+      "original": "\ud800\udc16",
+      "within_token": null,
+      "cross_token": "\ud800\udc22",
+      "within_delta": null,
+      "cross_delta": 0.0
+    },
+    {
+      "position": 29,
+      "original": "\ud800\udc29",
+      "within_token": null,
+      "cross_token": "\ud800\udc34",
+      "within_delta": null,
+      "cross_delta": -9.5367431640625e-06
+    },
+    {
+      "position": 51,
+      "original": "\ud800\udc32",
+      "within_token": null,
+      "cross_token": "\ud800\udc1d",
+      "within_delta": null,
+      "cross_delta": -8.0108642578125e-05
+    },
+    {
+      "position": 23,
+      "original": "\ud800\udc2e",
+      "within_token": null,
+      "cross_token": "\u2581",
+      "within_delta": null,
+      "cross_delta": 3.7722697257995605
+    },
+    {
+      "position": 12,
+      "original": "\ud800\udc32",
+      "within_token": null,
+      "cross_token": "\ud800\udc0f",
+      "within_delta": null,
+      "cross_delta": 0.0
+    },
+    {
+      "position": 18,
+      "original": "\ud800\udc1e",
+      "within_token": null,
+      "cross_token": "\ud800\udc25",
+      "within_delta": null,
+      "cross_delta": -1.33514404296875e-05
+    },
+    {
+      "position": 8,
+      "original": "\ud800\udc28",
+      "within_token": null,
+      "cross_token": "\ud800\udc39",
+      "within_delta": null,
+      "cross_delta": -8.58306884765625e-06
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc28",
+      "within_token": null,
+      "cross_token": "\ud800\udc02",
+      "within_delta": null,
+      "cross_delta": -8.944111824035645
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc2f",
+      "within_token": null,
+      "cross_token": "\ud800\udc03",
+      "within_delta": null,
+      "cross_delta": -8.567727088928223
+    },
+    {
+      "position": 6,
+      "original": "\ud800\udc28",
+      "within_token": null,
+      "cross_token": "\ud800\udc34",
+      "within_delta": null,
+      "cross_delta": 2.86102294921875e-06
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc2f",
+      "within_token": null,
+      "cross_token": "\ud800\udc1e",
+      "within_delta": null,
+      "cross_delta": -1.9073486328125e-06
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc35",
+      "within_token": null,
+      "cross_token": "</s>",
+      "within_delta": null,
+      "cross_delta": 7.585144877433777
+    },
+    {
+      "position": 10,
+      "original": "\ud800\udc2b",
+      "within_token": null,
+      "cross_token": "\ud800\udc2f",
+      "within_delta": null,
+      "cross_delta": 2.86102294921875e-06
+    },
+    {
+      "position": 9,
+      "original": "\ud800\udc13",
+      "within_token": null,
+      "cross_token": "\ud800\udc05",
+      "within_delta": null,
+      "cross_delta": -3.7213010787963867
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc2b",
+      "within_token": null,
+      "cross_token": "</s>",
+      "within_delta": null,
+      "cross_delta": 11.360135210328735
+    },
+    {
+      "position": 10,
+      "original": "\ud800\udc2b",
+      "within_token": null,
+      "cross_token": "\ud800\udc1d",
+      "within_delta": null,
+      "cross_delta": -3.0517578125e-05
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc33",
+      "within_token": null,
+      "cross_token": "\ud800\udc0a",
+      "within_delta": null,
+      "cross_delta": -4.766231536865234
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc00",
+      "within_token": null,
+      "cross_token": "\ud800\udc02",
+      "within_delta": null,
+      "cross_delta": -0.3163280487060547
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc00",
+      "within_token": null,
+      "cross_token": "\ud800\udc2c",
+      "within_delta": null,
+      "cross_delta": 4.709262847900391
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc00",
+      "within_token": null,
+      "cross_token": "\ud800\udc05",
+      "within_delta": null,
+      "cross_delta": -0.30404186248779297
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc00",
+      "within_token": null,
+      "cross_token": "\ud800\udc0e",
+      "within_delta": null,
+      "cross_delta": 4.0352888107299805
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc1a",
+      "within_token": null,
+      "cross_token": "\ud800\udc36",
+      "within_delta": null,
+      "cross_delta": 0.00013065338134765625
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc1a",
+      "within_token": null,
+      "cross_token": "\ud800\udc35",
+      "within_delta": null,
+      "cross_delta": 2.002716064453125e-05
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc1a",
+      "within_token": null,
+      "cross_token": "\ud800\udc24",
+      "within_delta": null,
+      "cross_delta": 1.33514404296875e-05
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc32",
+      "within_token": null,
+      "cross_token": "\ud800\udc13",
+      "within_delta": null,
+      "cross_delta": -5.626678466796875e-05
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc1a",
+      "within_token": null,
+      "cross_token": "\ud800\udc36",
+      "within_delta": null,
+      "cross_delta": 0.00013065338134765625
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc32",
+      "within_token": null,
+      "cross_token": "\ud800\udc39",
+      "within_delta": null,
+      "cross_delta": 1.430511474609375e-05
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc32",
+      "within_token": null,
+      "cross_token": "\ud800\udc2a",
+      "within_delta": null,
+      "cross_delta": -6.103515625e-05
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc32",
+      "within_token": null,
+      "cross_token": "\ud800\udc06",
+      "within_delta": null,
+      "cross_delta": -3.7780628204345703
+    },
+    {
+      "position": 9,
+      "original": "\ud800\udc28",
+      "within_token": null,
+      "cross_token": "\ud800\udc32",
+      "within_delta": null,
+      "cross_delta": 3.719329833984375e-05
+    },
+    {
+      "position": 10,
+      "original": "\ud800\udc22",
+      "within_token": null,
+      "cross_token": "\ud800\udc28",
+      "within_delta": null,
+      "cross_delta": -3.0517578125e-05
+    },
+    {
+      "position": 14,
+      "original": "\ud800\udc14",
+      "within_token": null,
+      "cross_token": "\ud800\udc29",
+      "within_delta": null,
+      "cross_delta": 1.9073486328125e-05
+    },
+    {
+      "position": 39,
+      "original": "\ud800\udc0f",
+      "within_token": null,
+      "cross_token": "\ud800\udc11",
+      "within_delta": null,
+      "cross_delta": -2.09808349609375e-05
+    },
+    {
+      "position": 16,
+      "original": "\ud800\udc1e",
+      "within_token": null,
+      "cross_token": "\ud800\udc24",
+      "within_delta": null,
+      "cross_delta": -1.621246337890625e-05
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc1b",
+      "within_token": null,
+      "cross_token": "\ud800\udc35",
+      "within_delta": null,
+      "cross_delta": -6.008148193359375e-05
+    },
+    {
+      "position": 35,
+      "original": "\ud800\udc0f",
+      "within_token": null,
+      "cross_token": "\ud800\udc09",
+      "within_delta": null,
+      "cross_delta": -3.485626220703125
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc2a",
+      "within_token": null,
+      "cross_token": "\ud800\udc28",
+      "within_delta": null,
+      "cross_delta": 1.9073486328125e-05
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc2a",
+      "within_token": null,
+      "cross_token": "\ud800\udc2b",
+      "within_delta": null,
+      "cross_delta": 1.430511474609375e-05
+    },
+    {
+      "position": 6,
+      "original": "\ud800\udc0f",
+      "within_token": null,
+      "cross_token": "\ud800\udc2b",
+      "within_delta": null,
+      "cross_delta": -4.9591064453125e-05
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc2a",
+      "within_token": null,
+      "cross_token": "\ud800\udc23",
+      "within_delta": null,
+      "cross_delta": 3.4332275390625e-05
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc2a",
+      "within_token": null,
+      "cross_token": "\ud800\udc3d",
+      "within_delta": null,
+      "cross_delta": 3.337860107421875e-05
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc11",
+      "within_token": null,
+      "cross_token": "\ud800\udc20",
+      "within_delta": null,
+      "cross_delta": -2.6702880859375e-05
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc34",
+      "within_token": null,
+      "cross_token": "\ud800\udc3c",
+      "within_delta": null,
+      "cross_delta": -7.43865966796875e-05
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc34",
+      "within_token": null,
+      "cross_token": "\ud800\udc05",
+      "within_delta": null,
+      "cross_delta": -3.9404125213623047
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc11",
+      "within_token": null,
+      "cross_token": "\ud800\udc06",
+      "within_delta": null,
+      "cross_delta": -4.133146286010742
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc11",
+      "within_token": null,
+      "cross_token": "\ud800\udc0a",
+      "within_delta": null,
+      "cross_delta": -4.1380205154418945
+    },
+    {
+      "position": 31,
+      "original": "\ud800\udc07",
+      "within_token": null,
+      "cross_token": "\ud800\udc1a",
+      "within_delta": null,
+      "cross_delta": 4.1869001388549805
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc2e",
+      "within_token": null,
+      "cross_token": "\ud800\udc1b",
+      "within_delta": null,
+      "cross_delta": 5.340576171875e-05
+    },
+    {
+      "position": 31,
+      "original": "\ud800\udc07",
+      "within_token": null,
+      "cross_token": "\ud800\udc2a",
+      "within_delta": null,
+      "cross_delta": 4.186914443969727
+    },
+    {
+      "position": 9,
+      "original": "\ud800\udc2d",
+      "within_token": null,
+      "cross_token": "\ud800\udc2c",
+      "within_delta": null,
+      "cross_delta": 6.29425048828125e-05
+    },
+    {
+      "position": 31,
+      "original": "\ud800\udc07",
+      "within_token": null,
+      "cross_token": "\ud800\udc18",
+      "within_delta": null,
+      "cross_delta": 4.186960220336914
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc13",
+      "within_token": null,
+      "cross_token": "\ud800\udc12",
+      "within_delta": null,
+      "cross_delta": 3.814697265625e-06
+    },
+    {
+      "position": 26,
+      "original": "\ud800\udc2d",
+      "within_token": null,
+      "cross_token": "\ud800\udc3c",
+      "within_delta": null,
+      "cross_delta": 5.340576171875e-05
+    },
+    {
+      "position": 30,
+      "original": "\ud800\udc37",
+      "within_token": null,
+      "cross_token": "\ud800\udc07",
+      "within_delta": null,
+      "cross_delta": -4.383317947387695
+    },
+    {
+      "position": 21,
+      "original": "\ud800\udc29",
+      "within_token": null,
+      "cross_token": "\ud800\udc3c",
+      "within_delta": null,
+      "cross_delta": -3.24249267578125e-05
+    },
+    {
+      "position": 8,
+      "original": "\ud800\udc29",
+      "within_token": null,
+      "cross_token": "\ud800\udc02",
+      "within_delta": null,
+      "cross_delta": -4.428110122680664
+    },
+    {
+      "position": 14,
+      "original": "\ud800\udc01",
+      "within_token": null,
+      "cross_token": "\ud800\udc22",
+      "within_delta": null,
+      "cross_delta": 4.47559118270874
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc18",
+      "within_token": null,
+      "cross_token": "\ud800\udc2e",
+      "within_delta": null,
+      "cross_delta": -0.000133514404296875
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc28",
+      "within_token": null,
+      "cross_token": "\ud800\udc2e",
+      "within_delta": null,
+      "cross_delta": -0.000152587890625
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc22",
+      "within_token": null,
+      "cross_token": "\ud800\udc29",
+      "within_delta": null,
+      "cross_delta": -0.0001068115234375
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc1b",
+      "within_token": null,
+      "cross_token": "\ud800\udc25",
+      "within_delta": null,
+      "cross_delta": 2.47955322265625e-05
+    },
+    {
+      "position": 9,
+      "original": "\ud800\udc13",
+      "within_token": null,
+      "cross_token": "\ud800\udc15",
+      "within_delta": null,
+      "cross_delta": -1.9073486328125e-05
+    },
+    {
+      "position": 7,
+      "original": "\ud800\udc13",
+      "within_token": null,
+      "cross_token": "\ud800\udc12",
+      "within_delta": null,
+      "cross_delta": 2.86102294921875e-05
+    },
+    {
+      "position": 11,
+      "original": "\ud800\udc39",
+      "within_token": null,
+      "cross_token": "\ud800\udc0b",
+      "within_delta": null,
+      "cross_delta": -4.482269287109375e-05
+    },
+    {
+      "position": 9,
+      "original": "\ud800\udc13",
+      "within_token": null,
+      "cross_token": "\ud800\udc36",
+      "within_delta": null,
+      "cross_delta": -2.09808349609375e-05
+    },
+    {
+      "position": 13,
+      "original": "\ud800\udc2b",
+      "within_token": null,
+      "cross_token": "\ud800\udc0a",
+      "within_delta": null,
+      "cross_delta": -9.195755004882812
+    },
+    {
+      "position": 16,
+      "original": "\ud800\udc0f",
+      "within_token": null,
+      "cross_token": "\ud800\udc07",
+      "within_delta": null,
+      "cross_delta": -4.752538204193115
+    },
+    {
+      "position": 16,
+      "original": "\ud800\udc0f",
+      "within_token": null,
+      "cross_token": "\ud800\udc20",
+      "within_delta": null,
+      "cross_delta": -1.1920928955078125e-05
+    },
+    {
+      "position": 21,
+      "original": "\ud800\udc02",
+      "within_token": null,
+      "cross_token": "\ud800\udc2a",
+      "within_delta": null,
+      "cross_delta": 4.352965354919434
+    },
+    {
+      "position": 6,
+      "original": "\ud800\udc1b",
+      "within_token": null,
+      "cross_token": "\ud800\udc3d",
+      "within_delta": null,
+      "cross_delta": 2.86102294921875e-06
+    },
+    {
+      "position": 7,
+      "original": "\ud800\udc02",
+      "within_token": null,
+      "cross_token": "\ud800\udc16",
+      "within_delta": null,
+      "cross_delta": 3.695096969604492
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc2e",
+      "within_token": null,
+      "cross_token": "\ud800\udc01",
+      "within_delta": null,
+      "cross_delta": -3.6671295166015625
+    },
+    {
+      "position": 12,
+      "original": "\ud800\udc1e",
+      "within_token": null,
+      "cross_token": "\ud800\udc3d",
+      "within_delta": null,
+      "cross_delta": -2.86102294921875e-06
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc05",
+      "within_token": null,
+      "cross_token": "\ud800\udc29",
+      "within_delta": null,
+      "cross_delta": 4.03878116607666
+    },
+    {
+      "position": 13,
+      "original": "\ud800\udc2e",
+      "within_token": null,
+      "cross_token": "\ud800\udc2c",
+      "within_delta": null,
+      "cross_delta": 7.62939453125e-05
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc05",
+      "within_token": null,
+      "cross_token": "\ud800\udc16",
+      "within_delta": null,
+      "cross_delta": 4.038750648498535
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc04",
+      "within_token": null,
+      "cross_token": "\ud800\udc20",
+      "within_delta": null,
+      "cross_delta": 3.0814895629882812
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc0f",
+      "within_token": null,
+      "cross_token": "\ud800\udc16",
+      "within_delta": null,
+      "cross_delta": -1.9073486328125e-05
+    },
+    {
+      "position": 44,
+      "original": "\ud800\udc2c",
+      "within_token": null,
+      "cross_token": "\ud800\udc37",
+      "within_delta": null,
+      "cross_delta": 3.24249267578125e-05
+    },
+    {
+      "position": 15,
+      "original": "\ud800\udc07",
+      "within_token": null,
+      "cross_token": "\ud800\udc06",
+      "within_delta": null,
+      "cross_delta": 0.33054065704345703
+    },
+    {
+      "position": 47,
+      "original": "\ud800\udc1e",
+      "within_token": null,
+      "cross_token": "\ud800\udc35",
+      "within_delta": null,
+      "cross_delta": -6.771087646484375e-05
+    },
+    {
+      "position": 9,
+      "original": "\ud800\udc28",
+      "within_token": null,
+      "cross_token": "\ud800\udc1d",
+      "within_delta": null,
+      "cross_delta": -4.57763671875e-05
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc2d",
+      "within_token": null,
+      "cross_token": "</s>",
+      "within_delta": null,
+      "cross_delta": 2.347001075744629
+    },
+    {
+      "position": 26,
+      "original": "\ud800\udc11",
+      "within_token": null,
+      "cross_token": "\ud800\udc18",
+      "within_delta": null,
+      "cross_delta": -9.1552734375e-05
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc2d",
+      "within_token": null,
+      "cross_token": "\ud800\udc04",
+      "within_delta": null,
+      "cross_delta": -3.6503076553344727
+    },
+    {
+      "position": 34,
+      "original": "\ud800\udc18",
+      "within_token": null,
+      "cross_token": "\ud800\udc2d",
+      "within_delta": null,
+      "cross_delta": -2.574920654296875e-05
+    },
+    {
+      "position": 20,
+      "original": "\ud800\udc29",
+      "within_token": null,
+      "cross_token": "\ud800\udc23",
+      "within_delta": null,
+      "cross_delta": -9.441375732421875e-05
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc2d",
+      "within_token": null,
+      "cross_token": "\ud800\udc3d",
+      "within_delta": null,
+      "cross_delta": 1.9073486328125e-06
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc2d",
+      "within_token": null,
+      "cross_token": "\ud800\udc2c",
+      "within_delta": null,
+      "cross_delta": -1.9073486328125e-06
+    },
+    {
+      "position": 6,
+      "original": "\ud800\udc28",
+      "within_token": null,
+      "cross_token": "\ud800\udc15",
+      "within_delta": null,
+      "cross_delta": 9.822845458984375e-05
+    },
+    {
+      "position": 6,
+      "original": "\ud800\udc28",
+      "within_token": null,
+      "cross_token": "\ud800\udc2f",
+      "within_delta": null,
+      "cross_delta": 6.866455078125e-05
+    },
+    {
+      "position": 34,
+      "original": "\ud800\udc22",
+      "within_token": null,
+      "cross_token": "\ud800\udc04",
+      "within_delta": null,
+      "cross_delta": -7.204873085021973
+    },
+    {
+      "position": 30,
+      "original": "\ud800\udc11",
+      "within_token": null,
+      "cross_token": "\ud800\udc1b",
+      "within_delta": null,
+      "cross_delta": -8.58306884765625e-06
+    },
+    {
+      "position": 8,
+      "original": "\ud800\udc2b",
+      "within_token": null,
+      "cross_token": "\ud800\udc1a",
+      "within_delta": null,
+      "cross_delta": 0.0
+    },
+    {
+      "position": 8,
+      "original": "\ud800\udc2b",
+      "within_token": null,
+      "cross_token": "\ud800\udc1e",
+      "within_delta": null,
+      "cross_delta": 0.00012969970703125
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc2f",
+      "within_token": null,
+      "cross_token": "\ud800\udc1a",
+      "within_delta": null,
+      "cross_delta": -5.7220458984375e-05
+    },
+    {
+      "position": 13,
+      "original": "\ud800\udc37",
+      "within_token": null,
+      "cross_token": "\ud800\udc03",
+      "within_delta": null,
+      "cross_delta": -6.441957473754883
+    },
+    {
+      "position": 6,
+      "original": "\ud800\udc07",
+      "within_token": null,
+      "cross_token": "\ud800\udc1b",
+      "within_delta": null,
+      "cross_delta": 4.9330339431762695
+    },
+    {
+      "position": 11,
+      "original": "\ud800\udc09",
+      "within_token": null,
+      "cross_token": "\ud800\udc14",
+      "within_delta": null,
+      "cross_delta": 6.4696807861328125
+    },
+    {
+      "position": 13,
+      "original": "\ud800\udc37",
+      "within_token": null,
+      "cross_token": "\ud800\udc01",
+      "within_delta": null,
+      "cross_delta": -6.756868362426758
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc07",
+      "within_token": null,
+      "cross_token": "\ud800\udc33",
+      "within_delta": null,
+      "cross_delta": 4.626717567443848
+    },
+    {
+      "position": 17,
+      "original": "\ud800\udc29",
+      "within_token": null,
+      "cross_token": "\ud800\udc2d",
+      "within_delta": null,
+      "cross_delta": 3.147125244140625e-05
+    },
+    {
+      "position": 20,
+      "original": "\ud800\udc2d",
+      "within_token": null,
+      "cross_token": "\ud800\udc2c",
+      "within_delta": null,
+      "cross_delta": 0.0001049041748046875
+    },
+    {
+      "position": 35,
+      "original": "\ud800\udc14",
+      "within_token": null,
+      "cross_token": "\ud800\udc13",
+      "within_delta": null,
+      "cross_delta": 6.866455078125e-05
+    },
+    {
+      "position": 38,
+      "original": "\ud800\udc29",
+      "within_token": null,
+      "cross_token": "\ud800\udc01",
+      "within_delta": null,
+      "cross_delta": -3.573240280151367
+    },
+    {
+      "position": 25,
+      "original": "\ud800\udc13",
+      "within_token": null,
+      "cross_token": "\ud800\udc20",
+      "within_delta": null,
+      "cross_delta": 1.811981201171875e-05
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc32",
+      "within_token": null,
+      "cross_token": "\ud800\udc35",
+      "within_delta": null,
+      "cross_delta": -4.9591064453125e-05
+    },
+    {
+      "position": 9,
+      "original": "\ud800\udc1d",
+      "within_token": null,
+      "cross_token": "\u2581",
+      "within_delta": null,
+      "cross_delta": 3.3952693939208984
+    },
+    {
+      "position": 12,
+      "original": "\ud800\udc33",
+      "within_token": null,
+      "cross_token": "\ud800\udc07",
+      "within_delta": null,
+      "cross_delta": -3.843221664428711
+    },
+    {
+      "position": 18,
+      "original": "\ud800\udc13",
+      "within_token": null,
+      "cross_token": "\ud800\udc1d",
+      "within_delta": null,
+      "cross_delta": -2.193450927734375e-05
+    },
+    {
+      "position": 10,
+      "original": "\ud800\udc09",
+      "within_token": null,
+      "cross_token": "\ud800\udc1d",
+      "within_delta": null,
+      "cross_delta": 3.9272117614746094
+    },
+    {
+      "position": 21,
+      "original": "\ud800\udc09",
+      "within_token": null,
+      "cross_token": "\ud800\udc20",
+      "within_delta": null,
+      "cross_delta": 4.120852470397949
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc13",
+      "within_token": null,
+      "cross_token": "\ud800\udc1a",
+      "within_delta": null,
+      "cross_delta": -1.811981201171875e-05
+    },
+    {
+      "position": 23,
+      "original": "\ud800\udc36",
+      "within_token": null,
+      "cross_token": "\ud800\udc13",
+      "within_delta": null,
+      "cross_delta": -1.239776611328125e-05
+    },
+    {
+      "position": 8,
+      "original": "\ud800\udc32",
+      "within_token": null,
+      "cross_token": "\ud800\udc0f",
+      "within_delta": null,
+      "cross_delta": 1.9073486328125e-05
+    },
+    {
+      "position": 13,
+      "original": "\ud800\udc2d",
+      "within_token": null,
+      "cross_token": "\ud800\udc12",
+      "within_delta": null,
+      "cross_delta": -7.62939453125e-06
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc0a",
+      "within_token": null,
+      "cross_token": "\ud800\udc05",
+      "within_delta": null,
+      "cross_delta": 0.06693840026855469
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc0a",
+      "within_token": null,
+      "cross_token": "\u2581",
+      "within_delta": null,
+      "cross_delta": 7.259975910186768
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc0a",
+      "within_token": null,
+      "cross_token": "\ud800\udc0e",
+      "within_delta": null,
+      "cross_delta": 4.82193660736084
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc0a",
+      "within_token": null,
+      "cross_token": "\ud800\udc13",
+      "within_delta": null,
+      "cross_delta": 4.310173034667969
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc0a",
+      "within_token": null,
+      "cross_token": "\ud800\udc22",
+      "within_delta": null,
+      "cross_delta": 4.310205459594727
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc2c",
+      "within_token": null,
+      "cross_token": "\ud800\udc0a",
+      "within_delta": null,
+      "cross_delta": -3.9620285034179688
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc2b",
+      "within_token": null,
+      "cross_token": "\ud800\udc13",
+      "within_delta": null,
+      "cross_delta": -2.002716064453125e-05
+    },
+    {
+      "position": 6,
+      "original": "\ud800\udc13",
+      "within_token": null,
+      "cross_token": "\ud800\udc1a",
+      "within_delta": null,
+      "cross_delta": -2.6702880859375e-05
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc2c",
+      "within_token": null,
+      "cross_token": "\ud800\udc31",
+      "within_delta": null,
+      "cross_delta": -4.1961669921875e-05
+    },
+    {
+      "position": 6,
+      "original": "\ud800\udc13",
+      "within_token": null,
+      "cross_token": "\ud800\udc07",
+      "within_delta": null,
+      "cross_delta": -3.866792678833008
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc29",
+      "within_token": null,
+      "cross_token": "\ud800\udc22",
+      "within_delta": null,
+      "cross_delta": 4.76837158203125e-06
+    },
+    {
+      "position": 25,
+      "original": "\ud800\udc31",
+      "within_token": null,
+      "cross_token": "\ud800\udc36",
+      "within_delta": null,
+      "cross_delta": 3.0517578125e-05
+    },
+    {
+      "position": 57,
+      "original": "\ud800\udc02",
+      "within_token": null,
+      "cross_token": "\ud800\udc04",
+      "within_delta": null,
+      "cross_delta": -0.05712890625
+    },
+    {
+      "position": 29,
+      "original": "\ud800\udc32",
+      "within_token": null,
+      "cross_token": "\ud800\udc04",
+      "within_delta": null,
+      "cross_delta": -3.407247543334961
+    },
+    {
+      "position": 52,
+      "original": "\ud800\udc13",
+      "within_token": null,
+      "cross_token": "\ud800\udc1e",
+      "within_delta": null,
+      "cross_delta": 1.811981201171875e-05
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc1b",
+      "within_token": null,
+      "cross_token": "\ud800\udc25",
+      "within_delta": null,
+      "cross_delta": 8.0108642578125e-05
+    },
+    {
+      "position": 6,
+      "original": "\ud800\udc1b",
+      "within_token": null,
+      "cross_token": "\ud800\udc0b",
+      "within_delta": null,
+      "cross_delta": 5.435943603515625e-05
+    },
+    {
+      "position": 7,
+      "original": "\ud800\udc29",
+      "within_token": null,
+      "cross_token": "\ud800\udc03",
+      "within_delta": null,
+      "cross_delta": -8.85498046875
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc1b",
+      "within_token": null,
+      "cross_token": "\ud800\udc18",
+      "within_delta": null,
+      "cross_delta": 3.147125244140625e-05
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc1b",
+      "within_token": null,
+      "cross_token": "\ud800\udc2f",
+      "within_delta": null,
+      "cross_delta": 3.814697265625e-06
+    },
+    {
+      "position": 9,
+      "original": "\ud800\udc0f",
+      "within_token": null,
+      "cross_token": "\ud800\udc09",
+      "within_delta": null,
+      "cross_delta": -3.5903759002685547
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc2d",
+      "within_token": null,
+      "cross_token": "\ud800\udc13",
+      "within_delta": null,
+      "cross_delta": 3.4332275390625e-05
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc2d",
+      "within_token": null,
+      "cross_token": "\ud800\udc35",
+      "within_delta": null,
+      "cross_delta": -8.58306884765625e-06
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc14",
+      "within_token": null,
+      "cross_token": "\ud800\udc12",
+      "within_delta": null,
+      "cross_delta": 3.62396240234375e-05
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc07",
+      "within_token": null,
+      "cross_token": "\ud800\udc29",
+      "within_delta": null,
+      "cross_delta": 4.280569076538086
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc2d",
+      "within_token": null,
+      "cross_token": "\ud800\udc2c",
+      "within_delta": null,
+      "cross_delta": 3.4332275390625e-05
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc2d",
+      "within_token": null,
+      "cross_token": "\ud800\udc01",
+      "within_delta": null,
+      "cross_delta": -3.9120712280273438
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc28",
+      "within_token": null,
+      "cross_token": "\ud800\udc06",
+      "within_delta": null,
+      "cross_delta": -3.9109725952148438
+    },
+    {
+      "position": 6,
+      "original": "\ud800\udc28",
+      "within_token": null,
+      "cross_token": "\ud800\udc32",
+      "within_delta": null,
+      "cross_delta": -3.337860107421875e-05
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc28",
+      "within_token": null,
+      "cross_token": "\ud800\udc22",
+      "within_delta": null,
+      "cross_delta": -1.52587890625e-05
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc16",
+      "within_token": null,
+      "cross_token": "\ud800\udc23",
+      "within_delta": null,
+      "cross_delta": 1.52587890625e-05
+    },
+    {
+      "position": 7,
+      "original": "\ud800\udc13",
+      "within_token": null,
+      "cross_token": "\ud800\udc32",
+      "within_delta": null,
+      "cross_delta": 1.621246337890625e-05
+    },
+    {
+      "position": 13,
+      "original": "\ud800\udc28",
+      "within_token": null,
+      "cross_token": "\ud800\udc06",
+      "within_delta": null,
+      "cross_delta": -8.11748218536377
+    },
+    {
+      "position": 9,
+      "original": "\ud800\udc19",
+      "within_token": null,
+      "cross_token": "\ud800\udc2b",
+      "within_delta": null,
+      "cross_delta": 3.814697265625e-05
+    },
+    {
+      "position": 10,
+      "original": "\ud800\udc24",
+      "within_token": null,
+      "cross_token": "\ud800\udc00",
+      "within_delta": null,
+      "cross_delta": -3.4842824935913086
+    },
+    {
+      "position": 8,
+      "original": "\ud800\udc11",
+      "within_token": null,
+      "cross_token": "\ud800\udc2e",
+      "within_delta": null,
+      "cross_delta": -8.7738037109375e-05
+    },
+    {
+      "position": 7,
+      "original": "\ud800\udc36",
+      "within_token": null,
+      "cross_token": "\ud800\udc18",
+      "within_delta": null,
+      "cross_delta": 7.62939453125e-06
+    },
+    {
+      "position": 8,
+      "original": "\ud800\udc11",
+      "within_token": null,
+      "cross_token": "\ud800\udc05",
+      "within_delta": null,
+      "cross_delta": -3.8096933364868164
+    },
+    {
+      "position": 16,
+      "original": "\ud800\udc36",
+      "within_token": null,
+      "cross_token": "\ud800\udc35",
+      "within_delta": null,
+      "cross_delta": -3.147125244140625e-05
+    },
+    {
+      "position": 9,
+      "original": "\ud800\udc2b",
+      "within_token": null,
+      "cross_token": "\ud800\udc1d",
+      "within_delta": null,
+      "cross_delta": -2.193450927734375e-05
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc04",
+      "within_token": null,
+      "cross_token": "\ud800\udc22",
+      "within_delta": null,
+      "cross_delta": 9.392647743225098
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc04",
+      "within_token": null,
+      "cross_token": "</s>",
+      "within_delta": null,
+      "cross_delta": 22.064432164363097
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc2d",
+      "within_token": null,
+      "cross_token": "\ud800\udc36",
+      "within_delta": null,
+      "cross_delta": 2.384185791015625e-06
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc04",
+      "within_token": null,
+      "cross_token": "\ud800\udc2c",
+      "within_delta": null,
+      "cross_delta": 9.3926362991333
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc2d",
+      "within_token": null,
+      "cross_token": "\ud800\udc11",
+      "within_delta": null,
+      "cross_delta": -2.7179718017578125e-05
+    },
+    {
+      "position": 7,
+      "original": "\ud800\udc00",
+      "within_token": null,
+      "cross_token": "\ud800\udc05",
+      "within_delta": null,
+      "cross_delta": -0.2247171401977539
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc28",
+      "within_token": null,
+      "cross_token": "\ud800\udc05",
+      "within_delta": null,
+      "cross_delta": -3.0148935317993164
+    },
+    {
+      "position": 7,
+      "original": "\ud800\udc00",
+      "within_token": null,
+      "cross_token": "\ud800\udc09",
+      "within_delta": null,
+      "cross_delta": -0.3391084671020508
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc00",
+      "within_token": null,
+      "cross_token": "\ud800\udc2d",
+      "within_delta": null,
+      "cross_delta": 4.343748092651367
+    },
+    {
+      "position": 6,
+      "original": "\ud800\udc28",
+      "within_token": null,
+      "cross_token": "\ud800\udc13",
+      "within_delta": null,
+      "cross_delta": -2.574920654296875e-05
+    },
+    {
+      "position": 6,
+      "original": "\ud800\udc34",
+      "within_token": null,
+      "cross_token": "\ud800\udc09",
+      "within_delta": null,
+      "cross_delta": -4.543423652648926
+    },
+    {
+      "position": 8,
+      "original": "\ud800\udc09",
+      "within_token": null,
+      "cross_token": "\ud800\udc1a",
+      "within_delta": null,
+      "cross_delta": 4.707880973815918
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc04",
+      "within_token": null,
+      "cross_token": "\ud800\udc01",
+      "within_delta": null,
+      "cross_delta": -0.19837188720703125
+    },
+    {
+      "position": 7,
+      "original": "\ud800\udc28",
+      "within_token": null,
+      "cross_token": "</s>",
+      "within_delta": null,
+      "cross_delta": 3.7801413536071777
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc28",
+      "within_token": null,
+      "cross_token": "\ud800\udc33",
+      "within_delta": null,
+      "cross_delta": 2.288818359375e-05
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc34",
+      "within_token": null,
+      "cross_token": "\u2581",
+      "within_delta": null,
+      "cross_delta": 2.912914276123047
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc16",
+      "within_token": null,
+      "cross_token": "\ud800\udc13",
+      "within_delta": null,
+      "cross_delta": 2.956390380859375e-05
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc34",
+      "within_token": null,
+      "cross_token": "\ud800\udc1d",
+      "within_delta": null,
+      "cross_delta": 9.5367431640625e-07
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc34",
+      "within_token": null,
+      "cross_token": "\ud800\udc04",
+      "within_delta": null,
+      "cross_delta": -4.103551864624023
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc16",
+      "within_token": null,
+      "cross_token": "\ud800\udc2b",
+      "within_delta": null,
+      "cross_delta": -1.33514404296875e-05
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc31",
+      "within_token": null,
+      "cross_token": "\ud800\udc12",
+      "within_delta": null,
+      "cross_delta": 2.288818359375e-05
+    },
+    {
+      "position": 6,
+      "original": "\ud800\udc33",
+      "within_token": null,
+      "cross_token": "\ud800\udc02",
+      "within_delta": null,
+      "cross_delta": -3.584573745727539
+    },
+    {
+      "position": 6,
+      "original": "\ud800\udc33",
+      "within_token": null,
+      "cross_token": "\ud800\udc3c",
+      "within_delta": null,
+      "cross_delta": -3.814697265625e-05
+    },
+    {
+      "position": 6,
+      "original": "\ud800\udc33",
+      "within_token": null,
+      "cross_token": "\ud800\udc16",
+      "within_delta": null,
+      "cross_delta": 4.291534423828125e-05
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc34",
+      "within_token": null,
+      "cross_token": "\ud800\udc19",
+      "within_delta": null,
+      "cross_delta": -2.6702880859375e-05
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc14",
+      "within_token": null,
+      "cross_token": "\ud800\udc22",
+      "within_delta": null,
+      "cross_delta": 4.673004150390625e-05
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc0e",
+      "within_token": null,
+      "cross_token": "\ud800\udc07",
+      "within_delta": null,
+      "cross_delta": -4.196856498718262
+    },
+    {
+      "position": 7,
+      "original": "\ud800\udc07",
+      "within_token": null,
+      "cross_token": "\ud800\udc11",
+      "within_delta": null,
+      "cross_delta": 3.5554351806640625
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc07",
+      "within_token": null,
+      "cross_token": "\ud800\udc06",
+      "within_delta": null,
+      "cross_delta": 0.22863006591796875
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc07",
+      "within_token": null,
+      "cross_token": "\ud800\udc19",
+      "within_delta": null,
+      "cross_delta": 4.4055633544921875
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc33",
+      "within_token": null,
+      "cross_token": "\ud800\udc00",
+      "within_delta": null,
+      "cross_delta": -4.417552947998047
+    },
+    {
+      "position": 9,
+      "original": "\ud800\udc02",
+      "within_token": null,
+      "cross_token": "\ud800\udc07",
+      "within_delta": null,
+      "cross_delta": -0.3535337448120117
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc1b",
+      "within_token": null,
+      "cross_token": "\ud800\udc2f",
+      "within_delta": null,
+      "cross_delta": -6.771087646484375e-05
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc2d",
+      "within_token": null,
+      "cross_token": "\ud800\udc03",
+      "within_delta": null,
+      "cross_delta": -4.894414901733398
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc1b",
+      "within_token": null,
+      "cross_token": "\ud800\udc01",
+      "within_delta": null,
+      "cross_delta": -3.626774787902832
+    },
+    {
+      "position": 13,
+      "original": "\ud800\udc1b",
+      "within_token": null,
+      "cross_token": "\ud800\udc2b",
+      "within_delta": null,
+      "cross_delta": -6.771087646484375e-05
+    },
+    {
+      "position": 8,
+      "original": "\ud800\udc36",
+      "within_token": null,
+      "cross_token": "\ud800\udc3d",
+      "within_delta": null,
+      "cross_delta": 5.91278076171875e-05
+    },
+    {
+      "position": 15,
+      "original": "\ud800\udc02",
+      "within_token": null,
+      "cross_token": "\ud800\udc31",
+      "within_delta": null,
+      "cross_delta": 3.469655990600586
+    },
+    {
+      "position": 21,
+      "original": "\ud800\udc1e",
+      "within_token": null,
+      "cross_token": "\ud800\udc06",
+      "within_delta": null,
+      "cross_delta": -4.014457702636719
+    },
+    {
+      "position": 15,
+      "original": "\ud800\udc02",
+      "within_token": null,
+      "cross_token": "\ud800\udc28",
+      "within_delta": null,
+      "cross_delta": 3.469672203063965
+    },
+    {
+      "position": 16,
+      "original": "\ud800\udc33",
+      "within_token": null,
+      "cross_token": "\ud800\udc35",
+      "within_delta": null,
+      "cross_delta": -1.9073486328125e-05
+    },
+    {
+      "position": 33,
+      "original": "\ud800\udc3c",
+      "within_token": null,
+      "cross_token": "\ud800\udc3d",
+      "within_delta": null,
+      "cross_delta": 7.2479248046875e-05
+    },
+    {
+      "position": 11,
+      "original": "\ud800\udc2f",
+      "within_token": null,
+      "cross_token": "\ud800\udc3c",
+      "within_delta": null,
+      "cross_delta": -2.384185791015625e-05
+    },
+    {
+      "position": 10,
+      "original": "\ud800\udc05",
+      "within_token": null,
+      "cross_token": "\ud800\udc3c",
+      "within_delta": null,
+      "cross_delta": 3.715747833251953
+    },
+    {
+      "position": 15,
+      "original": "\ud800\udc1b",
+      "within_token": null,
+      "cross_token": "\ud800\udc05",
+      "within_delta": null,
+      "cross_delta": -4.071364402770996
+    },
+    {
+      "position": 8,
+      "original": "\ud800\udc07",
+      "within_token": null,
+      "cross_token": "\ud800\udc10",
+      "within_delta": null,
+      "cross_delta": 5.003805160522461
+    },
+    {
+      "position": 31,
+      "original": "\ud800\udc06",
+      "within_token": null,
+      "cross_token": "\ud800\udc1d",
+      "within_delta": null,
+      "cross_delta": 3.365811347961426
+    },
+    {
+      "position": 15,
+      "original": "\ud800\udc09",
+      "within_token": null,
+      "cross_token": "\ud800\udc39",
+      "within_delta": null,
+      "cross_delta": 3.697265625
+    },
+    {
+      "position": 25,
+      "original": "\ud800\udc1b",
+      "within_token": null,
+      "cross_token": "\ud800\udc31",
+      "within_delta": null,
+      "cross_delta": -1.9073486328125e-06
+    },
+    {
+      "position": 38,
+      "original": "\ud800\udc05",
+      "within_token": null,
+      "cross_token": "\ud800\udc0b",
+      "within_delta": null,
+      "cross_delta": 3.3933486938476562
+    },
+    {
+      "position": 17,
+      "original": "\ud800\udc24",
+      "within_token": null,
+      "cross_token": "\ud800\udc07",
+      "within_delta": null,
+      "cross_delta": -3.922687530517578
+    },
+    {
+      "position": 6,
+      "original": "\ud800\udc33",
+      "within_token": null,
+      "cross_token": "\ud800\udc3d",
+      "within_delta": null,
+      "cross_delta": -9.5367431640625e-06
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc14",
+      "within_token": null,
+      "cross_token": "\ud800\udc19",
+      "within_delta": null,
+      "cross_delta": -2.09808349609375e-05
+    },
+    {
+      "position": 22,
+      "original": "\ud800\udc13",
+      "within_token": null,
+      "cross_token": "\ud800\udc2b",
+      "within_delta": null,
+      "cross_delta": 1.621246337890625e-05
+    },
+    {
+      "position": 39,
+      "original": "\ud800\udc29",
+      "within_token": null,
+      "cross_token": "\ud800\udc06",
+      "within_delta": null,
+      "cross_delta": -5.245236396789551
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc2d",
+      "within_token": null,
+      "cross_token": "\ud800\udc0e",
+      "within_delta": null,
+      "cross_delta": 4.9591064453125e-05
+    },
+    {
+      "position": 22,
+      "original": "\ud800\udc32",
+      "within_token": null,
+      "cross_token": "\ud800\udc15",
+      "within_delta": null,
+      "cross_delta": -2.86102294921875e-05
+    },
+    {
+      "position": 9,
+      "original": "\ud800\udc2b",
+      "within_token": null,
+      "cross_token": "\ud800\udc13",
+      "within_delta": null,
+      "cross_delta": 5.14984130859375e-05
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc02",
+      "within_token": null,
+      "cross_token": "\ud800\udc0e",
+      "within_delta": null,
+      "cross_delta": 3.993807792663574
+    },
+    {
+      "position": 29,
+      "original": "\ud800\udc1b",
+      "within_token": null,
+      "cross_token": "\ud800\udc25",
+      "within_delta": null,
+      "cross_delta": 1.9073486328125e-05
+    },
+    {
+      "position": 9,
+      "original": "\ud800\udc2a",
+      "within_token": null,
+      "cross_token": "\ud800\udc01",
+      "within_delta": null,
+      "cross_delta": -8.515470504760742
+    },
+    {
+      "position": 21,
+      "original": "\ud800\udc2c",
+      "within_token": null,
+      "cross_token": "\ud800\udc2b",
+      "within_delta": null,
+      "cross_delta": -3.719329833984375e-05
+    },
+    {
+      "position": 18,
+      "original": "\ud800\udc1b",
+      "within_token": null,
+      "cross_token": "\ud800\udc2f",
+      "within_delta": null,
+      "cross_delta": -5.245208740234375e-05
+    },
+    {
+      "position": 12,
+      "original": "\ud800\udc13",
+      "within_token": null,
+      "cross_token": "\ud800\udc11",
+      "within_delta": null,
+      "cross_delta": 6.4849853515625e-05
+    },
+    {
+      "position": 18,
+      "original": "\ud800\udc1b",
+      "within_token": null,
+      "cross_token": "\ud800\udc32",
+      "within_delta": null,
+      "cross_delta": -6.67572021484375e-06
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc1b",
+      "within_token": null,
+      "cross_token": "\ud800\udc24",
+      "within_delta": null,
+      "cross_delta": -4.76837158203125e-06
+    },
+    {
+      "position": 22,
+      "original": "\ud800\udc34",
+      "within_token": null,
+      "cross_token": "\ud800\udc16",
+      "within_delta": null,
+      "cross_delta": 1.71661376953125e-05
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc2a",
+      "within_token": null,
+      "cross_token": "\ud800\udc15",
+      "within_delta": null,
+      "cross_delta": -3.814697265625e-05
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc19",
+      "within_token": null,
+      "cross_token": "\ud800\udc06",
+      "within_delta": null,
+      "cross_delta": -3.100600242614746
+    },
+    {
+      "position": 73,
+      "original": "\ud800\udc1b",
+      "within_token": null,
+      "cross_token": "\ud800\udc05",
+      "within_delta": null,
+      "cross_delta": -4.446619033813477
+    },
+    {
+      "position": 18,
+      "original": "\ud800\udc15",
+      "within_token": null,
+      "cross_token": "\ud800\udc19",
+      "within_delta": null,
+      "cross_delta": -1.1444091796875e-05
+    },
+    {
+      "position": 29,
+      "original": "\ud800\udc06",
+      "within_token": null,
+      "cross_token": "\ud800\udc1a",
+      "within_delta": null,
+      "cross_delta": 8.89401626586914
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc11",
+      "within_token": null,
+      "cross_token": "\ud800\udc07",
+      "within_delta": null,
+      "cross_delta": -9.50362777709961
+    },
+    {
+      "position": 23,
+      "original": "\ud800\udc2b",
+      "within_token": null,
+      "cross_token": "\u2581",
+      "within_delta": null,
+      "cross_delta": 8.660351313650608
+    },
+    {
+      "position": 40,
+      "original": "\ud800\udc06",
+      "within_token": null,
+      "cross_token": "\ud800\udc07",
+      "within_delta": null,
+      "cross_delta": -0.4993782043457031
+    },
+    {
+      "position": 17,
+      "original": "\ud800\udc20",
+      "within_token": null,
+      "cross_token": "\ud800\udc2f",
+      "within_delta": null,
+      "cross_delta": -2.6702880859375e-05
+    },
+    {
+      "position": 37,
+      "original": "\ud800\udc32",
+      "within_token": null,
+      "cross_token": "\ud800\udc1d",
+      "within_delta": null,
+      "cross_delta": -8.58306884765625e-06
+    },
+    {
+      "position": 7,
+      "original": "\ud800\udc28",
+      "within_token": null,
+      "cross_token": "\u2581",
+      "within_delta": null,
+      "cross_delta": 19.505689266414265
+    },
+    {
+      "position": 27,
+      "original": "\ud800\udc1b",
+      "within_token": null,
+      "cross_token": "\ud800\udc23",
+      "within_delta": null,
+      "cross_delta": 7.343292236328125e-05
+    },
+    {
+      "position": 52,
+      "original": "\ud800\udc1b",
+      "within_token": null,
+      "cross_token": "\ud800\udc12",
+      "within_delta": null,
+      "cross_delta": 1.049041748046875e-05
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc00",
+      "within_token": null,
+      "cross_token": "\ud800\udc2b",
+      "within_delta": null,
+      "cross_delta": 3.871941566467285
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc09",
+      "within_token": null,
+      "cross_token": "\ud800\udc02",
+      "within_delta": null,
+      "cross_delta": 0.49504852294921875
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc09",
+      "within_token": null,
+      "cross_token": "\ud800\udc11",
+      "within_delta": null,
+      "cross_delta": 3.887579917907715
+    },
+    {
+      "position": 28,
+      "original": "\ud800\udc2c",
+      "within_token": null,
+      "cross_token": "\ud800\udc35",
+      "within_delta": null,
+      "cross_delta": -5.7220458984375e-05
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc00",
+      "within_token": null,
+      "cross_token": "\ud800\udc15",
+      "within_delta": null,
+      "cross_delta": 3.8719358444213867
+    },
+    {
+      "position": 22,
+      "original": "\ud800\udc13",
+      "within_token": null,
+      "cross_token": "\ud800\udc37",
+      "within_delta": null,
+      "cross_delta": 3.814697265625e-06
+    },
+    {
+      "position": 28,
+      "original": "\ud800\udc0f",
+      "within_token": null,
+      "cross_token": "\ud800\udc36",
+      "within_delta": null,
+      "cross_delta": 9.5367431640625e-06
+    },
+    {
+      "position": 20,
+      "original": "\ud800\udc19",
+      "within_token": null,
+      "cross_token": "\ud800\udc29",
+      "within_delta": null,
+      "cross_delta": -2.193450927734375e-05
+    },
+    {
+      "position": 17,
+      "original": "\ud800\udc02",
+      "within_token": null,
+      "cross_token": "\ud800\udc03",
+      "within_delta": null,
+      "cross_delta": -0.04465770721435547
+    },
+    {
+      "position": 12,
+      "original": "\ud800\udc07",
+      "within_token": null,
+      "cross_token": "\ud800\udc1e",
+      "within_delta": null,
+      "cross_delta": 3.4740676879882812
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc0a",
+      "within_token": null,
+      "cross_token": "\ud800\udc00",
+      "within_delta": null,
+      "cross_delta": 0.21197986602783203
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc0a",
+      "within_token": null,
+      "cross_token": "\ud800\udc2a",
+      "within_delta": null,
+      "cross_delta": 4.845554351806641
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc1e",
+      "within_token": null,
+      "cross_token": "</s>",
+      "within_delta": null,
+      "cross_delta": 3.0235090255737305
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc0a",
+      "within_token": null,
+      "cross_token": "\ud800\udc1e",
+      "within_delta": null,
+      "cross_delta": 4.845553398132324
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc0a",
+      "within_token": null,
+      "cross_token": "\ud800\udc34",
+      "within_delta": null,
+      "cross_delta": 3.5848560333251953
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc0a",
+      "within_token": null,
+      "cross_token": "\ud800\udc16",
+      "within_delta": null,
+      "cross_delta": 3.58492374420166
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc2e",
+      "within_token": null,
+      "cross_token": "\ud800\udc15",
+      "within_delta": null,
+      "cross_delta": 2.384185791015625e-05
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc2e",
+      "within_token": null,
+      "cross_token": "\ud800\udc10",
+      "within_delta": null,
+      "cross_delta": 1.9073486328125e-05
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc1e",
+      "within_token": null,
+      "cross_token": "\ud800\udc29",
+      "within_delta": null,
+      "cross_delta": 5.7220458984375e-06
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc0a",
+      "within_token": null,
+      "cross_token": "\ud800\udc36",
+      "within_delta": null,
+      "cross_delta": 3.584930419921875
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc0f",
+      "within_token": null,
+      "cross_token": "\ud800\udc07",
+      "within_delta": null,
+      "cross_delta": -3.631718635559082
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc0f",
+      "within_token": null,
+      "cross_token": "\ud800\udc22",
+      "within_delta": null,
+      "cross_delta": 9.5367431640625e-07
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc1b",
+      "within_token": null,
+      "cross_token": "\ud800\udc25",
+      "within_delta": null,
+      "cross_delta": 9.5367431640625e-07
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc0f",
+      "within_token": null,
+      "cross_token": "\ud800\udc01",
+      "within_delta": null,
+      "cross_delta": -4.308481693267822
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc1b",
+      "within_token": null,
+      "cross_token": "</s>",
+      "within_delta": null,
+      "cross_delta": 3.097877025604248
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc1b",
+      "within_token": null,
+      "cross_token": "\ud800\udc34",
+      "within_delta": null,
+      "cross_delta": -4.76837158203125e-06
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc0f",
+      "within_token": null,
+      "cross_token": "\ud800\udc0a",
+      "within_delta": null,
+      "cross_delta": -4.219862937927246
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc1b",
+      "within_token": null,
+      "cross_token": "\ud800\udc02",
+      "within_delta": null,
+      "cross_delta": -3.658867835998535
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc32",
+      "within_token": null,
+      "cross_token": "\ud800\udc0f",
+      "within_delta": null,
+      "cross_delta": -2.6702880859375e-05
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc32",
+      "within_token": null,
+      "cross_token": "\ud800\udc20",
+      "within_delta": null,
+      "cross_delta": -1.239776611328125e-05
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc03",
+      "within_token": null,
+      "cross_token": "\ud800\udc07",
+      "within_delta": null,
+      "cross_delta": -0.3528575897216797
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc16",
+      "within_token": null,
+      "cross_token": "\ud800\udc2b",
+      "within_delta": null,
+      "cross_delta": 0.0
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc37",
+      "within_token": null,
+      "cross_token": "\ud800\udc22",
+      "within_delta": null,
+      "cross_delta": 0.0
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc03",
+      "within_token": null,
+      "cross_token": "\ud800\udc09",
+      "within_delta": null,
+      "cross_delta": -0.38538455963134766
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc37",
+      "within_token": null,
+      "cross_token": "\ud800\udc2c",
+      "within_delta": null,
+      "cross_delta": 1.9073486328125e-05
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc37",
+      "within_token": null,
+      "cross_token": "\ud800\udc0e",
+      "within_delta": null,
+      "cross_delta": -1.9073486328125e-05
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc37",
+      "within_token": null,
+      "cross_token": "\ud800\udc15",
+      "within_delta": null,
+      "cross_delta": -5.7220458984375e-05
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc1b",
+      "within_token": null,
+      "cross_token": "\ud800\udc36",
+      "within_delta": null,
+      "cross_delta": -3.24249267578125e-05
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc37",
+      "within_token": null,
+      "cross_token": "\ud800\udc04",
+      "within_delta": null,
+      "cross_delta": -3.812056541442871
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc07",
+      "within_token": null,
+      "cross_token": "\ud800\udc1d",
+      "within_delta": null,
+      "cross_delta": 3.347017288208008
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc2c",
+      "within_token": null,
+      "cross_token": "\ud800\udc02",
+      "within_delta": null,
+      "cross_delta": -4.319069862365723
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc0a",
+      "within_token": null,
+      "cross_token": "\ud800\udc0b",
+      "within_delta": null,
+      "cross_delta": 3.936868667602539
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc0a",
+      "within_token": null,
+      "cross_token": "\ud800\udc33",
+      "within_delta": null,
+      "cross_delta": 4.027486801147461
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc0a",
+      "within_token": null,
+      "cross_token": "\ud800\udc07",
+      "within_delta": null,
+      "cross_delta": 0.04416179656982422
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc2c",
+      "within_token": null,
+      "cross_token": "\ud800\udc07",
+      "within_delta": null,
+      "cross_delta": -4.286530494689941
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc07",
+      "within_token": null,
+      "cross_token": "\ud800\udc03",
+      "within_delta": null,
+      "cross_delta": 0.5084705352783203
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc28",
+      "within_token": null,
+      "cross_token": "\ud800\udc37",
+      "within_delta": null,
+      "cross_delta": -7.152557373046875e-06
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc28",
+      "within_token": null,
+      "cross_token": "\ud800\udc33",
+      "within_delta": null,
+      "cross_delta": -8.58306884765625e-06
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc28",
+      "within_token": null,
+      "cross_token": "\ud800\udc04",
+      "within_delta": null,
+      "cross_delta": -5.606379508972168
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc07",
+      "within_token": null,
+      "cross_token": "\ud800\udc2c",
+      "within_delta": null,
+      "cross_delta": 4.239208221435547
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc13",
+      "within_token": null,
+      "cross_token": "\ud800\udc0a",
+      "within_delta": null,
+      "cross_delta": -3.9363927841186523
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc13",
+      "within_token": null,
+      "cross_token": "\ud800\udc2c",
+      "within_delta": null,
+      "cross_delta": 1.52587890625e-05
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc13",
+      "within_token": null,
+      "cross_token": "\ud800\udc01",
+      "within_delta": null,
+      "cross_delta": -3.987309455871582
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc19",
+      "within_token": null,
+      "cross_token": "\ud800\udc15",
+      "within_delta": null,
+      "cross_delta": -1.811981201171875e-05
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc19",
+      "within_token": null,
+      "cross_token": "\ud800\udc13",
+      "within_delta": null,
+      "cross_delta": 5.7220458984375e-06
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc0f",
+      "within_token": null,
+      "cross_token": "\ud800\udc19",
+      "within_delta": null,
+      "cross_delta": -6.67572021484375e-06
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc1e",
+      "within_token": null,
+      "cross_token": "\ud800\udc32",
+      "within_delta": null,
+      "cross_delta": 2.002716064453125e-05
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc1e",
+      "within_token": null,
+      "cross_token": "\ud800\udc07",
+      "within_delta": null,
+      "cross_delta": -3.9113330841064453
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc13",
+      "within_token": null,
+      "cross_token": "\ud800\udc0f",
+      "within_delta": null,
+      "cross_delta": -1.9073486328125e-06
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc0f",
+      "within_token": null,
+      "cross_token": "\ud800\udc32",
+      "within_delta": null,
+      "cross_delta": 2.765655517578125e-05
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc1e",
+      "within_token": null,
+      "cross_token": "\ud800\udc29",
+      "within_delta": null,
+      "cross_delta": 2.765655517578125e-05
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc13",
+      "within_token": null,
+      "cross_token": "\ud800\udc09",
+      "within_delta": null,
+      "cross_delta": -4.045331954956055
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc0f",
+      "within_token": null,
+      "cross_token": "\ud800\udc0e",
+      "within_delta": null,
+      "cross_delta": 4.76837158203125e-05
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc0f",
+      "within_token": null,
+      "cross_token": "\ud800\udc05",
+      "within_delta": null,
+      "cross_delta": -3.867990493774414
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc0f",
+      "within_token": null,
+      "cross_token": "\ud800\udc25",
+      "within_delta": null,
+      "cross_delta": 6.103515625e-05
+    },
+    {
+      "position": 6,
+      "original": "\ud800\udc13",
+      "within_token": null,
+      "cross_token": "\ud800\udc19",
+      "within_delta": null,
+      "cross_delta": -3.0517578125e-05
+    },
+    {
+      "position": 7,
+      "original": "\ud800\udc29",
+      "within_token": null,
+      "cross_token": "\ud800\udc0f",
+      "within_delta": null,
+      "cross_delta": 1.049041748046875e-05
+    },
+    {
+      "position": 7,
+      "original": "\ud800\udc29",
+      "within_token": null,
+      "cross_token": "\ud800\udc12",
+      "within_delta": null,
+      "cross_delta": -1.239776611328125e-05
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc29",
+      "within_token": null,
+      "cross_token": "\ud800\udc31",
+      "within_delta": null,
+      "cross_delta": 1.9073486328125e-06
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc23",
+      "within_token": null,
+      "cross_token": "\ud800\udc1e",
+      "within_delta": null,
+      "cross_delta": 3.147125244140625e-05
+    },
+    {
+      "position": 7,
+      "original": "\ud800\udc11",
+      "within_token": null,
+      "cross_token": "\ud800\udc39",
+      "within_delta": null,
+      "cross_delta": -5.626678466796875e-05
+    },
+    {
+      "position": 10,
+      "original": "\ud800\udc02",
+      "within_token": null,
+      "cross_token": "\ud800\udc36",
+      "within_delta": null,
+      "cross_delta": 3.0166802406311035
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc31",
+      "within_token": null,
+      "cross_token": "\ud800\udc12",
+      "within_delta": null,
+      "cross_delta": 1.811981201171875e-05
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc0a",
+      "within_token": null,
+      "cross_token": "\u2581",
+      "within_delta": null,
+      "cross_delta": 6.842304229736328
+    },
+    {
+      "position": 7,
+      "original": "\ud800\udc11",
+      "within_token": null,
+      "cross_token": "\ud800\udc20",
+      "within_delta": null,
+      "cross_delta": -2.002716064453125e-05
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc22",
+      "within_token": null,
+      "cross_token": "\ud800\udc3d",
+      "within_delta": null,
+      "cross_delta": 9.5367431640625e-07
+    },
+    {
+      "position": 8,
+      "original": "\ud800\udc05",
+      "within_token": null,
+      "cross_token": "\ud800\udc0b",
+      "within_delta": null,
+      "cross_delta": 3.337183952331543
+    },
+    {
+      "position": 10,
+      "original": "\ud800\udc22",
+      "within_token": null,
+      "cross_token": "</s>",
+      "within_delta": null,
+      "cross_delta": 2.549935817718506
+    },
+    {
+      "position": 10,
+      "original": "\ud800\udc22",
+      "within_token": null,
+      "cross_token": "\ud800\udc35",
+      "within_delta": null,
+      "cross_delta": -5.91278076171875e-05
+    },
+    {
+      "position": 6,
+      "original": "\ud800\udc1e",
+      "within_token": null,
+      "cross_token": "\ud800\udc20",
+      "within_delta": null,
+      "cross_delta": -1.9073486328125e-05
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc0e",
+      "within_token": null,
+      "cross_token": "\ud800\udc0a",
+      "within_delta": null,
+      "cross_delta": -3.682797431945801
+    },
+    {
+      "position": 6,
+      "original": "\ud800\udc34",
+      "within_token": null,
+      "cross_token": "\ud800\udc28",
+      "within_delta": null,
+      "cross_delta": 1.71661376953125e-05
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc14",
+      "within_token": null,
+      "cross_token": "\ud800\udc09",
+      "within_delta": null,
+      "cross_delta": -3.4925098419189453
+    },
+    {
+      "position": 8,
+      "original": "\ud800\udc00",
+      "within_token": null,
+      "cross_token": "\ud800\udc1a",
+      "within_delta": null,
+      "cross_delta": 3.164958953857422
+    },
+    {
+      "position": 12,
+      "original": "\ud800\udc14",
+      "within_token": null,
+      "cross_token": "\ud800\udc0b",
+      "within_delta": null,
+      "cross_delta": 6.67572021484375e-05
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc14",
+      "within_token": null,
+      "cross_token": "\ud800\udc22",
+      "within_delta": null,
+      "cross_delta": 4.1961669921875e-05
+    },
+    {
+      "position": 11,
+      "original": "\ud800\udc34",
+      "within_token": null,
+      "cross_token": "\ud800\udc35",
+      "within_delta": null,
+      "cross_delta": 1.71661376953125e-05
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc34",
+      "within_token": null,
+      "cross_token": "\ud800\udc3c",
+      "within_delta": null,
+      "cross_delta": 2.86102294921875e-05
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc39",
+      "within_token": null,
+      "cross_token": "\ud800\udc02",
+      "within_delta": null,
+      "cross_delta": -3.3764514923095703
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc31",
+      "within_token": null,
+      "cross_token": "\ud800\udc25",
+      "within_delta": null,
+      "cross_delta": 1.9073486328125e-06
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc23",
+      "within_token": null,
+      "cross_token": "\ud800\udc05",
+      "within_delta": null,
+      "cross_delta": -3.5501060485839844
+    },
+    {
+      "position": 8,
+      "original": "\ud800\udc20",
+      "within_token": null,
+      "cross_token": "\ud800\udc11",
+      "within_delta": null,
+      "cross_delta": 4.76837158203125e-06
+    },
+    {
+      "position": 18,
+      "original": "\ud800\udc00",
+      "within_token": null,
+      "cross_token": "\ud800\udc3d",
+      "within_delta": null,
+      "cross_delta": 4.695622444152832
+    },
+    {
+      "position": 10,
+      "original": "\ud800\udc33",
+      "within_token": null,
+      "cross_token": "\ud800\udc15",
+      "within_delta": null,
+      "cross_delta": -7.152557373046875e-05
+    },
+    {
+      "position": 30,
+      "original": "\ud800\udc2b",
+      "within_token": null,
+      "cross_token": "\ud800\udc33",
+      "within_delta": null,
+      "cross_delta": 1.621246337890625e-05
+    },
+    {
+      "position": 8,
+      "original": "\ud800\udc0a",
+      "within_token": null,
+      "cross_token": "\ud800\udc03",
+      "within_delta": null,
+      "cross_delta": 0.25664615631103516
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc28",
+      "within_token": null,
+      "cross_token": "\ud800\udc0a",
+      "within_delta": null,
+      "cross_delta": -8.396425247192383
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc28",
+      "within_token": null,
+      "cross_token": "\ud800\udc10",
+      "within_delta": null,
+      "cross_delta": 0.0
+    },
+    {
+      "position": 13,
+      "original": "\ud800\udc1b",
+      "within_token": null,
+      "cross_token": "\ud800\udc01",
+      "within_delta": null,
+      "cross_delta": -5.644680023193359
+    },
+    {
+      "position": 8,
+      "original": "\ud800\udc0a",
+      "within_token": null,
+      "cross_token": "\ud800\udc2e",
+      "within_delta": null,
+      "cross_delta": 5.117803573608398
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc32",
+      "within_token": null,
+      "cross_token": "\ud800\udc1d",
+      "within_delta": null,
+      "cross_delta": -1.52587890625e-05
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc04",
+      "within_token": null,
+      "cross_token": "\ud800\udc1b",
+      "within_delta": null,
+      "cross_delta": 3.4801673889160156
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc32",
+      "within_token": null,
+      "cross_token": "\ud800\udc18",
+      "within_delta": null,
+      "cross_delta": 1.52587890625e-05
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc32",
+      "within_token": null,
+      "cross_token": "\ud800\udc16",
+      "within_delta": null,
+      "cross_delta": 3.814697265625e-06
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc02",
+      "within_token": null,
+      "cross_token": "\ud800\udc02",
+      "within_delta": null,
+      "cross_delta": 0.0
+    },
+    {
+      "position": 9,
+      "original": "\ud800\udc2f",
+      "within_token": null,
+      "cross_token": "\ud800\udc01",
+      "within_delta": null,
+      "cross_delta": -6.097838401794434
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc13",
+      "within_token": null,
+      "cross_token": "\ud800\udc03",
+      "within_delta": null,
+      "cross_delta": -5.7420759201049805
+    },
+    {
+      "position": 8,
+      "original": "\ud800\udc13",
+      "within_token": null,
+      "cross_token": "\ud800\udc12",
+      "within_delta": null,
+      "cross_delta": -7.152557373046875e-05
+    },
+    {
+      "position": 9,
+      "original": "\ud800\udc2f",
+      "within_token": null,
+      "cross_token": "\ud800\udc23",
+      "within_delta": null,
+      "cross_delta": -1.049041748046875e-05
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc02",
+      "within_token": null,
+      "cross_token": "\ud800\udc15",
+      "within_delta": null,
+      "cross_delta": 3.7911767959594727
+    },
+    {
+      "position": 8,
+      "original": "\ud800\udc2f",
+      "within_token": null,
+      "cross_token": "\ud800\udc25",
+      "within_delta": null,
+      "cross_delta": 6.67572021484375e-05
+    },
+    {
+      "position": 13,
+      "original": "\ud800\udc29",
+      "within_token": null,
+      "cross_token": "\ud800\udc05",
+      "within_delta": null,
+      "cross_delta": -3.7819786071777344
+    },
+    {
+      "position": 14,
+      "original": "\ud800\udc3c",
+      "within_token": null,
+      "cross_token": "\ud800\udc22",
+      "within_delta": null,
+      "cross_delta": 5.626678466796875e-05
+    },
+    {
+      "position": 13,
+      "original": "\ud800\udc29",
+      "within_token": null,
+      "cross_token": "\ud800\udc09",
+      "within_delta": null,
+      "cross_delta": -3.916195869445801
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc2f",
+      "within_token": null,
+      "cross_token": "\ud800\udc02",
+      "within_delta": null,
+      "cross_delta": -2.929671287536621
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc00",
+      "within_token": null,
+      "cross_token": "\ud800\udc0b",
+      "within_delta": null,
+      "cross_delta": 5.92122220993042
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc09",
+      "within_token": null,
+      "cross_token": "</s>",
+      "within_delta": null,
+      "cross_delta": 8.892527103424072
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc09",
+      "within_token": null,
+      "cross_token": "\ud800\udc29",
+      "within_delta": null,
+      "cross_delta": 5.706290245056152
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc00",
+      "within_token": null,
+      "cross_token": "\ud800\udc25",
+      "within_delta": null,
+      "cross_delta": 5.921185493469238
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc09",
+      "within_token": null,
+      "cross_token": "\ud800\udc19",
+      "within_delta": null,
+      "cross_delta": 5.037133693695068
+    },
+    {
+      "position": 7,
+      "original": "\ud800\udc28",
+      "within_token": null,
+      "cross_token": "\ud800\udc19",
+      "within_delta": null,
+      "cross_delta": -1.1444091796875e-05
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc2e",
+      "within_token": null,
+      "cross_token": "\ud800\udc1b",
+      "within_delta": null,
+      "cross_delta": 3.814697265625e-05
+    },
+    {
+      "position": 10,
+      "original": "\ud800\udc1e",
+      "within_token": null,
+      "cross_token": "\u2581",
+      "within_delta": null,
+      "cross_delta": 3.5608301162719727
+    },
+    {
+      "position": 7,
+      "original": "\ud800\udc28",
+      "within_token": null,
+      "cross_token": "\ud800\udc36",
+      "within_delta": null,
+      "cross_delta": 7.62939453125e-06
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc32",
+      "within_token": null,
+      "cross_token": "\ud800\udc35",
+      "within_delta": null,
+      "cross_delta": 1.9073486328125e-06
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc19",
+      "within_token": null,
+      "cross_token": "\ud800\udc28",
+      "within_delta": null,
+      "cross_delta": 5.53131103515625e-05
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc0f",
+      "within_token": null,
+      "cross_token": "\ud800\udc2b",
+      "within_delta": null,
+      "cross_delta": -1.33514404296875e-05
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc19",
+      "within_token": null,
+      "cross_token": "\ud800\udc29",
+      "within_delta": null,
+      "cross_delta": 4.100799560546875e-05
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc0f",
+      "within_token": null,
+      "cross_token": "\ud800\udc3d",
+      "within_delta": null,
+      "cross_delta": 1.1444091796875e-05
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc19",
+      "within_token": null,
+      "cross_token": "\ud800\udc0e",
+      "within_delta": null,
+      "cross_delta": 8.0108642578125e-05
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc00",
+      "within_token": null,
+      "cross_token": "\ud800\udc2e",
+      "within_delta": null,
+      "cross_delta": 5.054326057434082
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc00",
+      "within_token": null,
+      "cross_token": "\ud800\udc24",
+      "within_delta": null,
+      "cross_delta": 4.663985252380371
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc32",
+      "within_token": null,
+      "cross_token": "\ud800\udc14",
+      "within_delta": null,
+      "cross_delta": -5.7220458984375e-06
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc00",
+      "within_token": null,
+      "cross_token": "\ud800\udc33",
+      "within_delta": null,
+      "cross_delta": 4.663947105407715
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc32",
+      "within_token": null,
+      "cross_token": "\ud800\udc0f",
+      "within_delta": null,
+      "cross_delta": -3.719329833984375e-05
+    },
+    {
+      "position": 9,
+      "original": "\ud800\udc28",
+      "within_token": null,
+      "cross_token": "\ud800\udc1a",
+      "within_delta": null,
+      "cross_delta": -6.4849853515625e-05
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc23",
+      "within_token": null,
+      "cross_token": "\ud800\udc24",
+      "within_delta": null,
+      "cross_delta": -1.430511474609375e-05
+    },
+    {
+      "position": 11,
+      "original": "\ud800\udc2c",
+      "within_token": null,
+      "cross_token": "\ud800\udc0a",
+      "within_delta": null,
+      "cross_delta": -3.6421613693237305
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc2f",
+      "within_token": null,
+      "cross_token": "\ud800\udc14",
+      "within_delta": null,
+      "cross_delta": -7.534027099609375e-05
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc23",
+      "within_token": null,
+      "cross_token": "\ud800\udc36",
+      "within_delta": null,
+      "cross_delta": -7.62939453125e-06
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc24",
+      "within_token": null,
+      "cross_token": "\ud800\udc35",
+      "within_delta": null,
+      "cross_delta": 1.430511474609375e-05
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc0b",
+      "within_token": null,
+      "cross_token": "\ud800\udc35",
+      "within_delta": null,
+      "cross_delta": -2.288818359375e-05
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc0b",
+      "within_token": null,
+      "cross_token": "\ud800\udc28",
+      "within_delta": null,
+      "cross_delta": -5.7220458984375e-06
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc24",
+      "within_token": null,
+      "cross_token": "\ud800\udc22",
+      "within_delta": null,
+      "cross_delta": 1.9073486328125e-05
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc0b",
+      "within_token": null,
+      "cross_token": "\ud800\udc2a",
+      "within_delta": null,
+      "cross_delta": -4.38690185546875e-05
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc00",
+      "within_token": null,
+      "cross_token": "\ud800\udc25",
+      "within_delta": null,
+      "cross_delta": 4.198094367980957
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc00",
+      "within_token": null,
+      "cross_token": "\ud800\udc03",
+      "within_delta": null,
+      "cross_delta": 0.007305145263671875
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc00",
+      "within_token": null,
+      "cross_token": "\ud800\udc14",
+      "within_delta": null,
+      "cross_delta": 3.860715866088867
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc15",
+      "within_token": null,
+      "cross_token": "\ud800\udc32",
+      "within_delta": null,
+      "cross_delta": 6.866455078125e-05
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc15",
+      "within_token": null,
+      "cross_token": "\ud800\udc2e",
+      "within_delta": null,
+      "cross_delta": -3.0517578125e-05
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc1b",
+      "within_token": null,
+      "cross_token": "\ud800\udc1d",
+      "within_delta": null,
+      "cross_delta": -1.811981201171875e-05
+    },
+    {
+      "position": 9,
+      "original": "\ud800\udc00",
+      "within_token": null,
+      "cross_token": "\ud800\udc16",
+      "within_delta": null,
+      "cross_delta": 4.613358497619629
+    },
+    {
+      "position": 14,
+      "original": "\ud800\udc02",
+      "within_token": null,
+      "cross_token": "\ud800\udc19",
+      "within_delta": null,
+      "cross_delta": 3.953925132751465
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc1b",
+      "within_token": null,
+      "cross_token": "\ud800\udc36",
+      "within_delta": null,
+      "cross_delta": 1.049041748046875e-05
+    },
+    {
+      "position": 12,
+      "original": "\ud800\udc07",
+      "within_token": null,
+      "cross_token": "\ud800\udc1e",
+      "within_delta": null,
+      "cross_delta": 4.337517738342285
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc11",
+      "within_token": null,
+      "cross_token": "\ud800\udc14",
+      "within_delta": null,
+      "cross_delta": -3.910064697265625e-05
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc11",
+      "within_token": null,
+      "cross_token": "\ud800\udc28",
+      "within_delta": null,
+      "cross_delta": 2.002716064453125e-05
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc19",
+      "within_token": null,
+      "cross_token": "\ud800\udc1e",
+      "within_delta": null,
+      "cross_delta": 1.33514404296875e-05
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc28",
+      "within_token": null,
+      "cross_token": "\ud800\udc37",
+      "within_delta": null,
+      "cross_delta": -6.67572021484375e-06
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc28",
+      "within_token": null,
+      "cross_token": "\ud800\udc13",
+      "within_delta": null,
+      "cross_delta": 1.1444091796875e-05
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc00",
+      "within_token": null,
+      "cross_token": "\ud800\udc29",
+      "within_delta": null,
+      "cross_delta": 4.969162940979004
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc00",
+      "within_token": null,
+      "cross_token": "\ud800\udc23",
+      "within_delta": null,
+      "cross_delta": 6.12373685836792
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc00",
+      "within_token": null,
+      "cross_token": "\ud800\udc29",
+      "within_delta": null,
+      "cross_delta": 5.2570037841796875
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc00",
+      "within_token": null,
+      "cross_token": "\ud800\udc06",
+      "within_delta": null,
+      "cross_delta": -0.9980373382568359
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc00",
+      "within_token": null,
+      "cross_token": "\ud800\udc04",
+      "within_delta": null,
+      "cross_delta": -0.07537651062011719
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc1b",
+      "within_token": null,
+      "cross_token": "\ud800\udc1e",
+      "within_delta": null,
+      "cross_delta": -5.53131103515625e-05
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc1b",
+      "within_token": null,
+      "cross_token": "\ud800\udc22",
+      "within_delta": null,
+      "cross_delta": -6.866455078125e-05
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc1b",
+      "within_token": null,
+      "cross_token": "\ud800\udc0b",
+      "within_delta": null,
+      "cross_delta": -2.288818359375e-05
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc1b",
+      "within_token": null,
+      "cross_token": "\ud800\udc2b",
+      "within_delta": null,
+      "cross_delta": -3.24249267578125e-05
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc1b",
+      "within_token": null,
+      "cross_token": "\ud800\udc23",
+      "within_delta": null,
+      "cross_delta": -2.47955322265625e-05
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc1b",
+      "within_token": null,
+      "cross_token": "\ud800\udc16",
+      "within_delta": null,
+      "cross_delta": -2.6702880859375e-05
+    },
+    {
+      "position": 8,
+      "original": "\ud800\udc1b",
+      "within_token": null,
+      "cross_token": "\ud800\udc2c",
+      "within_delta": null,
+      "cross_delta": 9.5367431640625e-07
+    },
+    {
+      "position": 8,
+      "original": "\ud800\udc1b",
+      "within_token": null,
+      "cross_token": "\ud800\udc2e",
+      "within_delta": null,
+      "cross_delta": -0.00012111663818359375
+    },
+    {
+      "position": 11,
+      "original": "\ud800\udc1b",
+      "within_token": null,
+      "cross_token": "\ud800\udc05",
+      "within_delta": null,
+      "cross_delta": -5.744781494140625
+    },
+    {
+      "position": 11,
+      "original": "\ud800\udc1b",
+      "within_token": null,
+      "cross_token": "\ud800\udc20",
+      "within_delta": null,
+      "cross_delta": 6.198883056640625e-05
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc07",
+      "within_token": null,
+      "cross_token": "\ud800\udc20",
+      "within_delta": null,
+      "cross_delta": 6.238539695739746
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc1a",
+      "within_token": null,
+      "cross_token": "\ud800\udc25",
+      "within_delta": null,
+      "cross_delta": 8.58306884765625e-06
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc1a",
+      "within_token": null,
+      "cross_token": "\ud800\udc02",
+      "within_delta": null,
+      "cross_delta": -5.35179328918457
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc1a",
+      "within_token": null,
+      "cross_token": "\ud800\udc3c",
+      "within_delta": null,
+      "cross_delta": 6.67572021484375e-06
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc1a",
+      "within_token": null,
+      "cross_token": "\ud800\udc2c",
+      "within_delta": null,
+      "cross_delta": 4.00543212890625e-05
+    },
+    {
+      "position": 13,
+      "original": "\ud800\udc29",
+      "within_token": null,
+      "cross_token": "\ud800\udc0e",
+      "within_delta": null,
+      "cross_delta": 7.152557373046875e-05
+    },
+    {
+      "position": 31,
+      "original": "\ud800\udc06",
+      "within_token": null,
+      "cross_token": "\ud800\udc01",
+      "within_delta": null,
+      "cross_delta": 0.143768310546875
+    },
+    {
+      "position": 35,
+      "original": "\ud800\udc25",
+      "within_token": null,
+      "cross_token": "\ud800\udc15",
+      "within_delta": null,
+      "cross_delta": -8.96453857421875e-05
+    },
+    {
+      "position": 21,
+      "original": "\ud800\udc1d",
+      "within_token": null,
+      "cross_token": "\ud800\udc29",
+      "within_delta": null,
+      "cross_delta": -2.09808349609375e-05
+    },
+    {
+      "position": 14,
+      "original": "\ud800\udc3c",
+      "within_token": null,
+      "cross_token": "\ud800\udc23",
+      "within_delta": null,
+      "cross_delta": 0.00013256072998046875
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc32",
+      "within_token": null,
+      "cross_token": "\ud800\udc36",
+      "within_delta": null,
+      "cross_delta": -4.57763671875e-05
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc14",
+      "within_token": null,
+      "cross_token": "\ud800\udc1e",
+      "within_delta": null,
+      "cross_delta": 2.86102294921875e-05
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc2a",
+      "within_token": null,
+      "cross_token": "\ud800\udc31",
+      "within_delta": null,
+      "cross_delta": 1.811981201171875e-05
+    },
+    {
+      "position": 9,
+      "original": "\ud800\udc32",
+      "within_token": null,
+      "cross_token": "\ud800\udc2e",
+      "within_delta": null,
+      "cross_delta": -5.435943603515625e-05
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc0a",
+      "within_token": null,
+      "cross_token": "\ud800\udc1b",
+      "within_delta": null,
+      "cross_delta": 7.546135902404785
+    },
+    {
+      "position": 15,
+      "original": "\ud800\udc1b",
+      "within_token": null,
+      "cross_token": "\ud800\udc20",
+      "within_delta": null,
+      "cross_delta": 4.673004150390625e-05
+    },
+    {
+      "position": 6,
+      "original": "\ud800\udc33",
+      "within_token": null,
+      "cross_token": "\ud800\udc32",
+      "within_delta": null,
+      "cross_delta": 2.86102294921875e-06
+    },
+    {
+      "position": 14,
+      "original": "\ud800\udc13",
+      "within_token": null,
+      "cross_token": "\ud800\udc11",
+      "within_delta": null,
+      "cross_delta": 2.288818359375e-05
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc25",
+      "within_token": null,
+      "cross_token": "\ud800\udc37",
+      "within_delta": null,
+      "cross_delta": -3.814697265625e-05
+    },
+    {
+      "position": 10,
+      "original": "\ud800\udc00",
+      "within_token": null,
+      "cross_token": "\ud800\udc35",
+      "within_delta": null,
+      "cross_delta": 3.723940849304199
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc2e",
+      "within_token": null,
+      "cross_token": "\ud800\udc02",
+      "within_delta": null,
+      "cross_delta": -5.763922214508057
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc2e",
+      "within_token": null,
+      "cross_token": "\u2581",
+      "within_delta": null,
+      "cross_delta": 2.6867446899414062
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc2e",
+      "within_token": null,
+      "cross_token": "\ud800\udc32",
+      "within_delta": null,
+      "cross_delta": 2.574920654296875e-05
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc2e",
+      "within_token": null,
+      "cross_token": "\ud800\udc18",
+      "within_delta": null,
+      "cross_delta": 2.574920654296875e-05
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc2e",
+      "within_token": null,
+      "cross_token": "\ud800\udc01",
+      "within_delta": null,
+      "cross_delta": -6.75846529006958
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc19",
+      "within_token": null,
+      "cross_token": "\ud800\udc33",
+      "within_delta": null,
+      "cross_delta": 4.100799560546875e-05
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc29",
+      "within_token": null,
+      "cross_token": "\ud800\udc31",
+      "within_delta": null,
+      "cross_delta": 8.96453857421875e-05
+    },
+    {
+      "position": 7,
+      "original": "\ud800\udc19",
+      "within_token": null,
+      "cross_token": "\ud800\udc39",
+      "within_delta": null,
+      "cross_delta": 2.09808349609375e-05
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc29",
+      "within_token": null,
+      "cross_token": "\ud800\udc22",
+      "within_delta": null,
+      "cross_delta": 1.33514404296875e-05
+    },
+    {
+      "position": 6,
+      "original": "\ud800\udc0a",
+      "within_token": null,
+      "cross_token": "\ud800\udc28",
+      "within_delta": null,
+      "cross_delta": 3.490994453430176
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc0a",
+      "within_token": null,
+      "cross_token": "\ud800\udc31",
+      "within_delta": null,
+      "cross_delta": 5.254737854003906
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc0a",
+      "within_token": null,
+      "cross_token": "\ud800\udc31",
+      "within_delta": null,
+      "cross_delta": 5.254737854003906
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc0a",
+      "within_token": null,
+      "cross_token": "\ud800\udc03",
+      "within_delta": null,
+      "cross_delta": 0.3549785614013672
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc0a",
+      "within_token": null,
+      "cross_token": "\ud800\udc2d",
+      "within_delta": null,
+      "cross_delta": 5.25476598739624
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc0a",
+      "within_token": null,
+      "cross_token": "\ud800\udc05",
+      "within_delta": null,
+      "cross_delta": -0.28592681884765625
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc19",
+      "within_token": null,
+      "cross_token": "\ud800\udc04",
+      "within_delta": null,
+      "cross_delta": -8.664946556091309
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc2c",
+      "within_token": null,
+      "cross_token": "\ud800\udc20",
+      "within_delta": null,
+      "cross_delta": 3.528594970703125e-05
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc2c",
+      "within_token": null,
+      "cross_token": "\ud800\udc15",
+      "within_delta": null,
+      "cross_delta": 2.002716064453125e-05
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc2c",
+      "within_token": null,
+      "cross_token": "\ud800\udc22",
+      "within_delta": null,
+      "cross_delta": -1.049041748046875e-05
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc2c",
+      "within_token": null,
+      "cross_token": "\ud800\udc1e",
+      "within_delta": null,
+      "cross_delta": -1.71661376953125e-05
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc16",
+      "within_token": null,
+      "cross_token": "\ud800\udc2b",
+      "within_delta": null,
+      "cross_delta": 2.574920654296875e-05
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc16",
+      "within_token": null,
+      "cross_token": "\ud800\udc0e",
+      "within_delta": null,
+      "cross_delta": 6.198883056640625e-05
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc19",
+      "within_token": null,
+      "cross_token": "</s>",
+      "within_delta": null,
+      "cross_delta": 2.686725616455078
+    },
+    {
+      "position": 6,
+      "original": "\ud800\udc16",
+      "within_token": null,
+      "cross_token": "\ud800\udc0a",
+      "within_delta": null,
+      "cross_delta": -3.797762870788574
+    },
+    {
+      "position": 7,
+      "original": "\ud800\udc19",
+      "within_token": null,
+      "cross_token": "\ud800\udc04",
+      "within_delta": null,
+      "cross_delta": -8.816401481628418
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc0f",
+      "within_token": null,
+      "cross_token": "\ud800\udc06",
+      "within_delta": null,
+      "cross_delta": -3.6282548904418945
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc00",
+      "within_token": null,
+      "cross_token": "\ud800\udc02",
+      "within_delta": null,
+      "cross_delta": 0.042972564697265625
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc00",
+      "within_token": null,
+      "cross_token": "\ud800\udc05",
+      "within_delta": null,
+      "cross_delta": -0.3261995315551758
+    },
+    {
+      "position": 8,
+      "original": "\ud800\udc0f",
+      "within_token": null,
+      "cross_token": "\ud800\udc28",
+      "within_delta": null,
+      "cross_delta": -1.71661376953125e-05
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc32",
+      "within_token": null,
+      "cross_token": "\ud800\udc01",
+      "within_delta": null,
+      "cross_delta": -4.118608474731445
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc1b",
+      "within_token": null,
+      "cross_token": "\u2581",
+      "within_delta": null,
+      "cross_delta": 2.9833598136901855
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc20",
+      "within_token": null,
+      "cross_token": "\u2581",
+      "within_delta": null,
+      "cross_delta": 2.9127650260925293
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc20",
+      "within_token": null,
+      "cross_token": "\ud800\udc1b",
+      "within_delta": null,
+      "cross_delta": -1.049041748046875e-05
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc1b",
+      "within_token": null,
+      "cross_token": "</s>",
+      "within_delta": null,
+      "cross_delta": 2.9833598136901855
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc20",
+      "within_token": null,
+      "cross_token": "\ud800\udc07",
+      "within_delta": null,
+      "cross_delta": -3.788909912109375
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc07",
+      "within_token": null,
+      "cross_token": "\ud800\udc10",
+      "within_delta": null,
+      "cross_delta": 3.942049980163574
+    },
+    {
+      "position": 8,
+      "original": "\ud800\udc1b",
+      "within_token": null,
+      "cross_token": "\ud800\udc04",
+      "within_delta": null,
+      "cross_delta": -9.456334114074707
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc39",
+      "within_token": null,
+      "cross_token": "\ud800\udc37",
+      "within_delta": null,
+      "cross_delta": 1.430511474609375e-05
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc07",
+      "within_token": null,
+      "cross_token": "\ud800\udc11",
+      "within_delta": null,
+      "cross_delta": 4.343036651611328
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc07",
+      "within_token": null,
+      "cross_token": "\ud800\udc2b",
+      "within_delta": null,
+      "cross_delta": 4.342929840087891
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc1e",
+      "within_token": null,
+      "cross_token": "\ud800\udc1a",
+      "within_delta": null,
+      "cross_delta": 1.811981201171875e-05
+    },
+    {
+      "position": 10,
+      "original": "\ud800\udc19",
+      "within_token": null,
+      "cross_token": "\ud800\udc35",
+      "within_delta": null,
+      "cross_delta": 9.5367431640625e-06
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc00",
+      "within_token": null,
+      "cross_token": "\ud800\udc02",
+      "within_delta": null,
+      "cross_delta": -0.07514762878417969
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc11",
+      "within_token": null,
+      "cross_token": "\ud800\udc02",
+      "within_delta": null,
+      "cross_delta": -3.4776611328125
+    },
+    {
+      "position": 8,
+      "original": "\ud800\udc11",
+      "within_token": null,
+      "cross_token": "\ud800\udc2e",
+      "within_delta": null,
+      "cross_delta": -3.528594970703125e-05
+    },
+    {
+      "position": 29,
+      "original": "\ud800\udc28",
+      "within_token": null,
+      "cross_token": "\ud800\udc22",
+      "within_delta": null,
+      "cross_delta": 2.574920654296875e-05
+    },
+    {
+      "position": 19,
+      "original": "\ud800\udc00",
+      "within_token": null,
+      "cross_token": "\ud800\udc03",
+      "within_delta": null,
+      "cross_delta": -0.009627342224121094
+    },
+    {
+      "position": 36,
+      "original": "\ud800\udc39",
+      "within_token": null,
+      "cross_token": "\ud800\udc0f",
+      "within_delta": null,
+      "cross_delta": -2.86102294921875e-06
+    },
+    {
+      "position": 10,
+      "original": "\ud800\udc28",
+      "within_token": null,
+      "cross_token": "\ud800\udc1e",
+      "within_delta": null,
+      "cross_delta": -2.09808349609375e-05
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc34",
+      "within_token": null,
+      "cross_token": "\ud800\udc2a",
+      "within_delta": null,
+      "cross_delta": 1.811981201171875e-05
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc2c",
+      "within_token": null,
+      "cross_token": "\ud800\udc16",
+      "within_delta": null,
+      "cross_delta": 0.00010728836059570312
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc2c",
+      "within_token": null,
+      "cross_token": "\ud800\udc35",
+      "within_delta": null,
+      "cross_delta": 2.765655517578125e-05
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc2c",
+      "within_token": null,
+      "cross_token": "\ud800\udc29",
+      "within_delta": null,
+      "cross_delta": 3.0994415283203125e-05
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc2c",
+      "within_token": null,
+      "cross_token": "\ud800\udc37",
+      "within_delta": null,
+      "cross_delta": 1.1444091796875e-05
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc2c",
+      "within_token": null,
+      "cross_token": "\ud800\udc04",
+      "within_delta": null,
+      "cross_delta": -5.6674580574035645
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc14",
+      "within_token": null,
+      "cross_token": "\ud800\udc1d",
+      "within_delta": null,
+      "cross_delta": -4.76837158203125e-06
+    },
+    {
+      "position": 9,
+      "original": "\ud800\udc24",
+      "within_token": null,
+      "cross_token": "\ud800\udc16",
+      "within_delta": null,
+      "cross_delta": -5.14984130859375e-05
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc1d",
+      "within_token": null,
+      "cross_token": "\ud800\udc13",
+      "within_delta": null,
+      "cross_delta": 9.5367431640625e-06
+    },
+    {
+      "position": 7,
+      "original": "\ud800\udc14",
+      "within_token": null,
+      "cross_token": "\ud800\udc3c",
+      "within_delta": null,
+      "cross_delta": -1.1444091796875e-05
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc1d",
+      "within_token": null,
+      "cross_token": "\ud800\udc19",
+      "within_delta": null,
+      "cross_delta": -2.193450927734375e-05
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc34",
+      "within_token": null,
+      "cross_token": "\ud800\udc22",
+      "within_delta": null,
+      "cross_delta": 1.9073486328125e-05
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc34",
+      "within_token": null,
+      "cross_token": "\ud800\udc15",
+      "within_delta": null,
+      "cross_delta": -2.86102294921875e-06
+    },
+    {
+      "position": 10,
+      "original": "\ud800\udc13",
+      "within_token": null,
+      "cross_token": "\ud800\udc3d",
+      "within_delta": null,
+      "cross_delta": 0.0
+    },
+    {
+      "position": 10,
+      "original": "\ud800\udc13",
+      "within_token": null,
+      "cross_token": "\ud800\udc0b",
+      "within_delta": null,
+      "cross_delta": 3.910064697265625e-05
+    },
+    {
+      "position": 9,
+      "original": "\ud800\udc0a",
+      "within_token": null,
+      "cross_token": "\ud800\udc2d",
+      "within_delta": null,
+      "cross_delta": 3.918440818786621
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc0a",
+      "within_token": null,
+      "cross_token": "\ud800\udc1b",
+      "within_delta": null,
+      "cross_delta": 4.815486907958984
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc00",
+      "within_token": null,
+      "cross_token": "\ud800\udc2e",
+      "within_delta": null,
+      "cross_delta": 5.4173407554626465
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc00",
+      "within_token": null,
+      "cross_token": "\ud800\udc33",
+      "within_delta": null,
+      "cross_delta": 5.417304515838623
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc0a",
+      "within_token": null,
+      "cross_token": "\ud800\udc11",
+      "within_delta": null,
+      "cross_delta": 5.686807632446289
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc0a",
+      "within_token": null,
+      "cross_token": "\ud800\udc0f",
+      "within_delta": null,
+      "cross_delta": 4.815496921539307
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc09",
+      "within_token": null,
+      "cross_token": "\ud800\udc20",
+      "within_delta": null,
+      "cross_delta": 4.245333671569824
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc09",
+      "within_token": null,
+      "cross_token": "\ud800\udc29",
+      "within_delta": null,
+      "cross_delta": 4.245349884033203
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc22",
+      "within_token": null,
+      "cross_token": "\ud800\udc34",
+      "within_delta": null,
+      "cross_delta": -4.673004150390625e-05
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc09",
+      "within_token": null,
+      "cross_token": "\ud800\udc19",
+      "within_delta": null,
+      "cross_delta": 4.178744316101074
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc22",
+      "within_token": null,
+      "cross_token": "\ud800\udc13",
+      "within_delta": null,
+      "cross_delta": 4.76837158203125e-06
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc01",
+      "within_token": null,
+      "cross_token": "\ud800\udc31",
+      "within_delta": null,
+      "cross_delta": 4.824391841888428
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc01",
+      "within_token": null,
+      "cross_token": "\ud800\udc2a",
+      "within_delta": null,
+      "cross_delta": 6.6877031326293945
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc01",
+      "within_token": null,
+      "cross_token": "\ud800\udc18",
+      "within_delta": null,
+      "cross_delta": 6.687684535980225
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc01",
+      "within_token": null,
+      "cross_token": "\ud800\udc1a",
+      "within_delta": null,
+      "cross_delta": 6.687680721282959
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc01",
+      "within_token": null,
+      "cross_token": "\ud800\udc12",
+      "within_delta": null,
+      "cross_delta": 4.824382305145264
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc33",
+      "within_token": null,
+      "cross_token": "\ud800\udc19",
+      "within_delta": null,
+      "cross_delta": -2.288818359375e-05
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc33",
+      "within_token": null,
+      "cross_token": "\ud800\udc32",
+      "within_delta": null,
+      "cross_delta": 8.58306884765625e-06
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc14",
+      "within_token": null,
+      "cross_token": "\ud800\udc0f",
+      "within_delta": null,
+      "cross_delta": 5.7220458984375e-06
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc14",
+      "within_token": null,
+      "cross_token": "\ud800\udc06",
+      "within_delta": null,
+      "cross_delta": -3.6646413803100586
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc33",
+      "within_token": null,
+      "cross_token": "\ud800\udc3c",
+      "within_delta": null,
+      "cross_delta": -2.47955322265625e-05
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc0a",
+      "within_token": null,
+      "cross_token": "\ud800\udc2b",
+      "within_delta": null,
+      "cross_delta": 5.521144866943359
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc2d",
+      "within_token": null,
+      "cross_token": "\ud800\udc1a",
+      "within_delta": null,
+      "cross_delta": -6.67572021484375e-05
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc2d",
+      "within_token": null,
+      "cross_token": "\ud800\udc1b",
+      "within_delta": null,
+      "cross_delta": -3.4332275390625e-05
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc2d",
+      "within_token": null,
+      "cross_token": "\ud800\udc23",
+      "within_delta": null,
+      "cross_delta": -2.47955322265625e-05
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc2d",
+      "within_token": null,
+      "cross_token": "\ud800\udc02",
+      "within_delta": null,
+      "cross_delta": -4.724098205566406
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc0a",
+      "within_token": null,
+      "cross_token": "\ud800\udc09",
+      "within_delta": null,
+      "cross_delta": -0.2734670639038086
+    },
+    {
+      "position": 7,
+      "original": "\ud800\udc03",
+      "within_token": null,
+      "cross_token": "\ud800\udc31",
+      "within_delta": null,
+      "cross_delta": 3.7389707565307617
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc39",
+      "within_token": null,
+      "cross_token": "\ud800\udc2f",
+      "within_delta": null,
+      "cross_delta": -2.86102294921875e-05
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc39",
+      "within_token": null,
+      "cross_token": "\ud800\udc09",
+      "within_delta": null,
+      "cross_delta": -4.296725273132324
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc0a",
+      "within_token": null,
+      "cross_token": "\ud800\udc14",
+      "within_delta": null,
+      "cross_delta": 4.763633728027344
+    },
+    {
+      "position": 26,
+      "original": "\ud800\udc05",
+      "within_token": null,
+      "cross_token": "\ud800\udc1a",
+      "within_delta": null,
+      "cross_delta": 8.069344520568848
+    },
+    {
+      "position": 27,
+      "original": "\ud800\udc13",
+      "within_token": null,
+      "cross_token": "\u2581",
+      "within_delta": null,
+      "cross_delta": 2.839517593383789
+    },
+    {
+      "position": 55,
+      "original": "\ud800\udc33",
+      "within_token": null,
+      "cross_token": "\ud800\udc24",
+      "within_delta": null,
+      "cross_delta": -4.76837158203125e-06
+    },
+    {
+      "position": 31,
+      "original": "\ud800\udc25",
+      "within_token": null,
+      "cross_token": "\ud800\udc3d",
+      "within_delta": null,
+      "cross_delta": -5.435943603515625e-05
+    },
+    {
+      "position": 18,
+      "original": "\ud800\udc25",
+      "within_token": null,
+      "cross_token": "\ud800\udc16",
+      "within_delta": null,
+      "cross_delta": -2.574920654296875e-05
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc2f",
+      "within_token": null,
+      "cross_token": "\ud800\udc33",
+      "within_delta": null,
+      "cross_delta": 3.24249267578125e-05
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc2f",
+      "within_token": null,
+      "cross_token": "\ud800\udc31",
+      "within_delta": null,
+      "cross_delta": 9.5367431640625e-06
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc35",
+      "within_token": null,
+      "cross_token": "</s>",
+      "within_delta": null,
+      "cross_delta": 3.5705714225769043
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc35",
+      "within_token": null,
+      "cross_token": "\ud800\udc3c",
+      "within_delta": null,
+      "cross_delta": -4.76837158203125e-06
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc2f",
+      "within_token": null,
+      "cross_token": "\ud800\udc10",
+      "within_delta": null,
+      "cross_delta": 5.435943603515625e-05
+    },
+    {
+      "position": 23,
+      "original": "\ud800\udc2c",
+      "within_token": null,
+      "cross_token": "\ud800\udc14",
+      "within_delta": null,
+      "cross_delta": -5.054473876953125e-05
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc07",
+      "within_token": null,
+      "cross_token": "\ud800\udc16",
+      "within_delta": null,
+      "cross_delta": 3.4053525924682617
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc07",
+      "within_token": null,
+      "cross_token": "\ud800\udc25",
+      "within_delta": null,
+      "cross_delta": 3.405374526977539
+    },
+    {
+      "position": 12,
+      "original": "\ud800\udc2f",
+      "within_token": null,
+      "cross_token": "\ud800\udc1d",
+      "within_delta": null,
+      "cross_delta": 1.33514404296875e-05
+    },
+    {
+      "position": 19,
+      "original": "\ud800\udc07",
+      "within_token": null,
+      "cross_token": "\ud800\udc1e",
+      "within_delta": null,
+      "cross_delta": 3.570370674133301
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc31",
+      "within_token": null,
+      "cross_token": "</s>",
+      "within_delta": null,
+      "cross_delta": 2.6670303344726562
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc11",
+      "within_token": null,
+      "cross_token": "\ud800\udc12",
+      "within_delta": null,
+      "cross_delta": -3.147125244140625e-05
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc28",
+      "within_token": null,
+      "cross_token": "\ud800\udc3c",
+      "within_delta": null,
+      "cross_delta": -7.152557373046875e-05
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc11",
+      "within_token": null,
+      "cross_token": "\ud800\udc23",
+      "within_delta": null,
+      "cross_delta": -1.621246337890625e-05
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc31",
+      "within_token": null,
+      "cross_token": "\ud800\udc05",
+      "within_delta": null,
+      "cross_delta": -3.7697200775146484
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc2f",
+      "within_token": null,
+      "cross_token": "\ud800\udc01",
+      "within_delta": null,
+      "cross_delta": -4.654539108276367
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc2f",
+      "within_token": null,
+      "cross_token": "\ud800\udc12",
+      "within_delta": null,
+      "cross_delta": -0.000125885009765625
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc2f",
+      "within_token": null,
+      "cross_token": "\ud800\udc0e",
+      "within_delta": null,
+      "cross_delta": 3.4332275390625e-05
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc0f",
+      "within_token": null,
+      "cross_token": "\ud800\udc14",
+      "within_delta": null,
+      "cross_delta": -7.43865966796875e-05
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc2f",
+      "within_token": null,
+      "cross_token": "\ud800\udc39",
+      "within_delta": null,
+      "cross_delta": 4.9591064453125e-05
+    },
+    {
+      "position": 8,
+      "original": "\ud800\udc39",
+      "within_token": null,
+      "cross_token": "\ud800\udc1a",
+      "within_delta": null,
+      "cross_delta": -3.62396240234375e-05
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc34",
+      "within_token": null,
+      "cross_token": "\ud800\udc28",
+      "within_delta": null,
+      "cross_delta": 6.008148193359375e-05
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc2c",
+      "within_token": null,
+      "cross_token": "\ud800\udc1a",
+      "within_delta": null,
+      "cross_delta": -1.52587890625e-05
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc34",
+      "within_token": null,
+      "cross_token": "\ud800\udc2c",
+      "within_delta": null,
+      "cross_delta": 1.811981201171875e-05
+    },
+    {
+      "position": 6,
+      "original": "\ud800\udc14",
+      "within_token": null,
+      "cross_token": "\ud800\udc0a",
+      "within_delta": null,
+      "cross_delta": -4.485352516174316
+    },
+    {
+      "position": 31,
+      "original": "\ud800\udc37",
+      "within_token": null,
+      "cross_token": "\ud800\udc00",
+      "within_delta": null,
+      "cross_delta": -3.2896127700805664
+    },
+    {
+      "position": 6,
+      "original": "\ud800\udc11",
+      "within_token": null,
+      "cross_token": "\ud800\udc2f",
+      "within_delta": null,
+      "cross_delta": -7.915496826171875e-05
+    },
+    {
+      "position": 12,
+      "original": "\ud800\udc05",
+      "within_token": null,
+      "cross_token": "\ud800\udc2f",
+      "within_delta": null,
+      "cross_delta": 3.503965377807617
+    },
+    {
+      "position": 18,
+      "original": "\ud800\udc2a",
+      "within_token": null,
+      "cross_token": "\ud800\udc25",
+      "within_delta": null,
+      "cross_delta": 1.621246337890625e-05
+    },
+    {
+      "position": 69,
+      "original": "\ud800\udc37",
+      "within_token": null,
+      "cross_token": "\ud800\udc04",
+      "within_delta": null,
+      "cross_delta": -3.115438461303711
+    },
+    {
+      "position": 44,
+      "original": "\ud800\udc00",
+      "within_token": null,
+      "cross_token": "\ud800\udc0e",
+      "within_delta": null,
+      "cross_delta": 3.0680923461914062
+    },
+    {
+      "position": 16,
+      "original": "\ud800\udc09",
+      "within_token": null,
+      "cross_token": "\ud800\udc0b",
+      "within_delta": null,
+      "cross_delta": 3.2685117721557617
+    },
+    {
+      "position": 46,
+      "original": "\ud800\udc13",
+      "within_token": null,
+      "cross_token": "\ud800\udc11",
+      "within_delta": null,
+      "cross_delta": 2.384185791015625e-05
+    },
+    {
+      "position": 9,
+      "original": "\ud800\udc19",
+      "within_token": null,
+      "cross_token": "\ud800\udc24",
+      "within_delta": null,
+      "cross_delta": -8.58306884765625e-06
+    },
+    {
+      "position": 47,
+      "original": "\ud800\udc16",
+      "within_token": null,
+      "cross_token": "\ud800\udc18",
+      "within_delta": null,
+      "cross_delta": 2.86102294921875e-06
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc01",
+      "within_token": null,
+      "cross_token": "\ud800\udc22",
+      "within_delta": null,
+      "cross_delta": 3.3910484313964844
+    },
+    {
+      "position": 21,
+      "original": "\ud800\udc28",
+      "within_token": null,
+      "cross_token": "\ud800\udc1b",
+      "within_delta": null,
+      "cross_delta": 8.7738037109375e-05
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc2a",
+      "within_token": null,
+      "cross_token": "\ud800\udc12",
+      "within_delta": null,
+      "cross_delta": -1.430511474609375e-05
+    },
+    {
+      "position": 22,
+      "original": "\ud800\udc13",
+      "within_token": null,
+      "cross_token": "\ud800\udc33",
+      "within_delta": null,
+      "cross_delta": -4.291534423828125e-05
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc01",
+      "within_token": null,
+      "cross_token": "\ud800\udc13",
+      "within_delta": null,
+      "cross_delta": 3.391063690185547
+    },
+    {
+      "position": 20,
+      "original": "\ud800\udc1d",
+      "within_token": null,
+      "cross_token": "\ud800\udc34",
+      "within_delta": null,
+      "cross_delta": 2.384185791015625e-05
+    },
+    {
+      "position": 33,
+      "original": "\ud800\udc23",
+      "within_token": null,
+      "cross_token": "\ud800\udc22",
+      "within_delta": null,
+      "cross_delta": 4.57763671875e-05
+    },
+    {
+      "position": 33,
+      "original": "\ud800\udc23",
+      "within_token": null,
+      "cross_token": "\ud800\udc07",
+      "within_delta": null,
+      "cross_delta": -3.3891029357910156
+    },
+    {
+      "position": 47,
+      "original": "\ud800\udc39",
+      "within_token": null,
+      "cross_token": "\ud800\udc15",
+      "within_delta": null,
+      "cross_delta": -9.489059448242188e-05
+    },
+    {
+      "position": 44,
+      "original": "\ud800\udc1d",
+      "within_token": null,
+      "cross_token": "\ud800\udc19",
+      "within_delta": null,
+      "cross_delta": -2.288818359375e-05
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc0f",
+      "within_token": null,
+      "cross_token": "\ud800\udc0e",
+      "within_delta": null,
+      "cross_delta": -6.771087646484375e-05
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc13",
+      "within_token": null,
+      "cross_token": "\ud800\udc14",
+      "within_delta": null,
+      "cross_delta": -3.814697265625e-05
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc0f",
+      "within_token": null,
+      "cross_token": "\ud800\udc06",
+      "within_delta": null,
+      "cross_delta": -10.022957801818848
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc13",
+      "within_token": null,
+      "cross_token": "\ud800\udc25",
+      "within_delta": null,
+      "cross_delta": 0.0
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc13",
+      "within_token": null,
+      "cross_token": "\ud800\udc3d",
+      "within_delta": null,
+      "cross_delta": -7.62939453125e-06
+    },
+    {
+      "position": 8,
+      "original": "\ud800\udc13",
+      "within_token": null,
+      "cross_token": "\ud800\udc2c",
+      "within_delta": null,
+      "cross_delta": 1.9073486328125e-05
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc13",
+      "within_token": null,
+      "cross_token": "\ud800\udc02",
+      "within_delta": null,
+      "cross_delta": -3.469228744506836
+    },
+    {
+      "position": 17,
+      "original": "\ud800\udc33",
+      "within_token": null,
+      "cross_token": "\ud800\udc37",
+      "within_delta": null,
+      "cross_delta": 5.91278076171875e-05
+    },
+    {
+      "position": 6,
+      "original": "\ud800\udc29",
+      "within_token": null,
+      "cross_token": "\ud800\udc2f",
+      "within_delta": null,
+      "cross_delta": 4.76837158203125e-06
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc13",
+      "within_token": null,
+      "cross_token": "\ud800\udc1a",
+      "within_delta": null,
+      "cross_delta": -6.67572021484375e-05
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc2b",
+      "within_token": null,
+      "cross_token": "\ud800\udc1a",
+      "within_delta": null,
+      "cross_delta": -3.0517578125e-05
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc2b",
+      "within_token": null,
+      "cross_token": "\ud800\udc2a",
+      "within_delta": null,
+      "cross_delta": -3.814697265625e-06
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc01",
+      "within_token": null,
+      "cross_token": "\ud800\udc23",
+      "within_delta": null,
+      "cross_delta": 4.029634475708008
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc2b",
+      "within_token": null,
+      "cross_token": "\ud800\udc39",
+      "within_delta": null,
+      "cross_delta": 4.1961669921875e-05
+    },
+    {
+      "position": 5,
+      "original": "\ud800\udc2b",
+      "within_token": null,
+      "cross_token": "\ud800\udc32",
+      "within_delta": null,
+      "cross_delta": 3.4332275390625e-05
+    },
+    {
+      "position": 7,
+      "original": "\ud800\udc1e",
+      "within_token": null,
+      "cross_token": "\ud800\udc29",
+      "within_delta": null,
+      "cross_delta": -8.58306884765625e-06
+    },
+    {
+      "position": 6,
+      "original": "\ud800\udc10",
+      "within_token": null,
+      "cross_token": "\ud800\udc18",
+      "within_delta": null,
+      "cross_delta": -5.7220458984375e-05
+    },
+    {
+      "position": 24,
+      "original": "\ud800\udc20",
+      "within_token": null,
+      "cross_token": "\ud800\udc16",
+      "within_delta": null,
+      "cross_delta": -3.0517578125e-05
+    },
+    {
+      "position": 23,
+      "original": "\ud800\udc14",
+      "within_token": null,
+      "cross_token": "\ud800\udc0e",
+      "within_delta": null,
+      "cross_delta": -7.2479248046875e-05
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc14",
+      "within_token": null,
+      "cross_token": "\ud800\udc35",
+      "within_delta": null,
+      "cross_delta": -1.430511474609375e-05
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc09",
+      "within_token": null,
+      "cross_token": "\ud800\udc3c",
+      "within_delta": null,
+      "cross_delta": 4.803423881530762
+    },
+    {
+      "position": 1,
+      "original": "\ud800\udc09",
+      "within_token": null,
+      "cross_token": "\ud800\udc25",
+      "within_delta": null,
+      "cross_delta": 4.803510665893555
+    },
+    {
+      "position": 7,
+      "original": "\ud800\udc09",
+      "within_token": null,
+      "cross_token": "\ud800\udc39",
+      "within_delta": null,
+      "cross_delta": 3.168550491333008
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc25",
+      "within_token": null,
+      "cross_token": "\ud800\udc09",
+      "within_delta": null,
+      "cross_delta": -4.2538557052612305
+    },
+    {
+      "position": 7,
+      "original": "\ud800\udc09",
+      "within_token": null,
+      "cross_token": "\ud800\udc1d",
+      "within_delta": null,
+      "cross_delta": 3.168490409851074
+    },
+    {
+      "position": 0,
+      "original": "\ud800\udc02",
+      "within_token": null,
+      "cross_token": "\ud800\udc15",
+      "within_delta": null,
+      "cross_delta": 4.923742771148682
+    },
+    {
+      "position": 2,
+      "original": "\ud800\udc02",
+      "within_token": null,
+      "cross_token": "\ud800\udc24",
+      "within_delta": null,
+      "cross_delta": 4.835721015930176
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc05",
+      "within_token": null,
+      "cross_token": "\ud800\udc39",
+      "within_delta": null,
+      "cross_delta": 5.603731632232666
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc05",
+      "within_token": null,
+      "cross_token": "\ud800\udc09",
+      "within_delta": null,
+      "cross_delta": -0.1965808868408203
+    },
+    {
+      "position": 3,
+      "original": "\ud800\udc05",
+      "within_token": null,
+      "cross_token": "\ud800\udc10",
+      "within_delta": null,
+      "cross_delta": 5.603665351867676
+    },
+    {
+      "position": 28,
+      "original": "\ud800\udc28",
+      "within_token": null,
+      "cross_token": "\ud800\udc04",
+      "within_delta": null,
+      "cross_delta": -3.6487388610839844
+    },
+    {
+      "position": 32,
+      "original": "\ud800\udc02",
+      "within_token": null,
+      "cross_token": "\ud800\udc1d",
+      "within_delta": null,
+      "cross_delta": 3.750123977661133
+    },
+    {
+      "position": 4,
+      "original": "\ud800\udc0e",
+      "within_token": null,
+      "cross_token": "\ud800\udc22",
+      "within_delta": null,
+      "cross_delta": -1.239776611328125e-05
+    },
+    {
+      "position": 23,
+      "original": "\ud800\udc2e",
+      "within_token": null,
+      "cross_token": "\ud800\udc1e",
+      "within_delta": null,
+      "cross_delta": 7.152557373046875e-05
+    },
+    {
+      "position": 26,
+      "original": "\ud800\udc02",
+      "within_token": null,
+      "cross_token": "\ud800\udc13",
+      "within_delta": null,
+      "cross_delta": 3.6686630249023438
+    },
+    {
+      "position": 48,
+      "original": "\ud800\udc0f",
+      "within_token": null,
+      "cross_token": "\ud800\udc23",
+      "within_delta": null,
+      "cross_delta": 9.5367431640625e-07
+    },
+    {
+      "position": 46,
+      "original": "\ud800\udc00",
+      "within_token": null,
+      "cross_token": "\ud800\udc3c",
+      "within_delta": null,
+      "cross_delta": 3.2196903228759766
+    },
+    {
+      "position": 48,
+      "original": "\ud800\udc0f",
+      "within_token": null,
+      "cross_token": "\ud800\udc22",
+      "within_delta": null,
+      "cross_delta": 3.337860107421875e-05
+    },
+    {
+      "position": 42,
+      "original": "\ud800\udc00",
+      "within_token": null,
+      "cross_token": "\ud800\udc31",
+      "within_delta": null,
+      "cross_delta": 3.121821403503418
+    },
+    {
+      "position": 24,
+      "original": "\ud800\udc28",
+      "within_token": null,
+      "cross_token": "\ud800\udc23",
+      "within_delta": null,
+      "cross_delta": -1.621246337890625e-05
+    }
+  ]
+}

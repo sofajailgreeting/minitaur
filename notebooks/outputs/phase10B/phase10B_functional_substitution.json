@@ -1,0 +1,111 @@
+{
+  "summary": {
+    "mean_within_delta": -1.3509712219238281,
+    "mean_cross_delta": -1.0991798747669568,
+    "std_within_delta": 4.01356440373204,
+    "std_cross_delta": 3.8952988617898137,
+    "n_experiments": 11,
+    "functional_class_hypothesis_supported": false
+  },
+  "experiments": [
+    {
+      "original": "\ud800\udc0a \ud800\udc20 \ud800\udc20 <SIGN_UNK> \ud800\udc0a \ud800\udc20 <SIGN_UNK> \ud800\udc20 <SIGN_UNK> <SIGN_UNK> <SIGN_UNK> <SIGN_UNK>",
+      "position": 0,
+      "base_logprob": -33.909053802490234,
+      "within_sub": "\ud800\udc2f \ud800\udc20 \ud800\udc20 <SIGN_UNK> \ud800\udc0a \ud800\udc20 <SIGN_UNK> \ud800\udc20 <SIGN_UNK> <SIGN_UNK> <SIGN_UNK> <SIGN_UNK>",
+      "within_delta": 1.1520614624023438,
+      "cross_sub": "\ud800\udc16 \ud800\udc20 \ud800\udc20 <SIGN_UNK> \ud800\udc0a \ud800\udc20 <SIGN_UNK> \ud800\udc20 <SIGN_UNK> <SIGN_UNK> <SIGN_UNK> <SIGN_UNK>",
+      "cross_delta": 1.1520767211914062
+    },
+    {
+      "original": "\ud800\udc05 \ud800\udc19 \ud800\udc36 \ud800\udc13 \ud800\udc2a \ud800\udc05 \ud800\udc19 \ud800\udc36 \ud800\udc13 \ud800\udc2a",
+      "position": 8,
+      "base_logprob": -17.879688262939453,
+      "within_sub": "\ud800\udc05 \ud800\udc19 \ud800\udc36 \ud800\udc13 \ud800\udc2a \ud800\udc05 \ud800\udc19 \ud800\udc36 \ud800\udc0f \ud800\udc2a",
+      "within_delta": 4.76837158203125e-05,
+      "cross_sub": "\ud800\udc05 \ud800\udc19 \ud800\udc36 \ud800\udc13 \ud800\udc2a \ud800\udc05 \ud800\udc19 \ud800\udc36 \ud800\udc18 \ud800\udc2a",
+      "cross_delta": 1.71661376953125e-05
+    },
+    {
+      "original": "\ud800\udc00 \ud800\udc14 \ud800\udc00 \ud800\udc14",
+      "position": 2,
+      "base_logprob": -23.073577880859375,
+      "within_sub": "\ud800\udc00 \ud800\udc14 \ud800\udc0f \ud800\udc14",
+      "within_delta": 2.9944992065429688,
+      "cross_sub": "\ud800\udc00 \ud800\udc14 \ud800\udc32 \ud800\udc14",
+      "cross_delta": 2.9938106536865234
+    },
+    {
+      "original": "\ud800\udc0f \ud800\udc1e \ud800\udc2d \ud800\udc28 <SIGN_UNK> \ud800\udc1b \ud800\udc07 \ud800\udc2a \ud800\udc19 \ud800\udc14 <SIGN_UNK> \ud800\udc02 \ud800\udc0f \ud800\udc13 \ud800\udc2b \ud800\udc0f \ud800\udc1e \ud800\udc2d \ud800\udc28 <SIGN_UNK> <SIGN_UNK> \ud800\udc1b <SIGN_UNK> <SIGN_UNK> <SIGN_UNK> <SIGN_UNK> \ud800\udc07 \ud800\udc2a \ud800\udc19 \ud800\udc14 <SIGN_UNK> \ud800\udc39 \ud800\udc02 \ud800\udc0f \ud800\udc13 \ud800\udc2b",
+      "position": 34,
+      "base_logprob": -21.186748504638672,
+      "within_sub": "\ud800\udc0f \ud800\udc1e \ud800\udc2d \ud800\udc28 <SIGN_UNK> \ud800\udc1b \ud800\udc07 \ud800\udc2a \ud800\udc19 \ud800\udc14 <SIGN_UNK> \ud800\udc02 \ud800\udc0f \ud800\udc13 \ud800\udc2b \ud800\udc0f \ud800\udc1e \ud800\udc2d \ud800\udc28 <SIGN_UNK> <SIGN_UNK> \ud800\udc1b <SIGN_UNK> <SIGN_UNK> <SIGN_UNK> <SIGN_UNK> \ud800\udc07 \ud800\udc2a \ud800\udc19 \ud800\udc14 <SIGN_UNK> \ud800\udc39 \ud800\udc02 \ud800\udc0f \ud800\udc3d \ud800\udc2b",
+      "within_delta": -0.0001049041748046875,
+      "cross_sub": "\ud800\udc0f \ud800\udc1e \ud800\udc2d \ud800\udc28 <SIGN_UNK> \ud800\udc1b \ud800\udc07 \ud800\udc2a \ud800\udc19 \ud800\udc14 <SIGN_UNK> \ud800\udc02 \ud800\udc0f \ud800\udc13 \ud800\udc2b \ud800\udc0f \ud800\udc1e \ud800\udc2d \ud800\udc28 <SIGN_UNK> <SIGN_UNK> \ud800\udc1b <SIGN_UNK> <SIGN_UNK> <SIGN_UNK> <SIGN_UNK> \ud800\udc07 \ud800\udc2a \ud800\udc19 \ud800\udc14 <SIGN_UNK> \ud800\udc39 \ud800\udc02 \ud800\udc0f \ud800\udc3d \ud800\udc2b",
+      "cross_delta": -0.0001049041748046875
+    },
+    {
+      "original": "\ud800\udc11 \ud800\udc29 \ud800\udc32 \ud800\udc19 \ud800\udc07 \ud800\udc19 \ud800\udc2b \ud800\udc09 \ud800\udc31 \ud800\udc1b \ud800\udc28 \ud800\udc34 \ud800\udc0e \ud800\udc11 \ud800\udc29 \ud800\udc32 \ud800\udc19 <SIGN_UNK> <SIGN_UNK> \ud800\udc07 \ud800\udc19 \ud800\udc2b \ud800\udc09 \ud800\udc31 \ud800\udc1b \ud800\udc28 \ud800\udc34 \ud800\udc0e \ud800\udc29 \ud800\udc32 \ud800\udc13 \ud800\udc2b \ud800\udc00 \ud800\udc28 \ud800\udc0e \ud800\udc29 \ud800\udc32 \ud800\udc13 \ud800\udc2b \ud800\udc00 \ud800\udc28 \ud800\udc0e",
+      "position": 32,
+      "base_logprob": -18.972980499267578,
+      "within_sub": "\ud800\udc11 \ud800\udc29 \ud800\udc32 \ud800\udc19 \ud800\udc07 \ud800\udc19 \ud800\udc2b \ud800\udc09 \ud800\udc31 \ud800\udc1b \ud800\udc28 \ud800\udc34 \ud800\udc0e \ud800\udc11 \ud800\udc29 \ud800\udc32 \ud800\udc19 <SIGN_UNK> <SIGN_UNK> \ud800\udc07 \ud800\udc19 \ud800\udc2b \ud800\udc09 \ud800\udc31 \ud800\udc1b \ud800\udc28 \ud800\udc34 \ud800\udc0e \ud800\udc29 \ud800\udc32 \ud800\udc13 \ud800\udc2b \ud800\udc2f \ud800\udc28 \ud800\udc0e \ud800\udc29 \ud800\udc32 \ud800\udc13 \ud800\udc2b \ud800\udc00 \ud800\udc28 \ud800\udc0e",
+      "within_delta": 0.5175323486328125,
+      "cross_sub": "\ud800\udc11 \ud800\udc29 \ud800\udc32 \ud800\udc19 \ud800\udc07 \ud800\udc19 \ud800\udc2b \ud800\udc09 \ud800\udc31 \ud800\udc1b \ud800\udc28 \ud800\udc34 \ud800\udc0e \ud800\udc11 \ud800\udc29 \ud800\udc32 \ud800\udc19 <SIGN_UNK> <SIGN_UNK> \ud800\udc07 \ud800\udc19 \ud800\udc2b \ud800\udc09 \ud800\udc31 \ud800\udc1b \ud800\udc28 \ud800\udc34 \ud800\udc0e \ud800\udc29 \ud800\udc32 \ud800\udc13 \ud800\udc2b \ud800\udc1e \ud800\udc28 \ud800\udc0e \ud800\udc29 \ud800\udc32 \ud800\udc13 \ud800\udc2b \ud800\udc00 \ud800\udc28 \ud800\udc0e",
+      "cross_delta": 0.5175113677978516
+    },
+    {
+      "original": "\ud800\udc06 \ud800\udc1d \ud800\udc2c \ud800\udc28 <SIGN_UNK> \ud800\udc2c <SIGN_UNK> \ud800\udc19 \ud800\udc2d \ud800\udc24 \ud800\udc2a \ud800\udc13 \ud800\udc2b \ud800\udc06 \ud800\udc1d \ud800\udc2c \ud800\udc28 <SIGN_UNK> \ud800\udc0f \ud800\udc0f \ud800\udc0f \ud800\udc2c <SIGN_UNK> \ud800\udc19 \ud800\udc0f \ud800\udc2d \ud800\udc24 \ud800\udc2a \ud800\udc0f \ud800\udc13 \ud800\udc2b",
+      "position": 13,
+      "base_logprob": -19.271650314331055,
+      "within_sub": "\ud800\udc06 \ud800\udc1d \ud800\udc2c \ud800\udc28 <SIGN_UNK> \ud800\udc2c <SIGN_UNK> \ud800\udc19 \ud800\udc2d \ud800\udc24 \ud800\udc2a \ud800\udc13 \ud800\udc2b \ud800\udc02 \ud800\udc1d \ud800\udc2c \ud800\udc28 <SIGN_UNK> \ud800\udc0f \ud800\udc0f \ud800\udc0f \ud800\udc2c <SIGN_UNK> \ud800\udc19 \ud800\udc0f \ud800\udc2d \ud800\udc24 \ud800\udc2a \ud800\udc0f \ud800\udc13 \ud800\udc2b",
+      "within_delta": 0.022373199462890625,
+      "cross_sub": "\ud800\udc06 \ud800\udc1d \ud800\udc2c \ud800\udc28 <SIGN_UNK> \ud800\udc2c <SIGN_UNK> \ud800\udc19 \ud800\udc2d \ud800\udc24 \ud800\udc2a \ud800\udc13 \ud800\udc2b \ud800\udc09 \ud800\udc1d \ud800\udc2c \ud800\udc28 <SIGN_UNK> \ud800\udc0f \ud800\udc0f \ud800\udc0f \ud800\udc2c <SIGN_UNK> \ud800\udc19 \ud800\udc0f \ud800\udc2d \ud800\udc24 \ud800\udc2a \ud800\udc0f \ud800\udc13 \ud800\udc2b",
+      "cross_delta": -0.6957416534423828
+    },
+    {
+      "original": "\ud800\udc05 \ud800\udc24 \ud800\udc28 \ud800\udc05 \ud800\udc15 \ud800\udc05 \ud800\udc04 <SIGN_UNK> \ud800\udc11 \ud800\udc29 \ud800\udc32 \ud800\udc19 \ud800\udc1e \ud800\udc02 \ud800\udc35 \ud800\udc05 \ud800\udc24 \ud800\udc28 \ud800\udc05 \ud800\udc15 <SIGN_UNK> <SIGN_UNK> <SIGN_UNK> <SIGN_UNK> \ud800\udc05 \ud800\udc04 <SIGN_UNK> <SIGN_UNK> \ud800\udc11 \ud800\udc29 \ud800\udc32 \ud800\udc19 <SIGN_UNK> <SIGN_UNK> \ud800\udc1e \ud800\udc02 \ud800\udc35 <SIGN_UNK>",
+      "position": 3,
+      "base_logprob": -22.100662231445312,
+      "within_sub": "\ud800\udc05 \ud800\udc24 \ud800\udc28 \ud800\udc07 \ud800\udc15 \ud800\udc05 \ud800\udc04 <SIGN_UNK> \ud800\udc11 \ud800\udc29 \ud800\udc32 \ud800\udc19 \ud800\udc1e \ud800\udc02 \ud800\udc35 \ud800\udc05 \ud800\udc24 \ud800\udc28 \ud800\udc05 \ud800\udc15 <SIGN_UNK> <SIGN_UNK> <SIGN_UNK> <SIGN_UNK> \ud800\udc05 \ud800\udc04 <SIGN_UNK> <SIGN_UNK> \ud800\udc11 \ud800\udc29 \ud800\udc32 \ud800\udc19 <SIGN_UNK> <SIGN_UNK> \ud800\udc1e \ud800\udc02 \ud800\udc35 <SIGN_UNK>",
+      "within_delta": -1.3750877380371094,
+      "cross_sub": "\ud800\udc05 \ud800\udc24 \ud800\udc28 \ud800\udc10 \ud800\udc15 \ud800\udc05 \ud800\udc04 <SIGN_UNK> \ud800\udc11 \ud800\udc29 \ud800\udc32 \ud800\udc19 \ud800\udc1e \ud800\udc02 \ud800\udc35 \ud800\udc05 \ud800\udc24 \ud800\udc28 \ud800\udc05 \ud800\udc15 <SIGN_UNK> <SIGN_UNK> <SIGN_UNK> <SIGN_UNK> \ud800\udc05 \ud800\udc04 <SIGN_UNK> <SIGN_UNK> \ud800\udc11 \ud800\udc29 \ud800\udc32 \ud800\udc19 <SIGN_UNK> <SIGN_UNK> \ud800\udc1e \ud800\udc02 \ud800\udc35 <SIGN_UNK>",
+      "cross_delta": -1.907857894897461
+    },
+    {
+      "original": "\ud800\udc21 \ud800\udc35 \ud800\udc13 \ud800\udc2b \ud800\udc1b <SIGN_UNK> <SIGN_UNK> \ud800\udc21 \ud800\udc35 \ud800\udc13 \ud800\udc2b <SIGN_UNK>",
+      "position": 2,
+      "base_logprob": -21.26243782043457,
+      "within_sub": "\ud800\udc21 \ud800\udc35 \ud800\udc09 \ud800\udc2b \ud800\udc1b <SIGN_UNK> <SIGN_UNK> \ud800\udc21 \ud800\udc35 \ud800\udc13 \ud800\udc2b <SIGN_UNK>",
+      "within_delta": -3.846841812133789,
+      "cross_sub": "\ud800\udc21 \ud800\udc35 \ud800\udc12 \ud800\udc2b \ud800\udc1b <SIGN_UNK> <SIGN_UNK> \ud800\udc21 \ud800\udc35 \ud800\udc13 \ud800\udc2b <SIGN_UNK>",
+      "cross_delta": -0.0003604888916015625
+    },
+    {
+      "original": "\ud800\udc2f \ud800\udc2f \ud800\udc2f \ud800\udc2f",
+      "position": 2,
+      "base_logprob": -14.461273193359375,
+      "within_sub": "\ud800\udc2f \ud800\udc2f \ud800\udc3d \ud800\udc2f",
+      "within_delta": 0.0001373291015625,
+      "cross_sub": "\ud800\udc2f \ud800\udc2f \ud800\udc0b \ud800\udc2f",
+      "cross_delta": 0.0001697540283203125
+    },
+    {
+      "original": "\ud800\udc0b \ud800\udc07 \ud800\udc09 <SIGN_UNK> \ud800\udc37 \ud800\udc0b \ud800\udc07 <SIGN_UNK> <SIGN_UNK> <SIGN_UNK> <SIGN_UNK> \ud800\udc09 <SIGN_UNK> \ud800\udc37 <SIGN_UNK>",
+      "position": 11,
+      "base_logprob": -25.296852111816406,
+      "within_sub": "\ud800\udc0b \ud800\udc07 \ud800\udc09 <SIGN_UNK> \ud800\udc37 \ud800\udc0b \ud800\udc07 <SIGN_UNK> <SIGN_UNK> <SIGN_UNK> <SIGN_UNK> \ud800\udc06 <SIGN_UNK> \ud800\udc37 <SIGN_UNK>",
+      "within_delta": -12.968391418457031,
+      "cross_sub": "\ud800\udc0b \ud800\udc07 \ud800\udc09 <SIGN_UNK> \ud800\udc37 \ud800\udc0b \ud800\udc07 <SIGN_UNK> <SIGN_UNK> <SIGN_UNK> <SIGN_UNK> \ud800\udc1a <SIGN_UNK> \ud800\udc37 <SIGN_UNK>",
+      "cross_delta": -12.793498992919922
+    },
+    {
+      "original": "\ud800\udc1d \ud800\udc09 <SIGN_UNK> \ud800\udc11 \ud800\udc05 \ud800\udc32 \ud800\udc13 \ud800\udc2b \ud800\udc13 \ud800\udc1d \ud800\udc09 <SIGN_UNK> \ud800\udc33 <SIGN_UNK> \ud800\udc11 \ud800\udc05 \ud800\udc32 <SIGN_UNK> \ud800\udc13 \ud800\udc2b \ud800\udc13",
+      "position": 1,
+      "base_logprob": -23.476594924926758,
+      "within_sub": "\ud800\udc1d \ud800\udc0f <SIGN_UNK> \ud800\udc11 \ud800\udc05 \ud800\udc32 \ud800\udc13 \ud800\udc2b \ud800\udc13 \ud800\udc1d \ud800\udc09 <SIGN_UNK> \ud800\udc33 <SIGN_UNK> \ud800\udc11 \ud800\udc05 \ud800\udc32 <SIGN_UNK> \ud800\udc13 \ud800\udc2b \ud800\udc13",
+      "within_delta": -1.3569087982177734,
+      "cross_sub": "\ud800\udc1d \ud800\udc2f <SIGN_UNK> \ud800\udc11 \ud800\udc05 \ud800\udc32 \ud800\udc13 \ud800\udc2b \ud800\udc13 \ud800\udc1d \ud800\udc09 <SIGN_UNK> \ud800\udc33 <SIGN_UNK> \ud800\udc11 \ud800\udc05 \ud800\udc32 <SIGN_UNK> \ud800\udc13 \ud800\udc2b \ud800\udc13",
+      "cross_delta": -1.3570003509521484
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "structural_anchors": [
+    {
+      "anchor": "long",
+      "mean_auc": 0.9966674375578168,
+      "p_value": 0.001998001998001998
+    },
+    {
+      "anchor": "short",
+      "mean_auc": 0.9934030197444832,
+      "p_value": 0.001998001998001998
+    },
+    {
+      "anchor": "high_rep",
+      "mean_auc": 0.9318736509404871,
+      "p_value": 0.001998001998001998
+    },
+    {
+      "anchor": "low_rep",
+      "mean_auc": 0.9922075282441135,
+      "p_value": 0.001998001998001998
+    },
+    {
+      "anchor": "low_entropy",
+      "mean_auc": 0.9908180708180708,
+      "p_value": 0.001998001998001998
+    },
+    {
+      "anchor": "high_entropy",
+      "mean_auc": 0.975373111316682,
+      "p_value": 0.001998001998001998
+    }
+  ],
+  "frame_likelihood": {
+    "frames": [
+      "inventory",
+      "dedication",
+      "offering",
+      "accounting",
+      "label"
+    ],
+    "real_delta_mean": {
+      "inventory": 189.06693398260302,
+      "dedication": 272.86696534464437,
+      "offering": 183.8489386050932,
+      "accounting": 204.19251759590642,
+      "label": 132.40372336141525,
+      "unknown": 0.0
+    },
+    "shuffled_delta_mean": {
+      "inventory": 183.14154858127716,
+      "dedication": 314.9190647948173,
+      "offering": 170.5384072396063,
+      "accounting": 207.589461909571,
+      "label": 171.77799096261302,
+      "unknown": 0.0
+    }
+  }
+}

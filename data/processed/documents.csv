@@ -1,0 +1,322 @@
+doc_id,doc_name,object_type,site,period,source_url
+0,ARKH 1a,Tablet,Arkhanes,LM I,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=26
+1,ARKH 2,Tablet,Arkhanes,LM I,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=30
+2,ARKH 3b,Tablet,Arkhanes,LM I,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=34
+3,ARKH 4b,Tablet,Arkhanes,LM I,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=38
+4,ARKH 6,Tablet,Arkhanes,LM I,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=42
+5,GO Wc 1a,Roundel,Gournia,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=64
+6,HS Zg 1,Plaque,Haghios Stephanos,MH III-LH I,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=5&ce=ri69sv28ch462rl94m9pcr3glih11l21&sp=68
+7,HT 100,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=200
+8,HT 102,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=204
+9,HT 104,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=206
+10,HT 108,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=210
+11,HT 110a,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=214
+12,HT 112a,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=218
+13,HT 113,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=220
+14,HT 114a,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=222
+15,HT 115a,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=224
+16,HT 116a,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=228
+17,HT 117a,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=232
+18,HT 118,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=236
+19,HT 11b,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=58
+20,HT 120,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=240
+21,HT 122a,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=242
+22,HT 123a,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=246
+23,HT 126a,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=252
+24,HT 127a,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=254
+25,HT 128a,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=256
+26,HT 130,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=260
+27,HT 131b,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=262
+28,HT 133,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=264
+29,HT 135b,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=266
+30,HT 136b,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=268
+31,HT 140,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=272
+32,HT 144,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=274
+33,HT 154,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=278
+34,HT 154B,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=280
+35,HT 154E,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=280
+36,HT 154Ja,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=282
+37,HT 154K,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=284
+38,HT 154M,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=286
+39,HT 18,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=70
+40,HT 20,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=72
+41,HT 22,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=74
+42,HT 23b,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=76
+43,HT 24b,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=78
+44,HT 25b,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=80
+45,HT 26b,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=82
+46,HT 27b,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=86
+47,HT 28b,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=88
+48,HT 30,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=92
+49,HT 32,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=96
+50,HT 34,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=100
+51,HT 36,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=104
+52,HT 38,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=108
+53,HT 40,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=112
+54,HT 42+59,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=116
+55,HT 44b,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=120
+56,HT 46a,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=124
+57,HT 47b,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=126
+58,HT 50a,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=132
+59,HT 51a,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=134
+60,HT 52a,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=136
+61,HT 53a,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=136
+62,HT 54a,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=140
+63,HT 55a,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=142
+64,HT 56a,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=144
+65,HT 57a,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=146
+66,HT 58,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=148
+67,HT 61,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=150
+68,HT 63,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=154
+69,HT 65,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=156
+70,HT 68,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=158
+71,HT 70,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=158
+72,HT 74,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=160
+73,HT 78,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=162
+74,HT 80,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=162
+75,HT 82,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=164
+76,HT 85a,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=166
+77,HT 86a,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=170
+78,HT 87,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=172
+79,HT 89,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=176
+80,HT 90,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=178
+81,HT 93a,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=182
+82,HT 94b,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=188
+83,HT 96a,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=192
+84,HT 97b,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=194
+85,HT 99a,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=198
+86,HT 9b,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=54
+87,HT Wa 1002,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=66
+88,HT Wa 1004,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=66
+89,HT Wa 1006,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=67
+90,HT Wa 1008,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=67
+91,HT Wa 1010,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=67
+92,HT Wa 1012,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=67
+93,HT Wa 1014,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=68
+94,HT Wa 1016,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=68
+95,HT Wa 1018,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=68
+96,HT Wa 1019γ,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=69
+97,HT Wa 1020β,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=69
+98,HT Wa 1021α,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=69
+99,HT Wa 1021γ,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=69
+100,HT Wa 1024,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=70
+101,HT Wa 1025γ,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=71
+102,HT Wa 1028γ,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=71
+103,HT Wa 1029γ,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=71
+104,HT Wa 1032,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=72
+105,HT Wa 1147,Nodule,Haghia Triada,LM IB,missing
+106,HT Wa 1150,Nodule,Haghia Triada,LM IB,missing
+107,HT Wa 1172,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=80
+108,HT Wa 1199,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=82
+109,HT Wa 1206,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=82
+110,HT Wa 1242,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=85
+111,HT Wa 1252,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=85
+112,HT Wa 1256,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=86
+113,HT Wa 1278,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=87
+114,HT Wa 1280,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=88
+115,HT Wa 1282,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=88
+116,HT Wa 1287,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=88
+117,HT Wa 1293,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=88
+118,HT Wa 1295,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=89
+119,HT Wa 1303,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=89
+120,HT Wa 1307,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=89
+121,HT Wa 1317,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=90
+122,HT Wa 1323,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=91
+123,HT Wa 1451,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=99
+124,HT Wa 1472,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=101
+125,HT Wa 1474,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=101
+126,HT Wa 1490,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=102
+127,HT Wa 1512,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=103
+128,HT Wa 1530,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=104
+129,HT Wa 1533,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=105
+130,HT Wa 1544,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=105
+131,HT Wa 1550,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=106
+132,HT Wa 1561,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=107
+133,HT Wa 1579,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=108
+134,HT Wa 1587,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=108
+135,HT Wa 1592,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=109
+136,HT Wa 1600,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=109
+137,HT Wa 1608,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=110
+138,HT Wa 1612,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=110
+139,HT Wa 1614,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=110
+140,HT Wa 1624,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=111
+141,HT Wa 1631,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=111
+142,HT Wa 1654,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=113
+143,HT Wa 1659,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=112
+144,HT Wa 1710,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=117
+145,HT Wa 1723,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=8f2rnhvf1dgc4tvccieljgdnrtir6k68&sp=117
+146,HT Wa 1734,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=8f2rnhvf1dgc4tvccieljgdnrtir6k68&sp=118
+147,HT Wa 1751,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=8f2rnhvf1dgc4tvccieljgdnrtir6k68&sp=119
+148,HT Wa 1754,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=8f2rnhvf1dgc4tvccieljgdnrtir6k68&sp=119
+149,HT Wa 1764,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=8f2rnhvf1dgc4tvccieljgdnrtir6k68&sp=120
+150,HT Wa 1793,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=8f2rnhvf1dgc4tvccieljgdnrtir6k68&sp=122
+151,HT Wa 1809,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=8f2rnhvf1dgc4tvccieljgdnrtir6k68&sp=123
+152,HT Wa 1816,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=8f2rnhvf1dgc4tvccieljgdnrtir6k68&sp=124
+153,HT Wa 1850,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=126
+154,HT Wa 1852,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=126
+155,HT Wa 1854,Nodule,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=126
+156,HT Wc 3001,Roundel,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=ri69sv28ch462rl94m9pcr3glih11l21&sp=132
+157,HT Wc 3002,Roundel,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=ri69sv28ch462rl94m9pcr3glih11l21&sp=132
+158,HT Wc 3004a,Roundel,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=ri69sv28ch462rl94m9pcr3glih11l21&sp=133
+159,HT Wc 3005a,Roundel,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=ri69sv28ch462rl94m9pcr3glih11l21&sp=133
+160,HT Wc 3006a,Roundel,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=ri69sv28ch462rl94m9pcr3glih11l21&sp=133
+161,HT Wc 3007,Roundel,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=ri69sv28ch462rl94m9pcr3glih11l21&sp=134
+162,HT Wc 3008b,Roundel,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=ri69sv28ch462rl94m9pcr3glih11l21&sp=134
+163,HT Wc 3009b,Roundel,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=ri69sv28ch462rl94m9pcr3glih11l21&sp=134
+164,HT Wc 3011,Roundel,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=ri69sv28ch462rl94m9pcr3glih11l21&sp=135
+165,HT Wc 3012b,Roundel,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=ri69sv28ch462rl94m9pcr3glih11l21&sp=135
+166,HT Wc 3014a,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=ri69sv28ch462rl94m9pcr3glih11l21&sp=136
+167,HT Wc 3015a,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=ri69sv28ch462rl94m9pcr3glih11l21&sp=136
+168,HT Wc 3016a,Tablet,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=ri69sv28ch462rl94m9pcr3glih11l21&sp=137
+169,HT Wc 3017a,Roundel,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=ri69sv28ch462rl94m9pcr3glih11l21&sp=137
+170,HT Wc 3019,Roundel,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=ri69sv28ch462rl94m9pcr3glih11l21&sp=138
+171,HT Wc 3020a,Roundel,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=ri69sv28ch462rl94m9pcr3glih11l21&sp=138
+172,HT Wc 3022,Roundel,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=5&ce=ri69sv28ch462rl94m9pcr3glih11l21&sp=66
+173,HT Zb 158b,Pithos,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=4&x=8&y=11&max_image_size=1299&ce=8f2rnhvf1dgc4tvccieljgdnrtir6k68&sp=106
+174,HT Zb 160,Pithos,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=4&x=8&y=11&max_image_size=1299&ce=8f2rnhvf1dgc4tvccieljgdnrtir6k68&sp=109
+175,HT Zd 155,Graffiti,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=4&x=8&y=11&max_image_size=1299&ce=8f2rnhvf1dgc4tvccieljgdnrtir6k68&sp=110
+176,HT Zd 157,Graffiti,Haghia Triada,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=4&x=8&y=11&max_image_size=1299&ce=8f2rnhvf1dgc4tvccieljgdnrtir6k68&sp=177
+177,KE Zb 5,Sherd,Kea,,
+178,KH 10,Tablet,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=60
+179,KH 12,Tablet,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=64
+180,KH 14,Tablet,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=68
+181,KH 16,Tablet,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=70
+182,KH 18,Tablet,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=72
+183,KH 20,Tablet,Khania,LM IB,
+184,KH 23,Tablet,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=80
+185,KH 26,Tablet,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=82
+186,KH 28,Tablet,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=82
+187,KH 30,Tablet,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=84
+188,KH 32,Tablet,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=86
+189,KH 34,Tablet,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=88
+190,KH 36,Tablet,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=88
+191,KH 38,Tablet,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=90
+192,KH 40,Tablet,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=92
+193,KH 42,Tablet,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=92
+194,KH 44,Tablet,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=94
+195,KH 46,Tablet,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=96
+196,KH 50,Tablet,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=98
+197,KH 53,Tablet,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=100
+198,KH 56,Tablet,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=102
+199,KH 58,Tablet,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=104
+200,KH 60,Tablet,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=106
+201,KH 62,Tablet,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=108
+202,KH 64,Tablet,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=108
+203,KH 66,Tablet,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=110
+204,KH 68,Tablet,Khania,LM IB,
+205,KH 70,Tablet,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=112
+206,KH 73,Tablet,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=114
+207,KH 75,Tablet,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=116
+208,KH 77,Tablet,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=118
+209,KH 79,Tablet,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=118
+210,KH 8,Tablet,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=56
+211,KH 81,Tablet,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=120
+212,KH 83,Tablet,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=122
+213,KH 85,Tablet,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=122
+214,KH 90,Tablet,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=5&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=94
+215,KH 92,Tablet,Khania,LM IB,
+216,KH 95,Tablet,Khania,LM IB,
+217,KH 97a,Tablet,Khania,LM IB,
+218,KH Wa 1001α,Nodule,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=128
+219,KH Wa 1002γ,Nodule,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=128
+220,KH Wa 1005,Nodule,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=129
+221,KH Wa 1008,Nodule,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=130
+222,KH Wa 1011,Nodule,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=131
+223,KH Wa 1013γ,Nodule,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=132
+224,KH Wa 1015α,Nodule,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=133
+225,KH Wa 1016γ,Nodule,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=134
+226,KH Wa 1019,Nodule,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=135
+227,KH Wc 2002,Roundel,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=ri69sv28ch462rl94m9pcr3glih11l21&sp=138
+228,KH Wc 2006,Roundel,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=140
+229,KH Wc 2009,Roundel,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=141
+230,KH Wc 2012,Roundel,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=142
+231,KH Wc 2015,Roundel,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=143
+232,KH Wc 2018,Roundel,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=144
+233,KH Wc 2021,Roundel,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=146
+234,KH Wc 2024,Roundel,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=147
+235,KH Wc 2027,Roundel,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=ri69sv28ch462rl94m9pcr3glih11l21&sp=148
+236,KH Wc 2030,Roundel,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=ri69sv28ch462rl94m9pcr3glih11l21&sp=149
+237,KH Wc 2033,Roundel,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=ri69sv28ch462rl94m9pcr3glih11l21&sp=151
+238,KH Wc 2036,Roundel,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=ri69sv28ch462rl94m9pcr3glih11l21&sp=152
+239,KH Wc 2039,Roundel,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=ri69sv28ch462rl94m9pcr3glih11l21&sp=153
+240,KH Wc 2042,Roundel,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=ri69sv28ch462rl94m9pcr3glih11l21&sp=153
+241,KH Wc 2045,Roundel,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=ri69sv28ch462rl94m9pcr3glih11l21&sp=154
+242,KH Wc 2048,Roundel,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=ri69sv28ch462rl94m9pcr3glih11l21&sp=155
+243,KH Wc 2051,Roundel,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=ri69sv28ch462rl94m9pcr3glih11l21&sp=156
+244,KH Wc 2054,Roundel,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=158
+245,KH Wc 2057,Roundel,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=159
+246,KH Wc 2060,Roundel,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=161
+247,KH Wc 2064,Roundel,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=162
+248,KH Wc 2067,Roundel,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=163
+249,KH Wc 2070a,Roundel,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=164
+250,KH Wc 2097,Roundel,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=165
+251,KH Wc 2100,Roundel,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=166
+252,KH Wc 2103,Roundel,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=167
+253,KH Wc 2106,Roundel,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=168
+254,KH Wc 2111,Roundel,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=169
+255,KH Wc 2115,Roundel,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=5&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=98
+256,KH Wc 2118,Roundel,Khania,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=5&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=100
+257,KN 2,Tablet,Knossos,LM IA,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=294
+258,KN 22c,Tablet,Knossos,LM IA,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=296
+259,KN 32a,Tablet,Knossos,,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=300
+260,KN Wb 33b,Sealing,Knossos,MM IIIB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=8f2rnhvf1dgc4tvccieljgdnrtir6k68&sp=142
+261,KN Wc 26b,Roundel,Knossos,,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=145
+262,KN Wc 30,Roundel,Knossos,MM IIIB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=145
+263,KN Wc <25>,Roundel,Knossos,,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=8f2rnhvf1dgc4tvccieljgdnrtir6k68&sp=144
+264,KN Zb 34,Pithos,Knossos,LM IA,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=4&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=2121
+265,KN Zb 40,Pithoid jar,Knossos,LM II,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=4&x=8&y=11&max_image_size=1299&ce=8f2rnhvf1dgc4tvccieljgdnrtir6k68&sp=125
+266,KN Zc 7,Cup,Knossos,MM III?,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=4&ce=9miptkfflgo85qdk6uhupudbnbdi21du&sp=165
+267,KN Zg <21>,Stone weight,Knossos,LM IA,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=4&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=2206
+268,MA 10a,Tablet,Mallia,MM IIIB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=5&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=102
+269,MA 10c,Tablet,Mallia,MM IIIB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=5&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=102
+270,MA 1b,Tablet,Mallia,MM IIIB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=304
+271,MA 2b,Tablet,Mallia,MM IIIB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=306
+272,MA 4b,Tablet,Mallia,MM IIIB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=308
+273,MA 6c,Tablet,Mallia,MM IIIB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=312
+274,MA Wc 7,Roundel,Mallia,MM IIIB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=148
+275,MI 2,Tablet,Melos,LM I,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=5&ce=ri69sv28ch462rl94m9pcr3glih11l21&sp=109
+276,PH 10,Tablet,Phaistos,MM IIB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=335
+277,PH 12c,Tablet,Phaistos,MM IIB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=336
+278,PH 13c,Tablet,Phaistos,MM IIB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=338
+279,PH 15a,Tablet,Phaistos,MM IIB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=340
+280,PH 16b,Tablet,Phaistos,MM IIB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=342
+281,PH 18a,Tablet,Phaistos,MM IIB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=344
+282,PH 1b,Tablet,Phaistos,MM IIIB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=322
+283,PH 22a,Tablet,Phaistos,MM IIB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=346
+284,PH 25,Tablet,Phaistos,MM IIB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=346
+285,PH 27,Tablet,Phaistos,MM IIB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=348
+286,PH 28b,Tablet,Phaistos,MM IIB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=350
+287,PH 29b,Tablet,Phaistos,,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=352
+288,PH 31a,Tablet,Phaistos,,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=354
+289,PH 3b,Tablet,Phaistos,MM IIIB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=326
+290,PH 7a,Tablet,Phaistos,MM IIB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=330
+291,PH 8b,Tablet,Phaistos,MM IIB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=332
+292,PH Wa 32,Nodule,Phaistos,MM III,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=150
+293,PH Wb 34,Sealing,Phaistos,MM II,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=8f2rnhvf1dgc4tvccieljgdnrtir6k68&sp=152
+294,PH Wc 37a,Roundel,Phaistos,MM II,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=154
+295,PH Wc 39a,Roundel,Phaistos,MM II,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=154
+296,PH Wc 40b,Roundel,Phaistos,MM II,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=155
+297,PH Wc 43,Roundel,Phaistos,MM II,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=155
+298,PH Wc 46,Roundel,Phaistos,MM II,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=156
+299,PYR 1,Tablet,Pyrgos,,
+300,TY 2,Tablet,Tylissos,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=360
+301,ZA 10a,Tablet,Zakros,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=192
+302,ZA 11b,Tablet,Zakros,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=198
+303,ZA 12b,Tablet,Zakros,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=200
+304,ZA 14,Tablet,Zakros,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=204
+305,ZA 15b,Tablet,Zakros,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=208
+306,ZA 18a,Tablet,Zakros,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=214
+307,ZA 1b,Tablet,Zakros,LM I general,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=1&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=368
+308,ZA 21a,Tablet,Zakros,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=218
+309,ZA 22,Tablet,Zakros,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=222
+310,ZA 24a,Tablet,Zakros,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=224
+311,ZA 25,Tablet,Zakros,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=226
+312,ZA 26b,Tablet,Zakros,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=226
+313,ZA 28,Tablet,Zakros,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=228
+314,ZA 30,Tablet,Zakros,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=230
+315,ZA 32,Tablet,Zakros,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=232
+316,ZA 4b,Tablet,Zakros,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=174
+317,ZA 6a,Tablet,Zakros,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=180
+318,ZA 7b,Tablet,Zakros,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=186
+319,ZA 9,Tablet,Zakros,LM IB,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=3&ce=540ecor2uudeumpibfksblm7ss9s2lsi&sp=190
+320,`KE Wc 2b,Roundel,Kea,MM III,https://cefael.efa.gr/detail.php?site_id=1&actionID=page&serie_id=EtCret&volume_number=21&issue_number=2&ce=cooqm3a5q3s12vmvdqppfim4sk80ag09&sp=140

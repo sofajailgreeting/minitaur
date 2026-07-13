@@ -1,0 +1,1307 @@
+{
+  "generalization": [
+    {
+      "hypothesis": {
+        "type": "functional_class",
+        "tokens": [
+          "\u2581",
+          "\ud800\udc00",
+          "\ud800\udc02",
+          "\ud800\udc05",
+          "\ud800\udc06",
+          "\ud800\udc07",
+          "\ud800\udc09",
+          "\ud800\udc0a",
+          "\ud800\udc0f",
+          "\ud800\udc13",
+          "\ud800\udc2f",
+          "\ud800\udc32",
+          "\ud800\udc3d"
+        ],
+        "rationale": "Symbols exhibit near-identical structural context",
+        "evidence": {},
+        "confidence": 1.085
+      },
+      "mean_similarity": 0.7303809933649459,
+      "n_tokens": 13
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc09"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.029
+      },
+      "mean_similarity": 0.7320209227090987,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc0a"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.021
+      },
+      "mean_similarity": 0.9383185398468428,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "</s>"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.019
+      },
+      "mean_similarity": 0.9900800470215131,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc00"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.019
+      },
+      "mean_similarity": 0.9377226292014924,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc07"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.015
+      },
+      "mean_similarity": 0.9507293512826198,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc04"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.011
+      },
+      "mean_similarity": 0.830823041071584,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc02"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.01
+      },
+      "mean_similarity": 0.645194435652009,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc03"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.01
+      },
+      "mean_similarity": 0.9306013476320756,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc2f"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.009
+      },
+      "mean_similarity": 0.9107278703468183,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc05"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.008
+      },
+      "mean_similarity": 0.723836199679995,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc20"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.008
+      },
+      "mean_similarity": 0.9632990797895885,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc0f"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.008
+      },
+      "mean_similarity": 0.9073979874164289,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc1b"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.007
+      },
+      "mean_similarity": 0.9610866713715572,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc13"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.007
+      },
+      "mean_similarity": 0.9106731045270673,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc1a"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.007
+      },
+      "mean_similarity": 0.9510294958422266,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc28"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.007
+      },
+      "mean_similarity": 0.9628214942895372,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc33"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.007
+      },
+      "mean_similarity": 0.9720180156163191,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc2d"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.007
+      },
+      "mean_similarity": 0.9745796897286035,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc34"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.007
+      },
+      "mean_similarity": 0.9540308356446778,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc18"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.007
+      },
+      "mean_similarity": 0.9707763003207645,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc1d"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.006
+      },
+      "mean_similarity": 0.9636458125762987,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc0e"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.006
+      },
+      "mean_similarity": 0.9671943794582926,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc29"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.006
+      },
+      "mean_similarity": 0.9485206925683066,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc19"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.006
+      },
+      "mean_similarity": 0.9582726543995441,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc16"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.005
+      },
+      "mean_similarity": 0.9657765155256234,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc11"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.005
+      },
+      "mean_similarity": 0.951819748041636,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc2b"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.005
+      },
+      "mean_similarity": 0.9618132205272598,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc37"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.005
+      },
+      "mean_similarity": 0.9776294027856769,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc23"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.005
+      },
+      "mean_similarity": 0.939352406022703,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc1e"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.005
+      },
+      "mean_similarity": 0.9541059473341093,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc2e"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.005
+      },
+      "mean_similarity": 0.9465144666590894,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc2a"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.005
+      },
+      "mean_similarity": 0.9516325741045295,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc2c"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.005
+      },
+      "mean_similarity": 0.9609228394825652,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc24"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.005
+      },
+      "mean_similarity": 0.9733879302917089,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc06"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.005
+      },
+      "mean_similarity": 0.9271829867563711,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc31"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.005
+      },
+      "mean_similarity": 0.9548004465720897,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc32"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.005
+      },
+      "mean_similarity": 0.9111488867062124,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc14"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.005
+      },
+      "mean_similarity": 0.9569033954860989,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc22"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.005
+      },
+      "mean_similarity": 0.9432797478003591,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc39"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.005
+      },
+      "mean_similarity": 0.9830231448255041,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc15"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.004
+      },
+      "mean_similarity": 0.9983810506193469,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc25"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.004
+      },
+      "mean_similarity": 0.9325783043564427,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc36"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.004
+      },
+      "mean_similarity": 0.9468123048507012,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc35"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.003
+      },
+      "mean_similarity": 0.9941324136223397,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc10"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.003
+      },
+      "mean_similarity": 0.9911038025441959,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc0b"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.0
+      },
+      "mean_similarity": 0.9829422592156106,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc3c"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.0
+      },
+      "mean_similarity": 0.925453734980384,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc3d"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.0
+      },
+      "mean_similarity": -1.0,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\u2581"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.0
+      },
+      "mean_similarity": 0.9999999996193396,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc12"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.0
+      },
+      "mean_similarity": 0.9803125248002814,
+      "n_tokens": 1
+    },
+    {
+      "hypothesis": {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc01"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.0
+      },
+      "mean_similarity": 0.8632795903997615,
+      "n_tokens": 1
+    }
+  ],
+  "metadata_alignment": [
+    [
+      {
+        "type": "functional_class",
+        "tokens": [
+          "\u2581",
+          "\ud800\udc00",
+          "\ud800\udc02",
+          "\ud800\udc05",
+          "\ud800\udc06",
+          "\ud800\udc07",
+          "\ud800\udc09",
+          "\ud800\udc0a",
+          "\ud800\udc0f",
+          "\ud800\udc13",
+          "\ud800\udc2f",
+          "\ud800\udc32",
+          "\ud800\udc3d"
+        ],
+        "rationale": "Symbols exhibit near-identical structural context",
+        "evidence": {},
+        "confidence": 1.085
+      },
+      2
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc09"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.029
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc0a"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.021
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc00"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.019
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc07"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.015
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc04"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.011
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc02"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.01
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc03"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.01
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc2f"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.009
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc05"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.008
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc20"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.008
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc0f"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.008
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc1b"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.007
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc13"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.007
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc1a"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.007
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc28"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.007
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc33"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.007
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc2d"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.007
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc34"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.007
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc18"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.007
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc1d"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.006
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc0e"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.006
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc29"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.006
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc19"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.006
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc16"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.005
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc11"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.005
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc2b"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.005
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc37"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.005
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc23"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.005
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc1e"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.005
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc2e"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.005
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc2a"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.005
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc2c"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.005
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc24"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.005
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc06"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.005
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc31"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.005
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc32"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.005
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc14"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.005
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc22"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.005
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc39"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.005
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc15"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.004
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc25"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.004
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc36"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.004
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc35"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.003
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc10"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.003
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc0b"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.0
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc3c"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.0
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc3d"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.0
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc12"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.0
+      },
+      1
+    ],
+    [
+      {
+        "type": "boundary_marker",
+        "tokens": [
+          "\ud800\udc01"
+        ],
+        "rationale": "Symbol shows strong positional asymmetry",
+        "evidence": {},
+        "confidence": 1.0
+      },
+      1
+    ]
+  ],
+  "cross_script": "not_run \u2014 no Linear B corpus available (only a sign inventory), see notebook markdown"
+}

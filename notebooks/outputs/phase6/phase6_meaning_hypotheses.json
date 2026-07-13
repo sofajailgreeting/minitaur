@@ -1,0 +1,487 @@
+{
+  "hypotheses": [
+    {
+      "type": "functional_class",
+      "tokens": [
+        "▁",
+        "𐀀",
+        "𐀂",
+        "𐀅",
+        "𐀆",
+        "𐀇",
+        "𐀉",
+        "𐀊",
+        "𐀏",
+        "𐀓",
+        "𐀯",
+        "𐀲",
+        "𐀽"
+      ],
+      "rationale": "Symbols exhibit near-identical structural context",
+      "evidence": {},
+      "confidence": 1.085
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀉"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.029
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀊"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.021
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "</s>"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.019
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀀"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.019
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀇"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.015
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀄"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.011
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀂"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.01
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀃"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.01
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀯"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.009
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀅"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.008
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀠"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.008
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀏"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.008
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀛"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.007
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀓"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.007
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀚"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.007
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀨"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.007
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀳"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.007
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀭"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.007
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀴"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.007
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀘"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.007
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀝"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.006
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀎"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.006
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀩"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.006
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀙"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.006
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀖"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.005
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀑"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.005
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀫"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.005
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀷"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.005
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀣"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.005
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀞"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.005
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀮"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.005
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀪"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.005
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀬"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.005
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀤"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.005
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀆"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.005
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀱"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.005
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀲"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.005
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀔"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.005
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀢"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.005
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀹"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.005
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀕"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.004
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀥"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.004
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀶"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.004
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀵"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.003
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀐"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.003
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀋"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.0
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀼"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.0
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀽"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.0
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "▁"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.0
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀒"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.0
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "𐀁"
+      ],
+      "rationale": "Symbol shows strong positional asymmetry",
+      "evidence": {},
+      "confidence": 1.0
+    }
+  ],
+  "method": "abductive_structural_reasoning",
+  "notes": "Hypotheses are provisional and non-semantic",
+  "rejected_mega_clusters": 2
+}

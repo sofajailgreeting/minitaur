@@ -1,0 +1,697 @@
+{
+  "robustness": {
+    "ablation_score": 0.5961537611277739,
+    "shuffle_score": 0.8991194122129248,
+    "real_vs_shuffled_sequence_delta": 0.9964081363219395
+  },
+  "accepted_hypotheses": [
+    {
+      "type": "functional_class",
+      "tokens": [
+        "\u2581",
+        "\ud800\udc00",
+        "\ud800\udc02",
+        "\ud800\udc05",
+        "\ud800\udc06",
+        "\ud800\udc07",
+        "\ud800\udc09",
+        "\ud800\udc0a",
+        "\ud800\udc0f",
+        "\ud800\udc13",
+        "\ud800\udc2f",
+        "\ud800\udc32",
+        "\ud800\udc3d"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbols exhibit near-identical structural context",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc09"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc0a"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "</s>"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc00"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc07"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc04"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc03"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc02"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc2f"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc20"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc0f"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc05"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc2d"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc33"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc18"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc28"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc1b"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc34"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc1a"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc13"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc0e"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc1d"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc19"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc29"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc39"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc37"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc24"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc16"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc2b"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc2c"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc14"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc31"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc1e"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc11"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc2a"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc2e"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc22"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc23"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc06"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc32"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc15"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc36"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc25"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc35"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc10"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\u2581"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc0b"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc12"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc3c"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc01"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    },
+    {
+      "type": "boundary_marker",
+      "tokens": [
+        "\ud800\udc3d"
+      ],
+      "claim": "Distributional equivalence class",
+      "justification": "Symbol shows strong positional asymmetry",
+      "limitations": [
+        "No external semantic grounding",
+        "No archaeological metadata",
+        "No phonetic value assumed"
+      ]
+    }
+  ]
+}
